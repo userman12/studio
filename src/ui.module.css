@@ -171,6 +171,9 @@
 /* ---------- Filosofía ---------- */
 .filosofia { --hl: var(--hl-filosofia); }
 
+/* ---------- Literatura ---------- */
+.literatura { --hl: var(--hl-literatura); }
+
 /* ---------- Arte ---------- */
 .arte { --hl: var(--hl-arte); }
 .obra { composes: card; padding: 0; overflow: hidden; display: grid; }

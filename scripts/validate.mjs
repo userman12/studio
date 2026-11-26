@@ -1,7 +1,8 @@
 // npm run validate — checks src/data/*.json against the content rules. Exits 1 on any error.
 import fs from 'node:fs';
 
-const FILES = ['psicologia', 'economia', 'epica', 'filosofia'];
+const FILES = ['psicologia', 'economia', 'epica', 'filosofia', 'literatura'];
+const SOLO_TEORIA = ['literatura']; // only puntosClave for now: skip card/quiz minimums
 const MIN_PIL = { psicologia: 40, economia: 40, epica: 30, filosofia: 40 };
 const MIN_PREGUNTAS = 30, MAX_POS_SHARE = 0.35, DUP_THRESHOLD = 0.8;
 const NIVELES = ['recordar', 'comprender', 'aplicar'];
@@ -65,17 +66,17 @@ for (const name of FILES) {
   // Coverage: every tema has theory, at least one card and at least two questions.
   m.temas.forEach((t) => {
     const n = (k) => m[k].filter((x) => x.temaId === t.id).length;
-    if (!n('puntosClave') || !n('pildoras') || n('preguntas') < 2) err(`tema sin cobertura completa: ${t.id} (${n('puntosClave')} puntos, ${n('pildoras')} píldoras, ${n('preguntas')} preguntas)`);
+    if (SOLO_TEORIA.includes(name) ? !n('puntosClave') : !n('puntosClave') || !n('pildoras') || n('preguntas') < 2) err(`tema sin cobertura completa: ${t.id} (${n('puntosClave')} puntos, ${n('pildoras')} píldoras, ${n('preguntas')} preguntas)`);
   });
 
   // Minimums
-  if (m.preguntas.length < MIN_PREGUNTAS) err(`solo ${m.preguntas.length} preguntas (mínimo ${MIN_PREGUNTAS})`);
-  if (m.pildoras.length < MIN_PIL[name]) err(`solo ${m.pildoras.length} píldoras (mínimo ${MIN_PIL[name]})`);
+  if (!SOLO_TEORIA.includes(name) && m.preguntas.length < MIN_PREGUNTAS) err(`solo ${m.preguntas.length} preguntas (mínimo ${MIN_PREGUNTAS})`);
+  if (!SOLO_TEORIA.includes(name) && m.pildoras.length < MIN_PIL[name]) err(`solo ${m.pildoras.length} píldoras (mínimo ${MIN_PIL[name]})`);
 
   // Correct-answer position distribution
   const pos = [0, 0, 0, 0];
   m.preguntas.forEach((q) => { if (pos[q.correcta] !== undefined) pos[q.correcta]++; });
-  pos.forEach((c, i) => { if (c / m.preguntas.length > MAX_POS_SHARE) err(`posición ${'ABCD'[i]} correcta en ${(100 * c / m.preguntas.length).toFixed(0)}% (> 35%)`); });
+  pos.forEach((c, i) => { if (m.preguntas.length && c / m.preguntas.length > MAX_POS_SHARE) err(`posición ${'ABCD'[i]} correcta en ${(100 * c / m.preguntas.length).toFixed(0)}% (> 35%)`); });
 
   // Near-duplicate enunciados — ponytail: O(n²) pairwise scan, fine for a few hundred questions.
   const toks = m.preguntas.map((q) => norm(q.enunciado));

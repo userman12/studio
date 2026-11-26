@@ -1,0 +1,1146 @@
+{
+  "id": "literatura",
+  "nombre": "Literatura Greco Latina",
+  "temas": [
+    {
+      "id": "lit-ep-genero",
+      "titulo": "Eneida · La épica, el género de la Eneida",
+      "orden": 1
+    },
+    {
+      "id": "lit-ep-virgilio",
+      "titulo": "Eneida · Virgilio y la obra",
+      "orden": 2
+    },
+    {
+      "id": "lit-ep-proemio",
+      "titulo": "Eneida · El proemio (Texto 5) comentado",
+      "orden": 3
+    },
+    {
+      "id": "lit-ep-pietas",
+      "titulo": "Eneida · Eneas, la pietas y el deber",
+      "orden": 4
+    },
+    {
+      "id": "lit-ep-medieval",
+      "titulo": "Eneida · Su huella en la Edad Media: épica medieval y Dante",
+      "orden": 5
+    },
+    {
+      "id": "lit-origen",
+      "titulo": "El origen de la literatura: rasgos generales",
+      "orden": 6
+    },
+    {
+      "id": "lit-mesopotamia",
+      "titulo": "Mesopotamia: Gilgamesh y el Diluvio",
+      "orden": 7
+    },
+    {
+      "id": "lit-egipto",
+      "titulo": "Egipto: el juicio moral y el más allá",
+      "orden": 8
+    },
+    {
+      "id": "lit-india",
+      "titulo": "India: epopeyas en sánscrito y fábulas",
+      "orden": 9
+    },
+    {
+      "id": "lit-china",
+      "titulo": "China: sabiduría y armonía social",
+      "orden": 10
+    },
+    {
+      "id": "lit-hebrea",
+      "titulo": "Literatura hebrea: monoteísmo y lírica bíblica",
+      "orden": 11
+    },
+    {
+      "id": "lit-contexto",
+      "titulo": "Grecia y Roma: contexto histórico y cultural",
+      "orden": 12
+    },
+    {
+      "id": "lit-homero",
+      "titulo": "La épica griega: Homero (Ilíada y Odisea)",
+      "orden": 13
+    },
+    {
+      "id": "lit-tragedia",
+      "titulo": "El teatro griego: la tragedia",
+      "orden": 14
+    },
+    {
+      "id": "lit-comedia",
+      "titulo": "Comedia, lírica y prosa griega",
+      "orden": 15
+    },
+    {
+      "id": "lit-lirica-latina",
+      "titulo": "La lírica latina y los tópicos literarios",
+      "orden": 16
+    },
+    {
+      "id": "lit-teatro-latino",
+      "titulo": "Teatro y narrativa latina",
+      "orden": 17
+    },
+    {
+      "id": "lit-med-contexto",
+      "titulo": "Edad Media: historia, sociedad y literatura",
+      "orden": 18
+    },
+    {
+      "id": "lit-med-epica",
+      "titulo": "Edad Media: la épica y los cantares de gesta",
+      "orden": 19
+    },
+    {
+      "id": "lit-med-nibelungos",
+      "titulo": "Edad Media: Beowulf y el Cantar de los Nibelungos",
+      "orden": 20
+    },
+    {
+      "id": "lit-med-roland",
+      "titulo": "Edad Media: la Chanson de Roland",
+      "orden": 21
+    },
+    {
+      "id": "lit-med-cortes",
+      "titulo": "Edad Media: poesía provenzal y amor cortés",
+      "orden": 22
+    },
+    {
+      "id": "lit-med-goliardos",
+      "titulo": "Edad Media: la poesía de los goliardos",
+      "orden": 23
+    },
+    {
+      "id": "lit-med-fabliaux",
+      "titulo": "Edad Media: los fabliaux",
+      "orden": 24
+    },
+    {
+      "id": "lit-med-dante",
+      "titulo": "Edad Media: Dante y la Divina comedia",
+      "orden": 25
+    },
+    {
+      "id": "lit-med-boccaccio",
+      "titulo": "Edad Media: Boccaccio y el Decamerón",
+      "orden": 26
+    },
+    {
+      "id": "lit-med-chaucer",
+      "titulo": "Edad Media: Chaucer y Los cuentos de Canterbury",
+      "orden": 27
+    },
+    {
+      "id": "lit-med-mil",
+      "titulo": "Edad Media: Las mil y una noches",
+      "orden": 28
+    }
+  ],
+  "puntosClave": [
+    {
+      "id": "lit-pk-001",
+      "temaId": "lit-ep-genero",
+      "texto": "La Eneida es una **epopeya**: pertenece al género **épico**. En los apuntes la épica aparece en tres culturas: **Mesopotamia** (Poema de Gilgamesh), **India** (Mahabharata) y **Grecia y Roma** (Homero y Virgilio).",
+      "fuente": "Literatura grecolatina (PDF), §2 y §5; Unidad 1. El origen de la literatura (PDF), §2 y §4"
+    },
+    {
+      "id": "lit-pk-002",
+      "temaId": "lit-ep-genero",
+      "texto": "Origen **oral**: las epopeyas griegas nacieron para ser **recitadas** por **aedos y rapsodas** ante la nobleza o el pueblo, en **festividades**.",
+      "fuente": "Literatura grecolatina (PDF), p. 2, §2"
+    },
+    {
+      "id": "lit-pk-003",
+      "temaId": "lit-ep-genero",
+      "texto": "Por haber nacido para recitarse, la épica usa **fórmulas fijas**, **epítetos épicos** (adjetivos que caracterizan siempre al mismo personaje) y el verso **hexámetro**.",
+      "fuente": "Literatura grecolatina (PDF), p. 2, §2"
+    },
+    {
+      "id": "lit-pk-004",
+      "temaId": "lit-ep-genero",
+      "texto": "Ejemplos de **epítetos épicos** en el Texto 2A (Ilíada): «Héctor, **el del casco reluciente**», «Aquiles, **el de los pies ligeros**», «el **divino** Aquiles».",
+      "fuente": "Literatura grecolatina (PDF), p. 3, Texto 2A"
+    },
+    {
+      "id": "lit-pk-005",
+      "temaId": "lit-ep-genero",
+      "texto": "La epopeya escrita **más antigua** de la humanidad es el **Poema de Gilgamesh** (Mesopotamia), escrito en **cuneiforme** sobre tablillas de arcilla. Ya presenta la **interacción entre héroes y dioses** que desarrollará la mitología grecolatina.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 2–3, §2 y «Trascendencia literaria»"
+    },
+    {
+      "id": "lit-pk-006",
+      "temaId": "lit-ep-genero",
+      "texto": "En la India, la gran epopeya en sánscrito es el **Mahabharata**, una de las obras literarias **más extensas** de la historia; el apartado la relaciona con el **deber moral**.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 4, §4"
+    },
+    {
+      "id": "lit-pk-007",
+      "temaId": "lit-ep-genero",
+      "texto": "Los **dioses** de la épica son los de una religión **politeísta** y **antropomórfica**: tienen **forma y pasiones humanas**, y por eso ayudan o castigan a los héroes. Eneas viaja «muy sacudido en tierra y en alto mar por **violencia de los dioses**».",
+      "fuente": "Literatura grecolatina (PDF), p. 1, §1 y p. 7, Texto 5"
+    },
+    {
+      "id": "lit-pk-008",
+      "temaId": "lit-ep-genero",
+      "texto": "El **Hado** es una fuerza **superior e ineludible**, por encima de hombres **y dioses**, que rige el destino universal. Eneas es «**prófugo por el Hado**»: su viaje no lo elige él, se lo impone el destino.",
+      "fuente": "Literatura grecolatina (PDF), p. 1, §1 y p. 7, Texto 5"
+    },
+    {
+      "id": "lit-pk-009",
+      "temaId": "lit-ep-genero",
+      "texto": "El **héroe** griego (Aquiles, Héctor) actúa dentro de ese orden cósmico movido por **la gloria o el deber**. Héctor antes de morir: «no sucumbiré cobardemente y **sin gloria**, sino tras realizar algo grande que sepan los hombres venideros».",
+      "fuente": "Literatura grecolatina (PDF), p. 1, §1 y p. 3, Texto 2A"
+    },
+    {
+      "id": "lit-pk-010",
+      "temaId": "lit-ep-genero",
+      "texto": "**Hibris** (desmesura): el defecto del héroe que se excede. Aquiles rechaza las súplicas de Héctor moribundo, lo llama «perro», desea «comer su carne cruda» y **ultraja el cadáver** arrastrándolo atado al carro. Héctor le avisa de la **venganza de los dioses**.",
+      "fuente": "Literatura grecolatina (PDF), p. 3–4, Texto 2A y actividad 1"
+    },
+    {
+      "id": "lit-pk-011",
+      "temaId": "lit-ep-genero",
+      "texto": "En **Roma**, la épica sirvió para **exaltar el origen divino del Imperio**. Por eso la Eneida es un **encargo del emperador Augusto**: un poema para cantar **las glorias de Roma**.",
+      "fuente": "Literatura grecolatina (PDF), p. 6, §5"
+    },
+    {
+      "id": "lit-pk-012",
+      "temaId": "lit-ep-genero",
+      "texto": "Roma conquistó Grecia pero **absorbió su cultura**: los romanos admitieron que la cultura griega era superior y la **tradujeron, copiaron y difundieron** (Irene Vallejo). La Eneida es el mejor ejemplo: un poema romano construido sobre los **modelos de Homero**.",
+      "fuente": "Literatura grecolatina (PDF), p. 1, §1 y Texto 1; p. 6, §5"
+    },
+    {
+      "id": "lit-pk-013",
+      "temaId": "lit-ep-genero",
+      "texto": "Resumen de las tres epopeyas grecolatinas: **Ilíada** = guerra, fuerza y **cólera** de Aquiles. **Odisea** = viaje, **astucia** e inteligencia de Ulises. **Eneida** = **viaje + guerra**, al servicio de una **misión colectiva**: fundar la patria de los romanos.",
+      "fuente": "Literatura grecolatina (PDF), p. 2, §2; p. 6, §5; p. 7, actividad 2"
+    },
+    {
+      "id": "lit-pk-014",
+      "temaId": "lit-ep-virgilio",
+      "texto": "**Virgilio** (**70-19 a.C.**) es el **mayor poeta romano**.",
+      "fuente": "Literatura grecolatina (PDF), p. 6, §5"
+    },
+    {
+      "id": "lit-pk-015",
+      "temaId": "lit-ep-virgilio",
+      "texto": "Otras obras de Virgilio: las **Bucólicas** (poesía **pastoril**) y las **Geórgicas** (**elogio del campo**). Su **obra maestra** es la **Eneida**.",
+      "fuente": "Literatura grecolatina (PDF), p. 6, §5"
+    },
+    {
+      "id": "lit-pk-016",
+      "temaId": "lit-ep-virgilio",
+      "texto": "La Eneida es una epopeya **encargada por el emperador Augusto** para **cantar las glorias de Roma**.",
+      "fuente": "Literatura grecolatina (PDF), p. 6, §5"
+    },
+    {
+      "id": "lit-pk-017",
+      "temaId": "lit-ep-virgilio",
+      "texto": "Tiene **12 cantos** y **enlaza el origen de Roma** con el héroe **troyano Eneas**: el pueblo romano desciende de un superviviente de **Troya**, la ciudad vencida de la Ilíada.",
+      "fuente": "Literatura grecolatina (PDF), p. 6, §5 y p. 7, Texto 5"
+    },
+    {
+      "id": "lit-pk-018",
+      "temaId": "lit-ep-virgilio",
+      "texto": "Estructura: **cantos I-VI** = **viajes**, siguiendo el modelo de la **Odisea**; **cantos VII-XII** = **combates**, siguiendo el modelo de la **Ilíada**.",
+      "fuente": "Literatura grecolatina (PDF), p. 6, §5"
+    },
+    {
+      "id": "lit-pk-019",
+      "temaId": "lit-ep-virgilio",
+      "texto": "Truco para recordarlo: la Eneida es una **«Odisea + Ilíada»**. Primero el viaje (como Ulises), luego la guerra (como Aquiles), pero **en orden inverso** al de Homero.",
+      "fuente": "Literatura grecolatina (PDF), p. 2, §2 y p. 6, §5"
+    },
+    {
+      "id": "lit-pk-020",
+      "temaId": "lit-ep-virgilio",
+      "texto": "Imagen de la unidad: relieve de **Eneas huyendo de Troya con su padre Anquises**.",
+      "fuente": "Literatura grecolatina (PDF), p. 7, pie de imagen"
+    },
+    {
+      "id": "lit-pk-021",
+      "temaId": "lit-ep-proemio",
+      "texto": "Texto 5: «Canto las armas y a ese hombre que de las costas de Troya llegó el primero a Italia y a las playas lavinias, prófugo por el Hado, muy sacudido en tierra y en alto mar por violencia de los dioses [...]. Mucho padeció también en la guerra hasta fundar la ciudad e introducir sus dioses en el Lacio; de donde procede la raza latina y los padres senadores y las murallas de la alta Roma.»",
+      "fuente": "Literatura grecolatina (PDF), p. 7, Texto 5"
+    },
+    {
+      "id": "lit-pk-022",
+      "temaId": "lit-ep-proemio",
+      "texto": "«**Canto las armas y a ese hombre**»: el poeta anuncia sus dos temas, la **guerra** (las armas, como en la Ilíada) y **el héroe** que viaja (el hombre, como en la Odisea). Coincide con las dos mitades de la obra.",
+      "fuente": "Literatura grecolatina (PDF), p. 6, §5 y p. 7, Texto 5"
+    },
+    {
+      "id": "lit-pk-023",
+      "temaId": "lit-ep-proemio",
+      "texto": "«de las costas de **Troya** llegó el primero a **Italia** y a las playas **lavinias**»: resume el viaje, de Troya al **Lacio**.",
+      "fuente": "Literatura grecolatina (PDF), p. 7, Texto 5"
+    },
+    {
+      "id": "lit-pk-024",
+      "temaId": "lit-ep-proemio",
+      "texto": "«**prófugo por el Hado**»: Eneas huye **empujado por el destino**, la fuerza ineludible del mundo clásico.",
+      "fuente": "Literatura grecolatina (PDF), p. 7, Texto 5 y p. 1, §1"
+    },
+    {
+      "id": "lit-pk-025",
+      "temaId": "lit-ep-proemio",
+      "texto": "«muy sacudido [...] por **violencia de los dioses**» y «mucho padeció también en **la guerra**»: el héroe **sufre** tormentas, persecución divina y combates.",
+      "fuente": "Literatura grecolatina (PDF), p. 7, Texto 5"
+    },
+    {
+      "id": "lit-pk-026",
+      "temaId": "lit-ep-proemio",
+      "texto": "«hasta **fundar la ciudad** e **introducir sus dioses** en el Lacio»: la meta del sufrimiento es una **misión**, fundar una ciudad y llevar a ella sus dioses.",
+      "fuente": "Literatura grecolatina (PDF), p. 7, Texto 5"
+    },
+    {
+      "id": "lit-pk-027",
+      "temaId": "lit-ep-proemio",
+      "texto": "«de donde procede **la raza latina** y **los padres senadores** y **las murallas de la alta Roma**»: el proemio termina en Roma. La obra presenta a Eneas como **origen del pueblo romano**.",
+      "fuente": "Literatura grecolatina (PDF), p. 7, Texto 5"
+    },
+    {
+      "id": "lit-pk-028",
+      "temaId": "lit-ep-proemio",
+      "texto": "Actividad 1, elementos **patrióticos**: la raza latina, los padres senadores, las murallas de la alta Roma, fundar la ciudad. Elementos **religiosos**: el Hado, la violencia de los dioses, introducir sus dioses en el Lacio.",
+      "fuente": "Literatura grecolatina (PDF), p. 7, Texto 5 y actividad 1"
+    },
+    {
+      "id": "lit-pk-029",
+      "temaId": "lit-ep-pietas",
+      "texto": "**Pietas**: el sentido romano del **deber**, entendido como **compromiso comunitario** y **perseverancia ante la adversidad**. Es la virtud de Eneas.",
+      "fuente": "Literatura grecolatina (PDF), p. 7, actividad reflexiva"
+    },
+    {
+      "id": "lit-pk-030",
+      "temaId": "lit-ep-pietas",
+      "texto": "**Ulises vs. Eneas**: Ulises tiene un objetivo **personal** (**regresar a su casa**, Ítaca). Eneas tiene una **misión colectiva** (**fundar una patria**).",
+      "fuente": "Literatura grecolatina (PDF), p. 2, §2 y p. 7, actividad 2"
+    },
+    {
+      "id": "lit-pk-031",
+      "temaId": "lit-ep-pietas",
+      "texto": "**Aquiles vs. Eneas**: Aquiles actúa por **cólera** y venganza personal (vuelve a luchar para vengar a Patroclo) y cae en la **hibris**. Eneas soporta el sufrimiento **por su pueblo y por el destino**.",
+      "fuente": "Literatura grecolatina (PDF), p. 2, §2; p. 3–4, Texto 2A; p. 7, Texto 5"
+    },
+    {
+      "id": "lit-pk-032",
+      "temaId": "lit-ep-pietas",
+      "texto": "El héroe de la Eneida refleja la **mentalidad romana**: **pragmática** y orientada a la **organización del Estado**, el derecho, la arquitectura y la ingeniería.",
+      "fuente": "Literatura grecolatina (PDF), p. 1, §1"
+    },
+    {
+      "id": "lit-pk-033",
+      "temaId": "lit-ep-pietas",
+      "texto": "Debate propuesto: la **pietas** (deber hacia la comunidad, esfuerzo) frente a la **mentalidad individualista** contemporánea.",
+      "fuente": "Literatura grecolatina (PDF), p. 7, actividad reflexiva"
+    },
+    {
+      "id": "lit-pk-034",
+      "temaId": "lit-ep-medieval",
+      "texto": "La **épica medieval** es el **mismo género** que la Eneida: «extensos poemas en verso que cantan las **hazañas de los héroes** y antepasados» y exaltan su **nobleza y heroísmo**, en gestas generalmente de **carácter patriótico**.",
+      "fuente": "Unidad Edad Media (PDF), p. 8–9, §2.1"
+    },
+    {
+      "id": "lit-pk-035",
+      "temaId": "lit-ep-medieval",
+      "texto": "**Igual que en la Eneida**: un **héroe** que lucha por su **pueblo** o su rey, un fondo **histórico o legendario**, intervención de lo **sobrenatural**, transmisión **oral** y predominio de lo **militar** sobre lo amoroso.",
+      "fuente": "Unidad Edad Media (PDF), p. 9 y p. 16, §2.1; Literatura grecolatina (PDF), p. 2 y 6–7"
+    },
+    {
+      "id": "lit-pk-036",
+      "temaId": "lit-ep-medieval",
+      "texto": "**Diferencias con la Eneida**: la Eneida tiene **autor conocido** (Virgilio) y es un encargo de **Augusto**; los cantares de gesta son **anónimos**. Los recitaban **juglares** en palacios, plazas o mercados, en lugar de **aedos y rapsodas**. Usan **verso largo** partido en **hemistiquios** y con **rima**, no el **hexámetro**. Y la religión es la **cristiana**, no los dioses paganos.",
+      "fuente": "Unidad Edad Media (PDF), p. 9 y 16, §2.1; Literatura grecolatina (PDF), p. 2 y 6, §2 y §5"
+    },
+    {
+      "id": "lit-pk-037",
+      "temaId": "lit-ep-medieval",
+      "texto": "Como Eneas, **Roldán** sirve a un **soberano** (el emperador **Carlomagno**). El cantar exalta la **soberanía real**, la **sumisión al poder** y la religión: el mismo papel **político y patriótico** que tuvo la Eneida para **Augusto** y el Imperio.",
+      "fuente": "Unidad Edad Media (PDF), p. 15–16, §2.1; Literatura grecolatina (PDF), p. 6, §5"
+    },
+    {
+      "id": "lit-pk-038",
+      "temaId": "lit-ep-medieval",
+      "texto": "En la **Divina comedia** (1304-1321), **Virgilio**, el autor de la Eneida, es **personaje**. Es el **guía de Dante** por el **Infierno** y el **Purgatorio**, y quien lo devuelve «**al recto camino**». Dante lo llama «**Maestro**».",
+      "fuente": "Unidad Edad Media (PDF), p. 26 y 28, §2.3 y p. 29, texto"
+    },
+    {
+      "id": "lit-pk-039",
+      "temaId": "lit-ep-medieval",
+      "texto": "Virgilio no puede entrar en el **Paraíso**: allí **Dante se despide de él** y lo guía **Beatrice**. (El PDF sitúa el **primer círculo** del Infierno para **los nacidos antes de Cristo**.)",
+      "fuente": "Unidad Edad Media (PDF), p. 28, §2.3"
+    },
+    {
+      "id": "lit-pk-040",
+      "temaId": "lit-ep-medieval",
+      "texto": "El viaje al **más allá** une las dos obras: la **Unidad 1** cita los **viajes al inframundo** como rasgo de la literatura antigua, y en la Eneida, Eneas hace un **descenso a los infiernos** en los libros I-VI. Dante convierte ese viaje en una **alegoría cristiana**.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 1, §1; Unidad Edad Media (PDF), p. 26, §2.3; apuntes de Latín → Épica (en esta app)"
+    },
+    {
+      "id": "lit-pk-041",
+      "temaId": "lit-ep-medieval",
+      "texto": "La Edad Media **conservó** a autores como Virgilio: en **monasterios y abadías** los **monjes copiaban los códices** y así transmitieron muchas obras de la **Antigüedad**.",
+      "fuente": "Unidad Edad Media (PDF), p. 7, §1.2"
+    },
+    {
+      "id": "lit-pk-042",
+      "temaId": "lit-origen",
+      "texto": "La literatura surge entre **finales del IV milenio a.C.** (**c. 3500-3000 a.C.**) y los primeros siglos de la era común, ligada a las **primeras ciudades** y a la **invención de la escritura** en los valles del **Tigris, Éufrates, Nilo e Indo**.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 1, §1"
+    },
+    {
+      "id": "lit-pk-043",
+      "temaId": "lit-origen",
+      "texto": "No nació como **pasatiempo**, sino como **necesidad**: fijar por escrito **rituales religiosos, códigos de leyes, plegarias** y los grandes **mitos** sobre el origen de la vida, el orden del cosmos y la muerte.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 1, §1"
+    },
+    {
+      "id": "lit-pk-044",
+      "temaId": "lit-origen",
+      "texto": "Rasgo 1, **tradición oral**: antes de la escritura la cultura se transmitía de **viva voz**. La escritura nació para **preservar** canciones, ritos y tradiciones de la fragilidad de la memoria.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 1, §1"
+    },
+    {
+      "id": "lit-pk-045",
+      "temaId": "lit-origen",
+      "texto": "Rasgo 2, **impregnación religiosa y mitológica**: literatura unida a las **castas sacerdotales**. El **mito** es un **relato sagrado** que explica el origen del universo y las normas morales.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 1, §1"
+    },
+    {
+      "id": "lit-pk-046",
+      "temaId": "lit-origen",
+      "texto": "Rasgo 3, **símbolos** para explicar realidades profundas (sin lenguaje científico): el **agua fertilizadora**, el **pesaje del corazón**, el **camino**, la **balanza**.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 1, §1"
+    },
+    {
+      "id": "lit-pk-047",
+      "temaId": "lit-origen",
+      "texto": "Rasgo 4, **fantasía desbordante**: prodigios, intervención directa de **divinidades**, **monstruos** y **viajes al inframundo**, que proyectan las pasiones humanas (amor, duelo, miedo a la finitud) sobre un plano sagrado.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 1, §1"
+    },
+    {
+      "id": "lit-pk-048",
+      "temaId": "lit-mesopotamia",
+      "texto": "Los **sumerios** crearon la escritura **cuneiforme** sobre **tablillas de arcilla blanda**. Ojo: el PDF lo fecha «hacia el **siglo IX a.C.**», lo que no cuadra con la p. 1 del mismo PDF, que sitúa la escritura en el **IV milenio a.C.** (3500-3000 a.C.).",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 1, §1 y p. 2, §2"
+    },
+    {
+      "id": "lit-pk-049",
+      "temaId": "lit-mesopotamia",
+      "texto": "El **Poema de Gilgamesh** es la **gran epopeya escrita más antigua** de la humanidad.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 2, §2"
+    },
+    {
+      "id": "lit-pk-050",
+      "temaId": "lit-mesopotamia",
+      "texto": "Relato del **Diluvio**: los dioses envían un diluvio para reducir a los humanos. **Ut-Napishtim** (el texto también nombra a **Atrahasis** como superviviente), avisado en una visión, construye un **barco en siete días**; llueve **siete días**; la barca queda en el **monte Nitsir**.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 2, texto de lectura"
+    },
+    {
+      "id": "lit-pk-051",
+      "temaId": "lit-mesopotamia",
+      "texto": "Para ver si las aguas se han calmado envía una **paloma** y una **gaviota** (vuelven) y luego un **cuervo** (no vuelve). Salen, ofrecen un **sacrificio** y queman incienso. La actividad pide compararlo con el **Arca de Noé** del Génesis.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 2, texto de lectura y actividad 1"
+    },
+    {
+      "id": "lit-pk-052",
+      "temaId": "lit-mesopotamia",
+      "texto": "Gilgamesh pierde a su amigo **Enkidu** (en el PDF, «Endiku»): «ahora es como el barro». Angustiado por la **muerte**, vaga buscando en vano **la vida**, es decir, la inmortalidad.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 2, fragmento de Gilgamesh"
+    },
+    {
+      "id": "lit-pk-053",
+      "temaId": "lit-mesopotamia",
+      "texto": "La **tabernera**: los dioses asignaron la muerte a los humanos y guardaron para sí la vida; por eso, «llena tu vientre, vive alegre día y noche, haz fiesta cada día». Es el tópico del **carpe diem** (aprovecha el presente).",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 2–3, fragmento y «Trascendencia literaria»"
+    },
+    {
+      "id": "lit-pk-054",
+      "temaId": "lit-mesopotamia",
+      "texto": "**Trascendencia** de Gilgamesh, temas que pasan a la literatura posterior: 1) el **Diluvio Universal**; 2) la **muerte igualadora** y el **carpe diem**, desarrollados luego por **Horacio**; 3) la **interacción entre héroes y dioses** (mitología grecolatina); 4) la **búsqueda de la inmortalidad**; 5) el **dolor por la muerte del amigo**.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 3, «Trascendencia literaria» (en el PDF aparece dentro del apartado de Egipto)"
+    },
+    {
+      "id": "lit-pk-055",
+      "temaId": "lit-egipto",
+      "texto": "Marco: desde el **III milenio a.C.** (**jeroglíficos en papiro**) hasta la época **helenística** (fundación de la **Biblioteca de Alejandría**, **290 a.C.**).",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 3, §3"
+    },
+    {
+      "id": "lit-pk-056",
+      "temaId": "lit-egipto",
+      "texto": "Los jeroglíficos solo pudieron **descifrarse** tras descubrirse la **piedra Rosetta** en **1799**, durante la fallida expedición de **Napoleón** a Egipto. Un soldado la halló cerca del puerto de **Al Rashid** («Rosetta») mientras construía una fortaleza.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 3, §3"
+    },
+    {
+      "id": "lit-pk-057",
+      "temaId": "lit-egipto",
+      "texto": "La piedra Rosetta es una estela de **granito negro** con **el mismo texto** (sobre **impuestos**) en tres zonas: arriba **jeroglífico**, en medio **demótico** (escritura simplificada de la última etapa) y abajo **griego**.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 3, §3"
+    },
+    {
+      "id": "lit-pk-058",
+      "temaId": "lit-egipto",
+      "texto": "El PDF dice que «**posteriormente** se crea el **papiro**» como soporte para difundir textos, pero el marco cronológico del mismo apartado ya habla de jeroglíficos **en papiro** desde el III milenio a.C.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 3, §3"
+    },
+    {
+      "id": "lit-pk-059",
+      "temaId": "lit-egipto",
+      "texto": "Obra representativa: el **Libro de los Muertos**, sobre los **rituales** de la época. Encaja con el título del apartado (**juicio moral y más allá**) y con el símbolo del **pesaje del corazón**.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 1, §1 y p. 3, §3"
+    },
+    {
+      "id": "lit-pk-060",
+      "temaId": "lit-india",
+      "texto": "Lengua: el **sánscrito**, el **dialecto indoeuropeo más antiguo** conocido, conservado como lengua de cultura (el PDF da la fecha **2500 a.C.**); **aún se enseña** en las escuelas.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 4, §4"
+    },
+    {
+      "id": "lit-pk-061",
+      "temaId": "lit-india",
+      "texto": "Obras clave: la epopeya **Mahabharata** (una de las más extensas de la historia) y el **Panchatantra**, la **colección de fábulas más antigua** conocida.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 4, §4"
+    },
+    {
+      "id": "lit-pk-062",
+      "temaId": "lit-india",
+      "texto": "Características de las **fábulas**: protagonistas **animales**; final con **moraleja**; finalidad **didáctica** (encontrar la verdadera sabiduría). Ojo: en los dos ejemplos del PDF los protagonistas son **humanos** (brahmanes).",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 4, §4 y textos de lectura"
+    },
+    {
+      "id": "lit-pk-063",
+      "temaId": "lit-india",
+      "texto": "**Los cuatro brahmanes**: tres sabios sin **cordura** resucitan un león por lucirse y el león los mata; el único cuerdo se sube a un árbol y se salva. Moraleja: el **saber sin sensatez** es peligroso.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 4, texto de lectura"
+    },
+    {
+      "id": "lit-pk-064",
+      "temaId": "lit-india",
+      "texto": "**La olla de arroz**: un brahmán sueña con hacerse rico vendiendo el arroz de limosna (cabras, vacas, oro, casa, esposa, hijo...) y, metido en su fantasía, da un puntapié y **rompe la olla**. Moraleja: quien hace **proyectos irrealizables** sobre el porvenir «se queda blanco como el padre de Somasarmán».",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 4, texto de lectura"
+    },
+    {
+      "id": "lit-pk-065",
+      "temaId": "lit-china",
+      "texto": "Marco: desde la **Dinastía Shang** (siglos **XVI-XI a.C.**, **inscripciones adivinatorias**) hasta los siglos **VI-V a.C.** (época de **Confucio** y **Lao-tse**). El pensamiento chino destaca por su **pragmatismo social**.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 5, §5"
+    },
+    {
+      "id": "lit-pk-066",
+      "temaId": "lit-china",
+      "texto": "**Lao-tse**: «Llena tu cuenco hasta el borde y acabará rebosado [...]. Persigue el dinero [...] y tu corazón jamás podrá liberarse [...]. Haz tu tarea, después retírate. He aquí la única senda hacia la **serenidad**». Enseña **moderación** y desapego.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 5, texto de lectura"
+    },
+    {
+      "id": "lit-pk-067",
+      "temaId": "lit-china",
+      "texto": "**Confucio** (**Analectas**): «Aprender sin reflexionar es un esfuerzo inútil; pensar sin aprender es peligroso». «**Lo que no quieras que los otros te hagan a ti, no lo hagas a los otros**». «Exígete mucho a ti mismo y espera poco de los demás».",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 5, texto de lectura"
+    },
+    {
+      "id": "lit-pk-068",
+      "temaId": "lit-hebrea",
+      "texto": "Marco: primeros escritos **bíblicos** desde el **1500 a.C.** hasta la era cristiana.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 6, §6"
+    },
+    {
+      "id": "lit-pk-069",
+      "temaId": "lit-hebrea",
+      "texto": "Aporta la concepción **monoteísta** de Dios y una visión del ser humano basada en la **libertad individual** y el **libre albedrío**. Obra destacada: el **Cantar de los Cantares**.",
+      "fuente": "Unidad 1. El origen de la literatura (PDF), p. 6, §6"
+    },
+    {
+      "id": "lit-pk-070",
+      "temaId": "lit-contexto",
+      "texto": "La **literatura clásica** comprende la de la **Antigua Grecia** y la **Antigua Roma**, desde el **siglo IX a.C.** hasta el **siglo V d.C.**",
+      "fuente": "Literatura grecolatina (PDF), p. 1, §1"
+    },
+    {
+      "id": "lit-pk-071",
+      "temaId": "lit-contexto",
+      "texto": "La geografía **insular y montañosa** de Grecia favoreció las **polis**, ciudades-estado independientes (**Atenas**, **Esparta**).",
+      "fuente": "Literatura grecolatina (PDF), p. 1, §1"
+    },
+    {
+      "id": "lit-pk-072",
+      "temaId": "lit-contexto",
+      "texto": "En Atenas nació la **democracia**, centrada en el **ágora** (plaza pública). La ciudadanía era solo de los **hombres libres**: quedaban fuera **mujeres**, **extranjeros (metecos)** y **esclavos**.",
+      "fuente": "Literatura grecolatina (PDF), p. 1, §1"
+    },
+    {
+      "id": "lit-pk-073",
+      "temaId": "lit-contexto",
+      "texto": "Religión griega **politeísta** y **antropomórfica**; por encima de hombres y dioses, el **Hado**. (Desarrollado en «Eneida · La épica».)",
+      "fuente": "Literatura grecolatina (PDF), p. 1, §1"
+    },
+    {
+      "id": "lit-pk-074",
+      "temaId": "lit-contexto",
+      "texto": "Texto 1 (Irene Vallejo, El infinito en un junco): Roma reconoció «con asombrosa humildad» la superioridad cultural griega; ese «amor difícil, construido con deseo y furia [...] abrió paso al futuro que somos nosotros».",
+      "fuente": "Literatura grecolatina (PDF), p. 1, Texto 1"
+    },
+    {
+      "id": "lit-pk-075",
+      "temaId": "lit-homero",
+      "texto": "La **Ilíada** y la **Odisea** se atribuyen a **Homero** (el PDF lo sitúa en el **siglo IX a.C.**).",
+      "fuente": "Literatura grecolatina (PDF), p. 2, §2"
+    },
+    {
+      "id": "lit-pk-076",
+      "temaId": "lit-homero",
+      "texto": "**Ilíada**: narra **51 días** del **último año** del asedio de **Troya**, provocados por la **cólera de Aquiles**, que deja de combatir cuando **Agamenón** le quita a su esclava **Briseida**.",
+      "fuente": "Literatura grecolatina (PDF), p. 2, §2"
+    },
+    {
+      "id": "lit-pk-077",
+      "temaId": "lit-homero",
+      "texto": "Cuando **Héctor** mata a **Patroclo**, amigo de Aquiles, este vuelve a la batalla para **vengarlo**.",
+      "fuente": "Literatura grecolatina (PDF), p. 2, §2"
+    },
+    {
+      "id": "lit-pk-078",
+      "temaId": "lit-homero",
+      "texto": "Texto 2A, **muerte de Héctor**: Héctor sabe que los dioses lo llaman a la muerte pero lucha con **gloria**; moribundo, suplica que devuelvan su cuerpo a su familia. Aquiles se niega y **ultraja el cadáver**: le taladra los tendones y lo arrastra atado al carro.",
+      "fuente": "Literatura grecolatina (PDF), p. 3, Texto 2A"
+    },
+    {
+      "id": "lit-pk-079",
+      "temaId": "lit-homero",
+      "texto": "**Odisea**: el viaje de **diez años** de **Ulises (Odiseo)** para volver a **Ítaca** tras la guerra. Frente a la fuerza de la Ilíada, triunfan la **astucia**, la **prudencia** y la **inteligencia** ante monstruos y peligros: **Polifemo**, las **Sirenas**, **Circe**.",
+      "fuente": "Literatura grecolatina (PDF), p. 2, §2"
+    },
+    {
+      "id": "lit-pk-080",
+      "temaId": "lit-homero",
+      "texto": "Texto 2B, **las Sirenas**: Ulises tapa con **cera** los oídos de sus compañeros y se hace **atar al mástil**: así oye el canto **sin poner en riesgo** la nave.",
+      "fuente": "Literatura grecolatina (PDF), p. 3–4, Texto 2B y actividad 2"
+    },
+    {
+      "id": "lit-pk-081",
+      "temaId": "lit-tragedia",
+      "texto": "El teatro griego nació ligado a los **rituales en honor a Dionisos**, dios del vino.",
+      "fuente": "Literatura grecolatina (PDF), p. 4, §3"
+    },
+    {
+      "id": "lit-pk-082",
+      "temaId": "lit-tragedia",
+      "texto": "La tragedia buscaba la **catarsis**: **purificación emocional** del espectador al sentir **compasión y temor** ante el destino trágico de los personajes.",
+      "fuente": "Literatura grecolatina (PDF), p. 4, §3"
+    },
+    {
+      "id": "lit-pk-083",
+      "temaId": "lit-tragedia",
+      "texto": "**Esquilo** (525-456 a.C.): introdujo el **segundo actor** y fijó la **indumentaria** teatral. Temas: justicia, poder y **sumisión al destino**. Obras: **Prometeo encadenado**, **Agamenón**.",
+      "fuente": "Literatura grecolatina (PDF), p. 4, §3"
+    },
+    {
+      "id": "lit-pk-084",
+      "temaId": "lit-tragedia",
+      "texto": "**Sófocles** (495-405 a.C.): introdujo el **tercer actor** y **humanizó** los conflictos. **Edipo rey**: fatalidad ineludible del destino. **Antígona**: leyes **divinas/morales** frente a las leyes **civiles** del tirano **Creonte**.",
+      "fuente": "Literatura grecolatina (PDF), p. 4, §3"
+    },
+    {
+      "id": "lit-pk-085",
+      "temaId": "lit-tragedia",
+      "texto": "Texto 3A, **Antígona**: confiesa haber enterrado a su hermano contra el edicto de Creonte, porque ningún decreto humano puede transgredir «las **leyes no escritas e inmutables de los dioses**».",
+      "fuente": "Literatura grecolatina (PDF), p. 4, Texto 3A"
+    },
+    {
+      "id": "lit-pk-086",
+      "temaId": "lit-tragedia",
+      "texto": "**Eurípides** (480-406 a.C.): teatro **realista y humano**, pasiones violentas, **dilemas psicológicos** y denuncia de **injusticias sociales**. Obras: **Medea**, **Electra**, **Las troyanas**.",
+      "fuente": "Literatura grecolatina (PDF), p. 4, §3"
+    },
+    {
+      "id": "lit-pk-087",
+      "temaId": "lit-tragedia",
+      "texto": "Texto 3B, **Medea** denuncia la condición de la mujer: «comprar un esposo» con riquezas (dote), tener un «**amo de nuestro cuerpo**», la mala fama de la separación y la imposibilidad de repudiar al marido.",
+      "fuente": "Literatura grecolatina (PDF), p. 5, Texto 3B"
+    },
+    {
+      "id": "lit-pk-088",
+      "temaId": "lit-comedia",
+      "texto": "**Comedia**: busca la diversión con **humor, parodia y crítica**. **Aristófanes**: **comedia antigua**, política y satírica (**Lisístrata**, **Las nubes**). **Menandro**: **comedia nueva**, enredos cotidianos y tipos psicológicos (**El misántropo**).",
+      "fuente": "Literatura grecolatina (PDF), p. 5, §4"
+    },
+    {
+      "id": "lit-pk-089",
+      "temaId": "lit-comedia",
+      "texto": "**Lírica**: poesía **cantada con lira**. **Safo de Lesbos** (amor, belleza, sensibilidad personal), **Anacreonte** (placeres de la vida y el vino), **Píndaro** (odas triunfales a los **atletas olímpicos**).",
+      "fuente": "Literatura grecolatina (PDF), p. 5, §4"
+    },
+    {
+      "id": "lit-pk-090",
+      "temaId": "lit-comedia",
+      "texto": "Texto 4A, **Safo**: el amor es un «**dulce y amargo** monstruo invencible»; la presencia de la persona amada provoca una emoción intensa.",
+      "fuente": "Literatura grecolatina (PDF), p. 5, Texto 4A"
+    },
+    {
+      "id": "lit-pk-091",
+      "temaId": "lit-comedia",
+      "texto": "**Prosa**: las **fábulas** pedagógicas de **Esopo** y los **Diálogos** de **Platón**.",
+      "fuente": "Literatura grecolatina (PDF), p. 5, §4"
+    },
+    {
+      "id": "lit-pk-092",
+      "temaId": "lit-comedia",
+      "texto": "Texto 4B, **La zorra y las uvas**: la zorra no alcanza las uvas y dice «Están verdes». Crítica a quien, por **incapacidad**, **culpa a las circunstancias**.",
+      "fuente": "Literatura grecolatina (PDF), p. 6, Texto 4B"
+    },
+    {
+      "id": "lit-pk-093",
+      "temaId": "lit-lirica-latina",
+      "texto": "**Horacio** (65-8 a.C.): poeta del **equilibrio** y la **moderación** (**Odas**, **Sátiras**). Creó **tópicos literarios** universales.",
+      "fuente": "Literatura grecolatina (PDF), p. 7, §6"
+    },
+    {
+      "id": "lit-pk-094",
+      "temaId": "lit-lirica-latina",
+      "texto": "**Carpe diem** («aprovecha el día»): gozar del presente ante la brevedad de la vida. Ya aparecía en **Gilgamesh** (la tabernera).",
+      "fuente": "Literatura grecolatina (PDF), p. 7, §6; Unidad 1. El origen de la literatura (PDF), p. 3"
+    },
+    {
+      "id": "lit-pk-095",
+      "temaId": "lit-lirica-latina",
+      "texto": "**Beatus ille** («dichoso aquel»): elogio de la **vida sencilla y tranquila en el campo**.",
+      "fuente": "Literatura grecolatina (PDF), p. 7, §6"
+    },
+    {
+      "id": "lit-pk-096",
+      "temaId": "lit-lirica-latina",
+      "texto": "**Tempus fugit** («el tiempo huye»): el paso **irreversible** del tiempo.",
+      "fuente": "Literatura grecolatina (PDF), p. 7, §6"
+    },
+    {
+      "id": "lit-pk-097",
+      "temaId": "lit-lirica-latina",
+      "texto": "Texto 6A (Odas): «Te irás [...] y un heredero poseerá las riquezas que amontonaste [...]. **Todos terminaremos en el mismo lugar**». Tópicos: **tempus fugit**, **carpe diem** y la **muerte igualadora** (que la Unidad 1 también ve en Gilgamesh).",
+      "fuente": "Literatura grecolatina (PDF), p. 7, Texto 6A; Unidad 1. El origen de la literatura (PDF), p. 3"
+    },
+    {
+      "id": "lit-pk-098",
+      "temaId": "lit-lirica-latina",
+      "texto": "**Ovidio** (43 a.C.-17 d.C.): **Amores**, **El arte de amar** (guía de seducción) y las **Metamorfosis**, catálogo poético de mitos sobre **transformaciones** de humanos en animales, plantas u objetos.",
+      "fuente": "Literatura grecolatina (PDF), p. 7, §6"
+    },
+    {
+      "id": "lit-pk-099",
+      "temaId": "lit-lirica-latina",
+      "texto": "Texto 6B, **Apolo y Dafne**: Apolo persigue a la ninfa **Dafne**, que pide ayuda a su padre, el río **Peneo**, y se transforma en **laurel**. Apolo sigue amándola y abraza el árbol.",
+      "fuente": "Literatura grecolatina (PDF), p. 8, Texto 6B"
+    },
+    {
+      "id": "lit-pk-100",
+      "temaId": "lit-teatro-latino",
+      "texto": "**Plauto**: comedias de **enredo**, lenguaje **callejero** y **arquetipos** populares (el **avaro**, el **soldado fanfarrón**, el **esclavo astuto**). Obras: **La olla** (Aulularia), **El Anfitrión**.",
+      "fuente": "Literatura grecolatina (PDF), p. 8, §7"
+    },
+    {
+      "id": "lit-pk-101",
+      "temaId": "lit-teatro-latino",
+      "texto": "**Terencio**: mayor **finura psicológica** (**El eunuco**).",
+      "fuente": "Literatura grecolatina (PDF), p. 8, §7"
+    },
+    {
+      "id": "lit-pk-102",
+      "temaId": "lit-teatro-latino",
+      "texto": "Texto 7A, **La olla**: **Euclión**, el **avaro**, grita desesperado porque le han robado su marmita llena de oro. La comedia usa la **exageración** para hacer reír.",
+      "fuente": "Literatura grecolatina (PDF), p. 9, Texto 7A y p. 10, actividad 01"
+    },
+    {
+      "id": "lit-pk-103",
+      "temaId": "lit-teatro-latino",
+      "texto": "**Novela romana**: primera narrativa de ficción **realista y satírica**: **El Satiricón** de **Petronio** y **El asno de oro** de **Apuleyo**, precursoras de la **novela picaresca**.",
+      "fuente": "Literatura grecolatina (PDF), p. 9, §7"
+    },
+    {
+      "id": "lit-pk-104",
+      "temaId": "lit-teatro-latino",
+      "texto": "Texto 7B, **El asno de oro**: el narrador se unta el ungüento de **Fotis** para volar como un ave y se convierte en **asno**. Humor por el **contraste** entre lo esperado y lo que ocurre.",
+      "fuente": "Literatura grecolatina (PDF), p. 9, Texto 7B y p. 10, actividad 02"
+    },
+    {
+      "id": "lit-pk-105",
+      "temaId": "lit-med-contexto",
+      "texto": "La **Edad Media** va desde la **caída del Imperio romano de Occidente** (**476**) hasta el **Renacimiento**, que el PDF hace coincidir con el **final del Imperio Bizantino** y la **colonización de América**. Ojo: el PDF da la fecha **1494**, pero la llegada de Colón a América suele fecharse en **1492**.",
+      "fuente": "Unidad Edad Media (PDF), p. 3, §1"
+    },
+    {
+      "id": "lit-pk-106",
+      "temaId": "lit-med-contexto",
+      "texto": "Comienza con las **invasiones de los pueblos germánicos** del norte; sin poder central de Roma, el imperio se **fragmenta en reinos**.",
+      "fuente": "Unidad Edad Media (PDF), p. 4, §1.1"
+    },
+    {
+      "id": "lit-pk-107",
+      "temaId": "lit-med-contexto",
+      "texto": "El **espíritu de unidad** pervive: a finales del siglo VIII e inicios del IX **Carlomagno** intenta reconstruir el imperio, y las **cruzadas** unen a distintos pueblos para conquistar los **Santos Lugares**, en poder del Islam.",
+      "fuente": "Unidad Edad Media (PDF), p. 4, §1.1"
+    },
+    {
+      "id": "lit-pk-108",
+      "temaId": "lit-med-contexto",
+      "texto": "El mundo **musulmán** se extiende desde el siglo **VII**; la **península ibérica** es conquistada por los árabes en el **711**.",
+      "fuente": "Unidad Edad Media (PDF), p. 5, §1.1"
+    },
+    {
+      "id": "lit-pk-109",
+      "temaId": "lit-med-contexto",
+      "texto": "La **Iglesia** fue clave en la organización política y administrativa de los reinos y en la **conservación y difusión cultural**.",
+      "fuente": "Unidad Edad Media (PDF), p. 5, §1.1"
+    },
+    {
+      "id": "lit-pk-110",
+      "temaId": "lit-med-contexto",
+      "texto": "Sociedad en **estamentos** rígidos: **nobleza**, **clero** y **pueblo llano**. El pueblo trabajaba para nobles y clero, dueños de la tierra, por **vasallaje**.",
+      "fuente": "Unidad Edad Media (PDF), p. 6, §1.1"
+    },
+    {
+      "id": "lit-pk-111",
+      "temaId": "lit-med-contexto",
+      "texto": "Surge una nueva clase, la **burguesía** (administración, oficios, comercio), que vive en los **burgos** y acaba siendo **el motor del desarrollo**.",
+      "fuente": "Unidad Edad Media (PDF), p. 6, §1.1"
+    },
+    {
+      "id": "lit-pk-112",
+      "temaId": "lit-med-contexto",
+      "texto": "En la **Alta Edad Media** (ss. **VI-XII**) conviven una literatura **oral**, ligada al **pueblo**, y una literatura **culta**, ligada a la **Iglesia**.",
+      "fuente": "Unidad Edad Media (PDF), p. 7, §1.2"
+    },
+    {
+      "id": "lit-pk-113",
+      "temaId": "lit-med-contexto",
+      "texto": "Los **tres pilares** de la literatura medieval según el PDF: 1) la **épica** y los cantares de gesta; 2) las dos caras del amor, **cortés** y **goliardesco**; 3) los **relatos**: cuentos y alegorías.",
+      "fuente": "Unidad Edad Media (PDF), p. 2, índice"
+    },
+    {
+      "id": "lit-pk-114",
+      "temaId": "lit-med-epica",
+      "texto": "**Épica medieval**: extensos poemas en verso que cantan las **hazañas de héroes y antepasados**. En **Francia y España** se llaman **cantares de gesta**.",
+      "fuente": "Unidad Edad Media (PDF), p. 8, §2.1"
+    },
+    {
+      "id": "lit-pk-115",
+      "temaId": "lit-med-epica",
+      "texto": "Características: fondo **histórico** con elementos **fantásticos**; protagonistas **guerreros** de gran valor; gestas **patrióticas**; importan más los **aspectos militares** (conquistas, venganzas, victorias) que el amor.",
+      "fuente": "Unidad Edad Media (PDF), p. 9, §2.1"
+    },
+    {
+      "id": "lit-pk-116",
+      "temaId": "lit-med-epica",
+      "texto": "Más características: son **anónimos**, los recitan o cantan **juglares** en palacios, plazas o mercados, y están en **verso largo** dividido en dos **hemistiquios**, con **rima** asonante o consonante.",
+      "fuente": "Unidad Edad Media (PDF), p. 9, §2.1"
+    },
+    {
+      "id": "lit-pk-117",
+      "temaId": "lit-med-nibelungos",
+      "texto": "**Beowulf** (s. **VIII**), la obra épica **anglosajona** más importante, narra dos momentos: de joven vence al ogro **Grendel**; **cincuenta años** después, ya **rey de los gautas**, combate contra un **dragón** que aterroriza a sus súbditos y **muere**.",
+      "fuente": "Unidad Edad Media (PDF), p. 10, §2.1"
+    },
+    {
+      "id": "lit-pk-118",
+      "temaId": "lit-med-nibelungos",
+      "texto": "Texto de Beowulf y el dragón: el rey lucha con espada y escudo, pero **la espada le falla**. Sus **vasallos huyen al bosque** por miedo; solo **Wíglaf** lo ayuda: «¡Así debe un **vasallo** apoyar a su rey!». Juntos matan al dragón, pero Beowulf queda **mortalmente herido**.",
+      "fuente": "Unidad Edad Media (PDF), p. 13, texto"
+    },
+    {
+      "id": "lit-pk-119",
+      "temaId": "lit-med-nibelungos",
+      "texto": "Actividades: comportamiento de los vasallos; indicios de **oralidad** (repeticiones, anticipaciones como «fue su última hazaña», comentarios del narrador); **valores del héroe épico**. Ojo: la actividad habla de «**ambos textos**» y del Cantar de los Nibelungos, pero el PDF **solo trae el texto de Beowulf**.",
+      "fuente": "Unidad Edad Media (PDF), p. 13–14"
+    },
+    {
+      "id": "lit-pk-120",
+      "temaId": "lit-med-nibelungos",
+      "texto": "**Cantar de los Nibelungos** (épica **alemana**): obra muy **extensa**, estilo **sencillo y culto**. Mezcla personajes **históricos** con elementos **mitológicos y legendarios**.",
+      "fuente": "Unidad Edad Media (PDF), p. 11, §2.1"
+    },
+    {
+      "id": "lit-pk-121",
+      "temaId": "lit-med-nibelungos",
+      "texto": "Combina la **sociedad feudal** (vasallaje, nobleza guerrera, juramentos, matrimonio, armar caballeros, justas) con la **mitología nórdica**: **dragones**, **enanos (nibelungos)**, sueños **premonitorios**, objetos mágicos (**espada, anillo, capa, tesoros**), hechizos y maldiciones.",
+      "fuente": "Unidad Edad Media (PDF), p. 11, §2.1"
+    },
+    {
+      "id": "lit-pk-122",
+      "temaId": "lit-med-nibelungos",
+      "texto": "Personajes con un **destino trágico**, dominados por **grandes pasiones** (amor, fidelidad, valentía / envidia, venganza, traición, soberbia), y con **evolución psicológica**.",
+      "fuente": "Unidad Edad Media (PDF), p. 12, §2.1"
+    },
+    {
+      "id": "lit-pk-123",
+      "temaId": "lit-med-nibelungos",
+      "texto": "**Krimilda**, la protagonista, pasa de joven **tierna** a estar dominada por la **venganza** tras el asesinato de su marido **Sigfrido**. Sigfrido es **invulnerable** por bañarse en **sangre de dragón**, salvo en un punto de la **espalda** donde le cayó una **hoja**; valiente y osado, pero **ingenuo**.",
+      "fuente": "Unidad Edad Media (PDF), p. 12, §2.1"
+    },
+    {
+      "id": "lit-pk-124",
+      "temaId": "lit-med-roland",
+      "texto": "En **Francia** se cultivan cantares de gesta de finales del siglo **XI** al **XIV**, de influencia **germánica**. El héroe es un **caballero** simbolizado por su **espada o su caballo**: valiente, **fiel a su rey**, amante de su familia. Contrasta con el **traidor**.",
+      "fuente": "Unidad Edad Media (PDF), p. 15, §2.1"
+    },
+    {
+      "id": "lit-pk-125",
+      "temaId": "lit-med-roland",
+      "texto": "El más famoso: el **Cantar de Roldán** (**Chanson de Roland**), de finales del siglo **XI**.",
+      "fuente": "Unidad Edad Media (PDF), p. 15, §2.1"
+    },
+    {
+      "id": "lit-pk-126",
+      "temaId": "lit-med-roland",
+      "texto": "Argumento: el rey musulmán de **Zaragoza**, **Marsil**, pide la paz. Carlomagno envía a **Ganelón**, por consejo de su sobrino **Roldán**. Ganelón, por **odio a su hijastro Roldán**, pacta con Marsil un ataque por sorpresa a la **retaguardia** que dirige Roldán.",
+      "fuente": "Unidad Edad Media (PDF), p. 16, §2.1"
+    },
+    {
+      "id": "lit-pk-127",
+      "temaId": "lit-med-roland",
+      "texto": "En el desfiladero de **Roncesvalles** la retaguardia es aniquilada. Antes de morir, Roldán toca el **olifante** (cuerno de marfil) para avisar al emperador, que vuelve con su ejército.",
+      "fuente": "Unidad Edad Media (PDF), p. 16, §2.1"
+    },
+    {
+      "id": "lit-pk-128",
+      "temaId": "lit-med-roland",
+      "texto": "Basado en **hechos reales deformados** por la tradición oral, con elementos **fantásticos** (un **ángel**, **sueños proféticos**). Exalta la **soberanía real**, la **nobleza** (heroísmo, fama, sumisión al poder) y la **religión cristiana**: triunfa el bien, el emperador cristiano vence al pagano y **castiga a los culpables**.",
+      "fuente": "Unidad Edad Media (PDF), p. 16, §2.1"
+    },
+    {
+      "id": "lit-pk-129",
+      "temaId": "lit-med-roland",
+      "texto": "Tópico **fortitudo et sapientia** («fuerza y prudencia»; el PDF escribe «fortitude sapientia»): **Roldán** = fuerza y empuje, algo inconsciente; **Oliveros** = **mesura y prudencia**.",
+      "fuente": "Unidad Edad Media (PDF), p. 16, §2.1"
+    },
+    {
+      "id": "lit-pk-130",
+      "temaId": "lit-med-roland",
+      "texto": "Texto, **la muerte de Roldán**: se tiende bajo un pino con su **espada y su olifante**, vuelto hacia el enemigo para que digan que murió **vencedor**. Hace **acto de contrición** («mea culpa»), tiende a Dios su **guante** y **los ángeles descienden** hasta él.",
+      "fuente": "Unidad Edad Media (PDF), p. 17, texto"
+    },
+    {
+      "id": "lit-pk-131",
+      "temaId": "lit-med-cortes",
+      "texto": "**Poesía provenzal**: sur de **Francia**, siglos **XII-XIII**. Es la **primera lírica culta en lengua románica**.",
+      "fuente": "Unidad Edad Media (PDF), p. 18, §2.2"
+    },
+    {
+      "id": "lit-pk-132",
+      "temaId": "lit-med-cortes",
+      "texto": "Autores conocidos, los **trovadores**: poetas y músicos profesionales de las **cortes**, protegidos por nobles y reyes. Componían texto (métrica regular, gran exigencia formal) y **melodía**; a menudo los cantaban **juglares** ante un público **aristocrático**.",
+      "fuente": "Unidad Edad Media (PDF), p. 18, §2.2"
+    },
+    {
+      "id": "lit-pk-133",
+      "temaId": "lit-med-cortes",
+      "texto": "**Amor cortés**: trasladar el **vasallaje feudal** a la relación amorosa. El poeta se declara **sometido** a la dama (**domna**, señora), a la que sirve con **obediencia y fidelidad**.",
+      "fuente": "Unidad Edad Media (PDF), p. 19, §2.2"
+    },
+    {
+      "id": "lit-pk-134",
+      "temaId": "lit-med-cortes",
+      "texto": "La dama suele estar **casada**: amor **imposible, prohibido o secreto**, que exige **discreción**; por eso el nombre de la amada se oculta bajo un **senhal** (seudónimo).",
+      "fuente": "Unidad Edad Media (PDF), p. 19, §2.2"
+    },
+    {
+      "id": "lit-pk-135",
+      "temaId": "lit-med-cortes",
+      "texto": "El amor es a la vez **pasión ennoblecedora** y **fuente de sufrimiento**, que solo se calma si la dama concede la **merced**.",
+      "fuente": "Unidad Edad Media (PDF), p. 19, §2.2"
+    },
+    {
+      "id": "lit-pk-136",
+      "temaId": "lit-med-cortes",
+      "texto": "**Bernart de Ventadorn** (s. XII), «Cuando veo a la alondra mover»: ama a una dama de la que «nunca obtendré ventaja»; «nunca más tuve poder sobre mí»; se perdió en sus ojos «como se perdió el hermoso **Narciso** en la fuente».",
+      "fuente": "Unidad Edad Media (PDF), p. 20, texto"
+    },
+    {
+      "id": "lit-pk-137",
+      "temaId": "lit-med-cortes",
+      "texto": "**Giraut de Bornelh**, «Señora»: como un **castillo sitiado** pide **merced**, el poeta pide humildemente merced a su dama. Encarga al **juglar** llevarle las melodías: «soy más suyo que su propio manto». Rasgos de amor cortés: **vasallaje**, **merced**, **sufrimiento**.",
+      "fuente": "Unidad Edad Media (PDF), p. 20–21, texto y actividad"
+    },
+    {
+      "id": "lit-pk-138",
+      "temaId": "lit-med-goliardos",
+      "texto": "**Goliardos**: casi siempre **estudiantes** errantes, **clérigos sin beneficio** o **monjes exclaustrados**, de vida errabunda e irregular.",
+      "fuente": "Unidad Edad Media (PDF), p. 22, §2.2"
+    },
+    {
+      "id": "lit-pk-139",
+      "temaId": "lit-med-goliardos",
+      "texto": "Poesía **crítica y paródica**: picardía estudiantil, **anticlericalismo**, reflexión moral, **sátira** mordaz contra la autoridad eclesiástica y civil. Exalta el **placer**, el **amor físico**, la naturaleza, el **vino y la taberna**.",
+      "fuente": "Unidad Edad Media (PDF), p. 22, §2.2"
+    },
+    {
+      "id": "lit-pk-140",
+      "temaId": "lit-med-goliardos",
+      "texto": "Texto del apartado: **Juan Ruiz**, **Libro de Buen Amor**. Critica a monjes y frailes que **predican contra el dinero** pero perdonan por dinero y **acechan las herencias** de los ricos («Cual los cuervos al asno le desuellan el cuero»). El PDF lo usa como ejemplo de la sátira anticlerical, sin presentar a Juan Ruiz como goliardo.",
+      "fuente": "Unidad Edad Media (PDF), p. 23, texto"
+    },
+    {
+      "id": "lit-pk-141",
+      "temaId": "lit-med-fabliaux",
+      "texto": "Surgen composiciones para **gente sencilla**, desenfadadas y críticas, que evolucionaron del **verso breve** a la **prosa** más extensa.",
+      "fuente": "Unidad Edad Media (PDF), p. 24, §2.3"
+    },
+    {
+      "id": "lit-pk-142",
+      "temaId": "lit-med-fabliaux",
+      "texto": "**Fabliaux**: narraciones **en verso**, **satíricas**, **anónimas** y humorísticas, en las que **el vicio y la trampa triunfan sobre la virtud**. Los personajes tienen **ingenio**, pero **todos son criticados**: marginados, burgueses, clérigos, alcahuetas...",
+      "fuente": "Unidad Edad Media (PDF), p. 24, §2.3"
+    },
+    {
+      "id": "lit-pk-143",
+      "temaId": "lit-med-fabliaux",
+      "texto": "Ojo: el apartado 2.3 se titula «relatos en **prosa**», pero incluye los fabliaux (en **verso**) y la Divina comedia (un **poema**).",
+      "fuente": "Unidad Edad Media (PDF), p. 24 y 26, §2.3"
+    },
+    {
+      "id": "lit-pk-144",
+      "temaId": "lit-med-fabliaux",
+      "texto": "**El villano y las vacas Brunain y Blerain**: el cura predica que Dios devuelve el doble; el villano le regala su vaca **Blerain**. El cura la ata a su vaca **Brunain**, pero Blerain arrastra a las dos hasta el establo del villano. Moraleja: «**Así tuvo el villano dos vacas y el clérigo ninguna**. Quien cree avanzar, con frecuencia retrocede».",
+      "fuente": "Unidad Edad Media (PDF), p. 25, texto"
+    },
+    {
+      "id": "lit-pk-145",
+      "temaId": "lit-med-dante",
+      "texto": "**Dante**, de **Florencia**, preparó el camino al **Renacimiento**. La **Divina comedia** (**1304-1321**) es un largo poema narrativo: el **viaje alegórico** del autor por los mundos de **ultratumba**.",
+      "fuente": "Unidad Edad Media (PDF), p. 26, §2.3"
+    },
+    {
+      "id": "lit-pk-146",
+      "temaId": "lit-med-dante",
+      "texto": "Todo gira en torno al número **tres**: **tres partes** (**Infierno, Purgatorio, Cielo**), **33 cantos** cada una, versos en **tercetos** y **tres personajes**: **Dante, Virgilio y Beatrice**.",
+      "fuente": "Unidad Edad Media (PDF), p. 26, §2.3"
+    },
+    {
+      "id": "lit-pk-147",
+      "temaId": "lit-med-dante",
+      "texto": "**Infierno**: guiado por **Virgilio**, Dante baja por **nueve círculos** hasta **Lucifer**. El primero es para los **nacidos antes de Cristo**; los demás, para pecados: lujuria, gula, avaricia, ira y pereza, herejía, violencia, fraude y **traición** (el peor, el de Lucifer).",
+      "fuente": "Unidad Edad Media (PDF), p. 28, §2.3"
+    },
+    {
+      "id": "lit-pk-148",
+      "temaId": "lit-med-dante",
+      "texto": "**Purgatorio**: una **montaña** de cumbre plana con laderas escalonadas, **simétrica al Infierno**; en cada cornisa se purgan pecados, y en la cumbre aparece **Beatrice**.",
+      "fuente": "Unidad Edad Media (PDF), p. 28, §2.3"
+    },
+    {
+      "id": "lit-pk-149",
+      "temaId": "lit-med-dante",
+      "texto": "**Paraíso**: Dante se despide de Virgilio; **Beatrice** lo guía por **nueve esferas celestes**. Tres **apóstoles** lo examinan y llega a contemplar la **Santísima Trinidad** y a **Dios**.",
+      "fuente": "Unidad Edad Media (PDF), p. 28, §2.3"
+    },
+    {
+      "id": "lit-pk-150",
+      "temaId": "lit-med-dante",
+      "texto": "Texto, **Infierno, canto III**: la inscripción de la puerta, «**Los que entrasteis perded toda esperanza**». Virgilio anima a Dante a dejar su **cobardía**. Dentro oyen suspiros y llantos de las almas que vivieron «**sin gloria y sin infamia**», rechazadas por el cielo y por el infierno.",
+      "fuente": "Unidad Edad Media (PDF), p. 29, texto"
+    },
+    {
+      "id": "lit-pk-151",
+      "temaId": "lit-med-dante",
+      "texto": "Actividad: **dialogan Dante** (el protagonista, que pregunta y se asusta) y **Virgilio** (el «Maestro», guía que explica y conforta). Rasgo del Infierno en el texto: el **dolor** y el ruido (llantos, gritos, blasfemias) en un aire **eternamente oscuro**.",
+      "fuente": "Unidad Edad Media (PDF), p. 29–30, texto y actividad"
+    },
+    {
+      "id": "lit-pk-152",
+      "temaId": "lit-med-boccaccio",
+      "texto": "**Boccaccio**, **Decamerón** (**1351-1353**): mezcla técnica y fantasía **medieval** con elementos **renacentistas**. Canto al **amor y al goce de la vida**; refleja el **mundo burgués**, pero también exalta el **amor cortés** y la virtud.",
+      "fuente": "Unidad Edad Media (PDF), p. 31, §2.3"
+    },
+    {
+      "id": "lit-pk-153",
+      "temaId": "lit-med-boccaccio",
+      "texto": "**Marco narrativo**: **cien relatos** unidos por un hilo conductor: **siete mujeres y siete hombres** huyen de la **peste negra** y durante **diez días** cuentan un cuento cada uno. Ojo: 7 + 7 = 14 narradores × 10 días daría 140 cuentos, no 100.",
+      "fuente": "Unidad Edad Media (PDF), p. 31, §2.3"
+    },
+    {
+      "id": "lit-pk-154",
+      "temaId": "lit-med-boccaccio",
+      "texto": "Ambientado en la **Italia** de los siglos **XIII-XIV**; desfilan tipos humanos (el **simple**, el **burlador sinvergüenza**, el **fraile lascivo**): un **retrato crítico** de la sociedad italiana.",
+      "fuente": "Unidad Edad Media (PDF), p. 31, §2.3"
+    },
+    {
+      "id": "lit-pk-155",
+      "temaId": "lit-med-boccaccio",
+      "texto": "Tres temas principales: el **amor** (sensual pero no obsceno; lleva a la locura o al sacrificio), la **inteligencia** (de la astucia del delincuente al sentido común) y la **crítica de las costumbres**.",
+      "fuente": "Unidad Edad Media (PDF), p. 32, §2.3"
+    },
+    {
+      "id": "lit-pk-156",
+      "temaId": "lit-med-boccaccio",
+      "texto": "Boccaccio **quería quemar** su obra, pero tuvo tanto éxito que **Petrarca la tradujo al latín** y la burguesía la acogió con entusiasmo.",
+      "fuente": "Unidad Edad Media (PDF), p. 32, §2.3"
+    },
+    {
+      "id": "lit-pk-157",
+      "temaId": "lit-med-boccaccio",
+      "texto": "Texto (jornada **VI**, narración **6**): **Michele Scalza** apuesta una cena a que los **Baronci** son los hombres más **nobles** porque son **los más antiguos**. Su argumento: Dios los hizo cuando **aún aprendía a pintar**, y por eso son tan **feos**. Tesis irónica: la nobleza por antigüedad, convertida en burla.",
+      "fuente": "Unidad Edad Media (PDF), p. 33–35, texto y actividad"
+    },
+    {
+      "id": "lit-pk-158",
+      "temaId": "lit-med-chaucer",
+      "texto": "**Geoffrey Chaucer**, **Los cuentos de Canterbury** (**1386-1389**): obra fundamental de la narrativa **inglesa** del siglo XIV.",
+      "fuente": "Unidad Edad Media (PDF), p. 36, §2.3"
+    },
+    {
+      "id": "lit-pk-159",
+      "temaId": "lit-med-chaucer",
+      "texto": "**Marco**: **veinticuatro relatos**; un grupo de **peregrinos** cuenta historias durante el camino de **Londres a Canterbury**.",
+      "fuente": "Unidad Edad Media (PDF), p. 36, §2.3"
+    },
+    {
+      "id": "lit-pk-160",
+      "temaId": "lit-med-chaucer",
+      "texto": "Personajes muy variados retratados con **ironía** (caballero, fraile mendicante, monje, carpintero, estudiante...). Temas: hechos recientes, tradición, cuentos **sensuales y obscenos** y ataques a los **clérigos**. Tono **entre serio y burlesco**: retrato de la sociedad inglesa.",
+      "fuente": "Unidad Edad Media (PDF), p. 36, §2.3"
+    },
+    {
+      "id": "lit-pk-161",
+      "temaId": "lit-med-chaucer",
+      "texto": "Texto: **Absalón**, enamorado de **Alison**, la mujer del **carpintero**, recibe una burla de ella y de **Nicolás**. Se venga con un **hierro candente**; el carpintero, que temía un **diluvio como el de Noé**, corta la soga y cae, y todo el pueblo lo toma por **loco**.",
+      "fuente": "Unidad Edad Media (PDF), p. 37–38, texto"
+    },
+    {
+      "id": "lit-pk-162",
+      "temaId": "lit-med-mil",
+      "texto": "**Las mil y una noches** (ss. **IX-XV**): enorme colección de cuentos de la literatura **árabe**, de tradición **oral**, con gran influencia universal. Temas de lo **fantástico** a lo **realista**, de lo **picaresco** a lo **cortesano**, de lo **moralizador** a lo **lúdico**.",
+      "fuente": "Unidad Edad Media (PDF), p. 39, §2.3"
+    },
+    {
+      "id": "lit-pk-163",
+      "temaId": "lit-med-mil",
+      "texto": "**Marco**: el **rey de Persia**, tras matar a su esposa por **infiel**, ejecuta cada mañana a la doncella con la que pasa la noche. **Scheherezade** le cuenta cada noche un cuento que deja **incompleto**, y así **aplaza su muerte**.",
+      "fuente": "Unidad Edad Media (PDF), p. 39, §2.3"
+    },
+    {
+      "id": "lit-pk-164",
+      "temaId": "lit-med-mil",
+      "texto": "Tras **mil y una noches** se queda sin cuentos y pide al rey que cambie de decisión: él **detiene las ejecuciones** y la hace su **esposa favorita**.",
+      "fuente": "Unidad Edad Media (PDF), p. 39, §2.3"
+    },
+    {
+      "id": "lit-pk-165",
+      "temaId": "lit-med-mil",
+      "texto": "Texto, **el pescador y el efrit**: el pescador, con **astucia**, le hace dudar de que quepa en el jarrón; el efrit vuelve a entrar y el pescador lo **encierra** con el sello de **Soleimán**. Schahrazada interrumpe el relato al llegar **la mañana**: ese es el **truco** del marco.",
+      "fuente": "Unidad Edad Media (PDF), p. 40, texto"
+    },
+    {
+      "id": "lit-pk-166",
+      "temaId": "lit-med-mil",
+      "texto": "Los **tres grandes marcos narrativos** del tema: **Decamerón** (refugio de la **peste**, 100 cuentos), **Cuentos de Canterbury** (**peregrinación**, 24 relatos) y **Las mil y una noches** (**Scheherezade** contra la muerte).",
+      "fuente": "Unidad Edad Media (PDF), p. 31, 36 y 39, §2.3"
+    }
+  ],
+  "pildoras": [],
+  "preguntas": []
+}

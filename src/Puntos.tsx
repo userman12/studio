@@ -10,6 +10,7 @@ const EJEMPLOS: Record<Materia['id'], string> = {
   epica: 'Ej.: pietas, Dido, hexámetro…',
   latin: 'Ej.: sub-, encima de…',
   filosofia: 'Ej.: mayéutica, arjé…',
+  literatura: 'Ej.: pietas, Hado, catarsis…',
 };
 
 const plano = (t: string) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\*\*/g, '');

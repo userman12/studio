@@ -12,6 +12,7 @@ import { Progreso } from './Progreso';
 import { EjercicioPrefijos, LatinLayout, Prefijos, resumenLatin } from './Latin';
 import { Arte, OBRAS } from './Arte';
 import filosofia from './data/filosofia.json';
+import literatura from './data/literatura.json';
 import s from './ui.module.css';
 
 export const MATERIAS: Record<MateriaId, Materia> = {
@@ -19,6 +20,7 @@ export const MATERIAS: Record<MateriaId, Materia> = {
   economia: economia as Materia,
   filosofia: filosofia as Materia,
 };
+const LITERATURA = literatura as unknown as Materia; // empty pildoras/preguntas infer never[]
 
 /** Renders **bold** as a highlighter stroke. Text only — never HTML. */
 export function Md({ text }: { text: string }) {
@@ -90,6 +92,10 @@ function Home() {
           );
         })}
         <LatinCard />
+        <Link to="/literatura" className={`${s.subject} ${s.literatura}`}>
+          <h2 className={s.subjectName}><mark className={s.hl}>{LITERATURA.nombre}</mark></h2>
+          <span className={s.muted}>{LITERATURA.temas.length} temas · {LITERATURA.puntosClave.length} puntos de teoría · libro del trimestre: la Eneida</span>
+        </Link>
         <Link to="/arte" className={`${s.subject} ${s.arte}`}>
           <h2 className={s.subjectName}><mark className={s.hl}>Arte</mark></h2>
           <span className={s.muted}>{OBRAS.length} comentarios de obras, con foto</span>
@@ -140,6 +146,20 @@ function MateriaLayout() {
   );
 }
 
+function LiteraturaLayout() {
+  return (
+    <Shell>
+      <div className={s.literatura}>
+        <h1 className={s.pageTitle}><mark className={s.hl}>{LITERATURA.nombre}</mark></h1>
+        <nav className={s.tabs} aria-label="Secciones">
+          <NavLink to="teoria" className={({ isActive }) => (isActive ? s.tabActive : s.tab)}>Teoría</NavLink>
+        </nav>
+        <Outlet context={LITERATURA} />
+      </div>
+    </Shell>
+  );
+}
+
 export default function App() {
   return (
     <HashRouter>
@@ -154,6 +174,10 @@ export default function App() {
           <Route path="epica/teoria" element={<Puntos />} />
           <Route path="epica/pildoras" element={<Pildoras />} />
           <Route path="epica/quiz" element={<Quiz />} />
+        </Route>
+        <Route path="/literatura" element={<LiteraturaLayout />}>
+          <Route index element={<Navigate to="teoria" replace />} />
+          <Route path="teoria" element={<Puntos />} />
         </Route>
         <Route path="/:materia" element={<MateriaLayout />}>
           <Route index element={<Navigate to="puntos" replace />} />
