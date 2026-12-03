@@ -1,0 +1,1571 @@
+{
+  "id": "storia",
+  "nombre": "Storia",
+  "temas": [
+    {
+      "id": "s-meso",
+      "titulo": "La Mesopotamia, terra tra due fiumi",
+      "orden": 1
+    },
+    {
+      "id": "s-mezzaluna",
+      "titulo": "Perché proprio la Mezzaluna fertile?",
+      "orden": 2
+    },
+    {
+      "id": "s-scrittura",
+      "titulo": "La scrittura cuneiforme",
+      "orden": 3
+    },
+    {
+      "id": "s-sumeri",
+      "titulo": "I Sumeri: città, re e templi",
+      "orden": 4
+    },
+    {
+      "id": "s-sumeri-vita",
+      "titulo": "I Sumeri: società, cibo e scoperte",
+      "orden": 5
+    },
+    {
+      "id": "s-accadi",
+      "titulo": "Gli Accadi e Sargon il Grande",
+      "orden": 6
+    },
+    {
+      "id": "s-babilonia",
+      "titulo": "Babilonia e Hammurabi",
+      "orden": 7
+    },
+    {
+      "id": "s-assiri",
+      "titulo": "Gli Assiri",
+      "orden": 8
+    },
+    {
+      "id": "s-neobab",
+      "titulo": "La «rinascita» babilonese",
+      "orden": 9
+    },
+    {
+      "id": "s-nilo",
+      "titulo": "L'Egitto, «dono del Nilo»",
+      "orden": 10
+    },
+    {
+      "id": "s-origini",
+      "titulo": "Le origini dell'Egitto e l'unificazione",
+      "orden": 11
+    },
+    {
+      "id": "s-antico-medio",
+      "titulo": "Antico regno, Medio regno e Hyksos",
+      "orden": 12
+    },
+    {
+      "id": "s-nuovo",
+      "titulo": "Il Nuovo regno: tombe, Akhenaton e Nefertiti",
+      "orden": 13
+    },
+    {
+      "id": "s-fine",
+      "titulo": "Ramesse II e la decadenza",
+      "orden": 14
+    }
+  ],
+  "puntosClave": [
+    {
+      "id": "s-meso-p1",
+      "temaId": "s-meso",
+      "texto": "**Mesopotamia** è un nome greco che vuol dire «**terra in mezzo ai fiumi**» (mésos = in mezzo, potamós = fiume). È la regione dell'Asia tra i fiumi **Tigri** ed **Eufrate**, più o meno l'attuale **Iraq**, e fa parte della **Mezzaluna fertile**.",
+      "fuente": "Cap. 2, §1 · Fra Tigri ed Eufrate"
+    },
+    {
+      "id": "s-meso-p2",
+      "temaId": "s-meso",
+      "texto": "Era una terra **fertile**, per questo è sempre stata meta di **migrazioni e invasioni** dei popoli vicini.",
+      "fuente": "Cap. 2, §1 · Fra Tigri ed Eufrate"
+    },
+    {
+      "id": "s-meso-p3",
+      "temaId": "s-meso",
+      "texto": "Le civiltà nate lungo i fiumi (come quella mesopotamica e quella egizia) si chiamano **civiltà potamiche** o **idrauliche**: sono cresciute grazie alla capacità di sfruttare l'acqua dei fiumi.",
+      "fuente": "Cap. 2, §1 · Fra Tigri ed Eufrate"
+    },
+    {
+      "id": "s-meso-p4",
+      "temaId": "s-meso",
+      "texto": "Tra **maggio e giugno** Tigri ed Eufrate straripano e lasciano sul terreno il **limo**, un fango che rende la terra adatta alle **graminacee**: frumento, miglio e soprattutto **orzo**.",
+      "fuente": "Cap. 2, §1 · Fra Tigri ed Eufrate"
+    },
+    {
+      "id": "s-meso-p5",
+      "temaId": "s-meso",
+      "texto": "Dalla fine del **IV millennio a.C.** i **Sumeri**, abitanti della bassa Mesopotamia, capirono che potevano trattenere l'acqua per irrigare anche nei periodi di siccità: costruirono **dighe, canali e depositi d'acqua**.",
+      "fuente": "Cap. 2, §1 · Fra Tigri ed Eufrate"
+    },
+    {
+      "id": "s-meso-p6",
+      "temaId": "s-meso",
+      "texto": "Conseguenze del controllo delle acque. **Tecnologia**: aratro tirato da buoi, falce al posto della zappa, imbuti per la semina. **Economia**: si producevano **eccedenze** (più cibo del necessario), quindi non tutti dovevano fare i contadini: nasce la **specializzazione del lavoro** (artigiani, servizi). Il villaggio diventa **città**: la Mesopotamia è la **culla dell'urbanesimo**.",
+      "fuente": "p. 46 · Società e cultura mesopotamiche"
+    },
+    {
+      "id": "s-meso-p7",
+      "temaId": "s-meso",
+      "texto": "Le città avevano bisogno di **sovrani** (guida politica e militare) e di **sacerdoti** (a capo dei riti); a volte erano la stessa persona. Registrare dati e scambi portò all'invenzione della **scrittura**.",
+      "fuente": "p. 46 · Società e cultura mesopotamiche"
+    },
+    {
+      "id": "s-meso-p8",
+      "temaId": "s-meso",
+      "texto": "La Mesopotamia fu un **crocevia di popoli**: Sumeri, Accadi, Babilonesi, Assiri e altri si alternarono al potere mescolando religione, scienza e tecniche. Per questo è difficile capire cosa abbia inventato ciascun popolo.",
+      "fuente": "p. 46 · Società e cultura mesopotamiche"
+    },
+    {
+      "id": "s-meso-p9",
+      "temaId": "s-meso",
+      "texto": "Lo storico **Hrouda** spiega: la Mesopotamia produceva molte eccedenze da scambiare, ma era **povera di metalli, pietre preziose e oro** (aveva solo bitume, pietre calcaree e argilla). Per i vicini era il «**Paradiso nell'Eden**» (Eden in sumerico vuol dire «steppa, deserto»): attirava popoli e quindi **guerre**.",
+      "fuente": "p. 47 · T3 Hrouda, La storia mesopotamica"
+    },
+    {
+      "id": "s-meso-p10",
+      "temaId": "s-meso",
+      "texto": "Sempre Hrouda: la storia mesopotamica è un **susseguirsi di popoli** (Sumeri, Accadi, Amorrei, Cassiti, Assiri, Hurriti, Aramei, Persiani, Greci, Parti, Sasanidi) fino all'arrivo dell'islam. La Mesopotamia aveva **confini aperti** e tante idee diverse; l'**Egitto** era più **chiuso** e la sua arte più uniforme.",
+      "fuente": "p. 47 · T3 Hrouda, La storia mesopotamica"
+    },
+    {
+      "id": "s-mezzaluna-p1",
+      "temaId": "s-mezzaluna",
+      "texto": "La Mezzaluna fertile è la **culla della civiltà**: qui ci sono le prime tracce di **agricoltura e allevamento**.",
+      "fuente": "p. 50 · Perché la Mezzaluna fertile ha ospitato le prime civiltà?"
+    },
+    {
+      "id": "s-mezzaluna-p2",
+      "temaId": "s-mezzaluna",
+      "texto": "Qui Sumeri, Assiri, Babilonesi e Hittiti realizzarono **invenzioni fondamentali**: la **ruota**, il **tornio** e la **scrittura**, oltre ai primi **codici di leggi** e allo **Stato centralizzato**.",
+      "fuente": "p. 50 · Perché la Mezzaluna fertile ha ospitato le prime civiltà?"
+    },
+    {
+      "id": "s-mezzaluna-p3",
+      "temaId": "s-mezzaluna",
+      "texto": "Merito delle **piante annuali** con semi commestibili, come **cereali e legumi**: invece di fare fusti legnosi, usano l'energia per fare **semi grossi** e nutrienti. Crescevano spontanei farro, frumento, orzo, lino, ceci, piselli e lenticchie.",
+      "fuente": "p. 50 · Perché la Mezzaluna fertile ha ospitato le prime civiltà?"
+    },
+    {
+      "id": "s-mezzaluna-p4",
+      "temaId": "s-mezzaluna",
+      "texto": "C'erano anche animali selvatici adatti all'**allevamento**: **mucche, maiali, capre e pecore**.",
+      "fuente": "p. 50 · Perché la Mezzaluna fertile ha ospitato le prime civiltà?"
+    },
+    {
+      "id": "s-mezzaluna-p5",
+      "temaId": "s-mezzaluna",
+      "texto": "La regione ha una grande **biodiversità** (varietà di esseri viventi) perché ha ambienti molto diversi: dal **mar Morto** (il punto più basso del mondo) al **Caucaso** (oltre 5000 m). Se una calamità distruggeva i raccolti, si trovavano **cibi alternativi**.",
+      "fuente": "p. 50 · Perché la Mezzaluna fertile ha ospitato le prime civiltà?"
+    },
+    {
+      "id": "s-mezzaluna-p6",
+      "temaId": "s-mezzaluna",
+      "texto": "Verso il **5000 a.C.** il clima divenne più secco: chi viveva sui rilievi si spostò **lungo i fiumi**, le cui piene rendevano fertile il suolo.",
+      "fuente": "p. 50 · Perché la Mezzaluna fertile ha ospitato le prime civiltà?"
+    },
+    {
+      "id": "s-scrittura-p1",
+      "temaId": "s-scrittura",
+      "texto": "La **scrittura** nacque intorno al **3000 a.C.** presso i **Sumeri** per **registrare i prodotti** scambiati e distribuiti nei commerci.",
+      "fuente": "p. 46 · Il mondo di allora: la scrittura cuneiforme"
+    },
+    {
+      "id": "s-scrittura-p2",
+      "temaId": "s-scrittura",
+      "texto": "Si chiama **cuneiforme** perché si scriveva con uno **stilo di canna** tagliato a becco che lasciava sulle **tavolette d'argilla** segni a forma di **piccoli cunei**.",
+      "fuente": "p. 46 · Il mondo di allora: la scrittura cuneiforme"
+    },
+    {
+      "id": "s-scrittura-p3",
+      "temaId": "s-scrittura",
+      "texto": "Si contende con i **geroglifici egizi** il titolo di scrittura più antica. Passò dai Sumeri agli **Accadi**, ad altri popoli mesopotamici e dell'Asia Minore, e si usò anche sulla pietra.",
+      "fuente": "p. 46 · Il mondo di allora: la scrittura cuneiforme"
+    },
+    {
+      "id": "s-scrittura-p4",
+      "temaId": "s-scrittura",
+      "texto": "Evoluzione: prima **pittografica** (disegni di oggetti), poi **ideografica** (segni per oggetti e idee: lo stesso segno = «piede» e «camminare») e in parte **fonetica** (segni per i suoni). I segni passarono da migliaia a **poche centinaia**.",
+      "fuente": "p. 46 · Il mondo di allora: la scrittura cuneiforme"
+    },
+    {
+      "id": "s-scrittura-p5",
+      "temaId": "s-scrittura",
+      "texto": "Si usavano anche combinazioni come i **rebus**: il segno «pane» vicino a «bocca» voleva dire «**mangiare**».",
+      "fuente": "p. 46 · Il mondo di allora: la scrittura cuneiforme"
+    },
+    {
+      "id": "s-scrittura-p6",
+      "temaId": "s-scrittura",
+      "texto": "Scrivevano gli **scribi**, professionisti importanti della burocrazia del palazzo: la scrittura era una scienza difficile, considerata **nobile**. I testi sumerici sono soprattutto **elenchi di oggetti**; quelli accadici parlano di economia, politica e leggi.",
+      "fuente": "p. 46 · Il mondo di allora: la scrittura cuneiforme"
+    },
+    {
+      "id": "s-sumeri-p1",
+      "temaId": "s-sumeri",
+      "texto": "Il nome **Sumeri** viene da **Shumer**, che indicava la **Mesopotamia meridionale**. Arrivarono con una **migrazione**, ma non si sa da dove: forse dal nord della Mesopotamia, dall'Asia centrale o dall'Estremo Oriente.",
+      "fuente": "p. 47 · I Sumeri"
+    },
+    {
+      "id": "s-sumeri-p2",
+      "temaId": "s-sumeri",
+      "texto": "Intorno al **3000 a.C.** avevano già fondato molte città: **Uruk** (la più grande e antica), **Ur**, **Eridu**, **Kish** e **Lagash**, costruite in **mattoni crudi** vicino ai fiumi o ai canali. È la prima **civiltà urbana e sedentaria** della storia.",
+      "fuente": "p. 47 · I Sumeri"
+    },
+    {
+      "id": "s-sumeri-p3",
+      "temaId": "s-sumeri",
+      "texto": "I Sumeri non ebbero un unico Stato: erano divisi in **città-stato**, cioè Stati indipendenti formati da una città e dal piccolo territorio intorno. Tra loro ci furono alleanze e guerre; **Uruk** dominò al tempo del mitico **Gilgamesh**, **Umma** con il re **Lugalzaggisi** (circa 2350 a.C.).",
+      "fuente": "p. 47 · I Sumeri"
+    },
+    {
+      "id": "s-sumeri-p4",
+      "temaId": "s-sumeri",
+      "texto": "A capo di ogni città c'era un **sovrano** con poteri politici, militari e **religiosi**: si parla di **teocrazia** (dal greco theós «dio» e krátos «potere»), cioè potere esercitato in nome di un dio. Il re era detto **lugal** («grande uomo») e a volte **en** («gran sacerdote»).",
+      "fuente": "p. 51 · Re e sacerdoti; Palazzo e tempio"
+    },
+    {
+      "id": "s-sumeri-p5",
+      "temaId": "s-sumeri",
+      "texto": "Due edifici centrali: il **palazzo** (re, famiglia, funzionari, schiavi, ma anche **magazzini** di prodotti e **botteghe artigiane**) e il **tempio**, dove i sacerdoti assicuravano il favore degli dèi in cambio di beni. Se serviva, re e sacerdoti **ridistribuivano** i beni al popolo.",
+      "fuente": "p. 51 · Re e sacerdoti; Palazzo e tempio"
+    },
+    {
+      "id": "s-sumeri-p6",
+      "temaId": "s-sumeri",
+      "texto": "La **ziqqurat** è una specie di **piramide** a gradoni in **mattoni crudi**, con un tempietto in cima e una scalinata esterna. Aveva **funzione religiosa**: la sua altezza simboleggiava il contatto tra «**cielo e terra**».",
+      "fuente": "p. 51 · Luoghi: la ziqqurat e la Torre di Babele"
+    },
+    {
+      "id": "s-sumeri-p7",
+      "temaId": "s-sumeri",
+      "texto": "La ziqqurat è collegata alla **Torre di Babele** della Bibbia, forse ispirata all'**Etemenanki** di Babilonia. La meglio conservata è quella di **Ur**, costruita dal re **Ur-Nammu** e scoperta dall'archeologo **Woolley**: è alta ancora **20 m**.",
+      "fuente": "p. 51 · Luoghi: la ziqqurat e la Torre di Babele"
+    },
+    {
+      "id": "s-sumeri-vita-p1",
+      "temaId": "s-sumeri-vita",
+      "texto": "**Società sumera**: in cima **re e sacerdoti**; poi i potenti **funzionari di palazzo**; più in basso **mercanti, artigiani, pastori e contadini**; infine gli **schiavi**, spesso contadini che non avevano pagato un **debito**.",
+      "fuente": "p. 52 · La società sumerica; Cultura materiale"
+    },
+    {
+      "id": "s-sumeri-vita-p2",
+      "temaId": "s-sumeri-vita",
+      "texto": "Grazie all'**irrigazione** agricoltura e allevamento andavano bene e la **dieta era varia**: lo storico **Bottéro** parla della «**più antica cucina del mondo**».",
+      "fuente": "p. 52 · La società sumerica; Cultura materiale"
+    },
+    {
+      "id": "s-sumeri-vita-p3",
+      "temaId": "s-sumeri-vita",
+      "texto": "Si mangiavano cereali, verdure, frutta (soprattutto **datteri**), carne, pesce, perfino **cavallette**; si addolciva con il **miele**. Il cibo si conservava **seccandolo**, **affumicandolo** o **sotto sale**. La bevanda nazionale era la **birra**, fatta con il malto.",
+      "fuente": "p. 52 · T4 Bottéro, Che cosa si mangiava in Mesopotamia?"
+    },
+    {
+      "id": "s-sumeri-vita-p4",
+      "temaId": "s-sumeri-vita",
+      "texto": "I Sumeri lavoravano i **metalli**: fondendo **rame e stagno** ottennero il **bronzo**. Forse furono i primi a costruire **carri con ruote** di legno e cuoio.",
+      "fuente": "p. 53 · Cultura dei Sumeri"
+    },
+    {
+      "id": "s-sumeri-vita-p5",
+      "temaId": "s-sumeri-vita",
+      "texto": "Mancavano **legno e pietra**, così usarono i **mattoni di argilla cruda** (seccata al sole) per costruire le ziqqurat.",
+      "fuente": "p. 53 · Cultura dei Sumeri"
+    },
+    {
+      "id": "s-sumeri-vita-p6",
+      "temaId": "s-sumeri-vita",
+      "texto": "Osservando il cielo svilupparono l'**astronomia**, un **calendario lunare** e il **sistema sessagesimale** (basato sul 60), che usiamo ancora per misurare il **tempo** e gli **angoli**.",
+      "fuente": "p. 53 · Cultura dei Sumeri"
+    },
+    {
+      "id": "s-sumeri-vita-p7",
+      "temaId": "s-sumeri-vita",
+      "texto": "Religione: crearono **miti** per spiegare l'origine dell'universo e adoravano dèi **antropomorfi**, cioè con aspetto umano, che rappresentavano le forze della natura.",
+      "fuente": "p. 53 · Cultura dei Sumeri"
+    },
+    {
+      "id": "s-accadi-p1",
+      "temaId": "s-accadi",
+      "texto": "Le città sumere erano sempre in **guerra** tra loro: la guerra serviva ai re per mostrare la propria forza, conquistare terre e fare razzie. Ma così i Sumeri si **indebolirono**.",
+      "fuente": "p. 53 · Gli Accadi"
+    },
+    {
+      "id": "s-accadi-p2",
+      "temaId": "s-accadi",
+      "texto": "Intanto arrivavano popoli che parlavano **lingue semitiche** (secondo la Bibbia discendenti di **Sem**, figlio di Noè). Tra questi gli **Accadi**, della Mesopotamia centrale, che verso il **2350 a.C.** attaccarono i Sumeri guidati da **Sargon il Grande**.",
+      "fuente": "p. 53 · Gli Accadi"
+    },
+    {
+      "id": "s-accadi-p3",
+      "temaId": "s-accadi",
+      "texto": "Sargon conquistò **Uruk**, fondò la città di **Akkad** (forse vicino a Baghdad) e creò il **primo impero** della storia: un vasto territorio con popoli diversi sotto **un'unica autorità**. Sottomise anche **Mari** ed **Ebla**; i suoi successori arrivarono dal **golfo Persico al Mediterraneo**.",
+      "fuente": "p. 54 · Gli Accadi"
+    },
+    {
+      "id": "s-accadi-p4",
+      "temaId": "s-accadi",
+      "texto": "Gli Accadi si **fusero con i Sumeri** e ne presero la cultura, ma governarono in modo più **autoritario e militare**, limitando i sacerdoti. La **lingua accadica** prese il sopravvento sul sumerico.",
+      "fuente": "p. 54 · Gli Accadi"
+    },
+    {
+      "id": "s-accadi-p5",
+      "temaId": "s-accadi",
+      "texto": "Dopo meno di due secoli arrivarono i **Gutei**, tribù feroci dei **monti Zagros** (tra Iraq e Iran): l'impero accadico **cadde dopo il 2200 a.C.**",
+      "fuente": "p. 54 · Gli Accadi"
+    },
+    {
+      "id": "s-babilonia-p1",
+      "temaId": "s-babilonia",
+      "texto": "Caduti gli Accadi e cacciati i Gutei, le città sumere tornarono indipendenti e a farsi la guerra, finché prevalse **Ur** con il re **Ur-Nammu** (circa 2112-2095 a.C.). Intanto gli **Amorrei**, di lingua semitica, occupavano la regione **in modo pacifico**.",
+      "fuente": "p. 54 · La supremazia di Babilonia"
+    },
+    {
+      "id": "s-babilonia-p2",
+      "temaId": "s-babilonia",
+      "texto": "Il re amorreo **Hammurabi** (1792-1750 a.C.) fece di **Babilonia**, sul medio Eufrate, la capitale di un **impero**. Conquistò Larsa e Uruk, distrusse **Mari** e controllò l'Assiria.",
+      "fuente": "p. 54 · La supremazia di Babilonia"
+    },
+    {
+      "id": "s-babilonia-p3",
+      "temaId": "s-babilonia",
+      "texto": "Hammurabi non fu solo un guerriero ma anche un **buon amministratore** e un **sovrano giusto**: fece costruire opere pubbliche e sotto di lui agricoltura, artigianato e commerci **prosperarono**.",
+      "fuente": "p. 54 · La supremazia di Babilonia"
+    },
+    {
+      "id": "s-babilonia-p4",
+      "temaId": "s-babilonia",
+      "texto": "È famoso per il **Codice di Hammurabi**, una delle raccolte di leggi più antiche e complete. Le pene erano dure e spesso seguivano la **legge del taglione** (chi ferisce viene punito con la stessa ferita). Però avere leggi **scritte e note a tutti** limitava gli **abusi** di potere.",
+      "fuente": "p. 55 · Il Codice di Hammurabi"
+    },
+    {
+      "id": "s-babilonia-p5",
+      "temaId": "s-babilonia",
+      "texto": "Il Codice è inciso su una **stele** di diorite trovata nel **1901 a Susa** (Iran), oggi al **Louvre**: ha **282 articoli** in caratteri cuneiformi e lingua accadica. Hammurabi dice di averlo scritto per volere del dio **Marduk**, «perché il potente non opprimesse il debole».",
+      "fuente": "p. 55 · Il Codice di Hammurabi"
+    },
+    {
+      "id": "s-babilonia-p6",
+      "temaId": "s-babilonia",
+      "texto": "La **società babilonese** era divisa in tre gruppi: **uomini liberi** (awilum: nobili, mercanti, proprietari), **dipendenti** (mushkenum: artigiani e contadini di palazzo o tempio) e **schiavi** (wardum: prigionieri di guerra o debitori). Un medico era pagato di più se guariva un uomo libero che uno schiavo.",
+      "fuente": "p. 55 · La società babilonese"
+    },
+    {
+      "id": "s-babilonia-p7",
+      "temaId": "s-babilonia",
+      "texto": "Hammurabi diffuse il culto di **Marduk**, prima dio «secondario», come protettore dell'impero; il suo tempio era l'**Esagila**. Dopo Hammurabi l'impero si sgretolò: arrivarono gli **Hittiti** dall'Anatolia e i **Cassiti**, che governarono Babilonia per circa **cinque secoli** dal 1550 a.C., ma la città restò un centro di cultura.",
+      "fuente": "p. 56 · Il primato di Marduk; La Mesopotamia dopo Hammurabi"
+    },
+    {
+      "id": "s-assiri-p1",
+      "temaId": "s-assiri",
+      "texto": "Gli **Assiri** vivevano nell'**alta Mesopotamia**, lungo l'alto corso del **Tigri**, dove fondarono **Assur** (dal nome del loro dio principale) e **Ninive**. Erano un popolo **guerriero**, parlavano accadico e scrivevano in cuneiforme.",
+      "fuente": "p. 57 · Gli Assiri"
+    },
+    {
+      "id": "s-assiri-p2",
+      "temaId": "s-assiri",
+      "texto": "Tre fasi: **Antico impero** (circa 1950-1365 a.C., capitale Assur), **Medio impero** (1365-932 a.C., controlla Babilonia) e **Nuovo impero** (932-612 a.C., dal golfo Persico al Mediterraneo fino all'Egitto).",
+      "fuente": "p. 57 · Gli Assiri"
+    },
+    {
+      "id": "s-assiri-p3",
+      "temaId": "s-assiri",
+      "texto": "**Assurnasirpal II** (883-859 a.C.) iniziò l'espansione con campagne brutali e tributi, e spostò la capitale a **Kalkhu** (oggi Nimrud). **Tiglatpileser III** (745-727 a.C.) organizzò l'impero con **governatori** nominati dal re e un **esercito permanente**; conquistò la Siria (Damasco, 732 a.C.).",
+      "fuente": "p. 57 · Gli Assiri"
+    },
+    {
+      "id": "s-assiri-p4",
+      "temaId": "s-assiri",
+      "texto": "**Sargon II** e suo figlio **Sennacherib** allargarono l'impero; Sennacherib **distrusse Babilonia** ribelle nel **689 a.C.** e la capitale passò a **Ninive**.",
+      "fuente": "p. 58 · Assurbanipal; Le ragioni della fine"
+    },
+    {
+      "id": "s-assiri-p5",
+      "temaId": "s-assiri",
+      "texto": "Con **Assurbanipal** (668-626 a.C.) l'impero raggiunse la **massima espansione** (conquista dell'**Egitto**, distruzione di Susa) e un alto livello **culturale**: a Ninive creò una ricchissima **biblioteca** con migliaia di tavolette d'argilla.",
+      "fuente": "p. 58 · Assurbanipal; Le ragioni della fine"
+    },
+    {
+      "id": "s-assiri-p6",
+      "temaId": "s-assiri",
+      "texto": "Dopo lotte per il trono, **Caldei e Medi** distrussero Assur e poi **Ninive nel 612 a.C.** Perché crollò così in fretta? Era difficile «**tenere insieme**» popoli così diversi, e gli Assiri, **crudeli** (deportazioni, torture, stragi), non crearono alcun senso di appartenenza.",
+      "fuente": "p. 58 · Assurbanipal; Le ragioni della fine"
+    },
+    {
+      "id": "s-assiri-p7",
+      "temaId": "s-assiri",
+      "texto": "Gli Assiri furono i primi a fare **ruote di metallo**; i **carri da guerra** erano il cuore del loro esercito.",
+      "fuente": "p. 58 · Assurbanipal; Le ragioni della fine"
+    },
+    {
+      "id": "s-neobab-p1",
+      "temaId": "s-neobab",
+      "texto": "Alla fine del regno di Assurbanipal, **Nabopolassar**, di etnia **caldea**, si proclamò re di Babilonia, si alleò con i **Medi** e contribuì a far cadere gli Assiri: nacque l'**impero neobabilonese** (**625 a.C.**).",
+      "fuente": "p. 59 · La «rinascita» babilonese"
+    },
+    {
+      "id": "s-neobab-p2",
+      "temaId": "s-neobab",
+      "texto": "Il suo momento migliore fu con **Nabucodonosor II** (604-562 a.C.): nel **605 a.C.** sconfisse gli Egizi a **Karkemish** (Siria), conquistò il regno di **Giuda**, **distrusse Gerusalemme** e il tempio di Salomone nel **586 a.C.** e deportò gli **Ebrei** a Babilonia.",
+      "fuente": "p. 59 · La «rinascita» babilonese"
+    },
+    {
+      "id": "s-neobab-p3",
+      "temaId": "s-neobab",
+      "texto": "Babilonia divenne una città **immensa** e ricca. Lo si vede nella **Porta di Ishtar** (dea femminile più importante), una delle otto porte delle mura, oggi ricostruita al **Pergamonmuseum di Berlino**.",
+      "fuente": "p. 59 · La «rinascita» babilonese"
+    },
+    {
+      "id": "s-neobab-p4",
+      "temaId": "s-neobab",
+      "texto": "Fu però un'esperienza **breve**: nel **539 a.C.** il re persiano **Ciro II il Grande** sconfisse il re Nabonedo e conquistò Babilonia, governandola con **moderazione e tolleranza**.",
+      "fuente": "p. 59 · La «rinascita» babilonese"
+    },
+    {
+      "id": "s-nilo-p1",
+      "temaId": "s-nilo",
+      "texto": "Lo storico greco **Erodoto** chiamò l'Egitto «**dono del Nilo**»: senza il fiume la sua storia sarebbe stata diversissima. Per gli Egizi il Paese era fatto di tre elementi inseparabili: il **Nilo**, il **faraone** e il **popolo**.",
+      "fuente": "Cap. 3, §1 · L'Egitto, «dono del Nilo»"
+    },
+    {
+      "id": "s-nilo-p2",
+      "temaId": "s-nilo",
+      "texto": "Ogni anno il Nilo straripava e lasciava il **limo**, un fertilizzante naturale: come quella mesopotamica, la civiltà egizia è **potamica** o **idraulica**. (Attenzione: gli antichi abitanti sono gli **Egizi**, quelli di oggi gli **Egiziani**.)",
+      "fuente": "Cap. 3, §1 · L'Egitto, «dono del Nilo»"
+    },
+    {
+      "id": "s-nilo-p3",
+      "temaId": "s-nilo",
+      "texto": "La «**terra nera**», concimata dal fiume, era quella dove nacquero villaggi e città; la «**terra rossa**», cioè il **deserto**, non fu mai abitata stabilmente.",
+      "fuente": "Cap. 3, §1 · L'Egitto, «dono del Nilo»"
+    },
+    {
+      "id": "s-nilo-p4",
+      "temaId": "s-nilo",
+      "texto": "Confini: a **sud** la **Nubia** (oggi Sudan), a **ovest** il **deserto libico**, a **nord** il **Mediterraneo**, a **est** il **mar Rosso**. Questi confini diedero all'Egitto un certo **isolamento** e **stabilità**, al contrario della Mesopotamia, piena di invasioni.",
+      "fuente": "Cap. 3, §1 · L'Egitto, «dono del Nilo»"
+    },
+    {
+      "id": "s-nilo-p5",
+      "temaId": "s-nilo",
+      "texto": "Il **Nilo** è lungo quasi **7000 km**: nasce dall'unione del **Nilo Bianco** (dal lago Vittoria) e del **Nilo Azzurro** (dal lago Tana) vicino a **Khartoum**. Ha diverse **cateratte** (tratti poco profondi); dopo il Cairo si apre in un grande **delta**.",
+      "fuente": "p. 66 · Geostoria: l'Egitto e il Nilo"
+    },
+    {
+      "id": "s-nilo-p6",
+      "temaId": "s-nilo",
+      "texto": "L'Egitto non volle mai controllare direttamente i Paesi vicini: restò «legato» al suo fiume, pur avendo molti rapporti **commerciali** con il Medio Oriente.",
+      "fuente": "p. 66 · Geostoria: l'Egitto e il Nilo"
+    },
+    {
+      "id": "s-origini-p1",
+      "temaId": "s-origini",
+      "texto": "La storia egizia è lunghissima e si divide in periodi: **fase predinastica** (circa 3800-3100 a.C.), **protodinastica** (3100-2750), **Antico regno** (2750-2400), **Medio regno** (2160-1660), **Nuovo regno** (1580-1085). Tra un regno e l'altro ci sono i **periodi intermedi**, e alla fine la **decadenza**.",
+      "fuente": "p. 66 · Le vicende storiche; La fase predinastica"
+    },
+    {
+      "id": "s-origini-p2",
+      "temaId": "s-origini",
+      "texto": "Le date sono incerte perché gli Egizi non contavano gli anni da un punto fisso (come noi dalla nascita di Cristo), ma dal **primo anno di regno di ogni faraone**.",
+      "fuente": "p. 66 · Le vicende storiche; La fase predinastica"
+    },
+    {
+      "id": "s-origini-p3",
+      "temaId": "s-origini",
+      "texto": "**Fase predinastica**: nel IV millennio a.C. nascono villaggi che coltivano **grano e orzo** e allevano bovini e ovini. Grazie alle **opere idrauliche** la popolazione cresce, nascono città e la **scrittura**. Il **Basso Egitto** (il Delta, a nord) è fertile e ricco di commerci; l'**Alto Egitto** (a sud) è meno fertile. Erano **due regni** diversi.",
+      "fuente": "p. 66 · Le vicende storiche; La fase predinastica"
+    },
+    {
+      "id": "s-origini-p4",
+      "temaId": "s-origini",
+      "texto": "Verso il **3100 a.C.** **Menes**, re dell'Alto Egitto, avrebbe **unificato** il Paese e si sarebbe proclamato **faraone** (parola che all'inizio voleva dire «**casa grande**», cioè il palazzo). Inizia la prima delle **trenta dinastie**.",
+      "fuente": "p. 67 · La fase protodinastica; Antico regno"
+    },
+    {
+      "id": "s-origini-p5",
+      "temaId": "s-origini",
+      "texto": "Il potere del faraone era **assoluto** e **teocratico**: era considerato figlio del dio Sole **Ra** e adorato come un dio. Lo Stato era diviso in distretti, i **nòmi**, guidati da governatori, i **nomarchi**.",
+      "fuente": "p. 67 · La fase protodinastica; Antico regno"
+    },
+    {
+      "id": "s-origini-p6",
+      "temaId": "s-origini",
+      "texto": "Due documenti preziosi: la **Paletta di Narmer** (circa 3100 a.C.), dove il faraone porta da un lato la **corona bianca a bulbo** dell'Alto Egitto e dall'altro la **corona rossa piatta** del Basso Egitto: racconta l'**unificazione**. E la **Pietra di Palermo** (V dinastia), che elenca i nomi dei primi **faraoni** e le altezze delle **piene del Nilo**.",
+      "fuente": "p. 67 · Documenti: Paletta di Narmer e Pietra di Palermo"
+    },
+    {
+      "id": "s-antico-medio-p1",
+      "temaId": "s-antico-medio",
+      "texto": "Nell'**Antico regno** il faraone **Zoser** spostò la capitale da Thinis a **Menfi**, tra Alto e Basso Egitto. Iniziarono le guerre contro la **Nubia**.",
+      "fuente": "p. 67 · La fase protodinastica; Antico regno"
+    },
+    {
+      "id": "s-antico-medio-p2",
+      "temaId": "s-antico-medio",
+      "texto": "Con la **IV dinastia** i faraoni **Cheope, Chefren e Micerino** costruirono le grandi **piramidi** di **al-Giza**, le loro tombe. La parola «piramide» viene forse dal greco «a forma di fuoco».",
+      "fuente": "p. 67 · La fase protodinastica; Antico regno"
+    },
+    {
+      "id": "s-antico-medio-p3",
+      "temaId": "s-antico-medio",
+      "texto": "La **piramide di Cheope** è alta **138 metri**. Accanto a quella di Chefren c'è la **Sfinge**, metà **leone** e metà **uomo**, con il volto di Chefren: simbolo di **forza e intelligenza**. Le tombe servivano per l'aldilà ma anche per mostrare il **potere** del faraone.",
+      "fuente": "p. 68 · Il mondo di allora: Al-Giza e Luxor"
+    },
+    {
+      "id": "s-antico-medio-p4",
+      "temaId": "s-antico-medio",
+      "texto": "Dopo il **2400 a.C.** alcuni governatori (nomarchi) si ribellarono e si comportarono da re: senza un controllo comune delle acque arrivarono **carestie**. È il **primo periodo intermedio** (2400-2160 a.C.).",
+      "fuente": "p. 68 · Primo periodo intermedio; Medio regno"
+    },
+    {
+      "id": "s-antico-medio-p5",
+      "temaId": "s-antico-medio",
+      "texto": "Con il **Medio regno** (dal 2160 a.C.) l'Egitto tornò unito e la capitale divenne **Tebe** (oggi Luxor). **Sesostri III** conquistò parte della Nubia, della Palestina e della Siria; **Amenemhat III** fece opere di **bonifica** e di ingegneria idraulica: più cibo, più popolazione.",
+      "fuente": "p. 68 · Primo periodo intermedio; Medio regno"
+    },
+    {
+      "id": "s-antico-medio-p6",
+      "temaId": "s-antico-medio",
+      "texto": "Nel **secondo periodo intermedio** (1660-1580 a.C.) arrivarono gli **Hyksos** («signori di Paesi stranieri»), nomadi asiatici che conquistarono il Delta (capitale **Avaris**). I due popoli si **mescolarono**: gli Hyksos introdussero il **cavallo** e forse il **carro da guerra**. Furono cacciati verso il 1580 a.C. da **Amosi**.",
+      "fuente": "p. 69 · Hyksos; Nuovo regno; Amenofi IV"
+    },
+    {
+      "id": "s-nuovo-p1",
+      "temaId": "s-nuovo",
+      "texto": "**Amosi** riunificò l'Egitto e fondò la **XVIII dinastia**: inizia il **Nuovo regno** (1580-1085 a.C.), il periodo **più splendido** della storia egizia. Con **Thutmosi III** l'Egitto arrivò fino all'**Eufrate**.",
+      "fuente": "p. 69 · Hyksos; Nuovo regno; Amenofi IV"
+    },
+    {
+      "id": "s-nuovo-p2",
+      "temaId": "s-nuovo",
+      "texto": "**Tebe** tornò capitale. I faraoni rinunciarono alle piramidi e fecero scavare le loro tombe nella roccia della **Valle dei re**, vicino a Luxor, per **nasconderle** dai ladri. Lì fu trovata nel **1922** la tomba di **Tutankhamon** con la sua **maschera d'oro**.",
+      "fuente": "p. 68 · Il mondo di allora: Al-Giza e Luxor"
+    },
+    {
+      "id": "s-nuovo-p3",
+      "temaId": "s-nuovo",
+      "texto": "I faraoni della XVIII dinastia imposero il culto di **Amon-Ra**, e i **sacerdoti di Tebe** diventarono così ricchi e potenti da minacciare il faraone.",
+      "fuente": "p. 69 · Hyksos; Nuovo regno; Amenofi IV"
+    },
+    {
+      "id": "s-nuovo-p4",
+      "temaId": "s-nuovo",
+      "texto": "Per fermarli, verso il **1350 a.C.** **Amenofi IV** fece una **riforma religiosa**: al centro mise il dio **Aton**, il disco solare. Fondò una nuova capitale, **Akhetaton** (oggi al-Amarna), e cambiò nome in **Akhenaton** («colui che è caro ad Aton»). Alcuni vi vedono una svolta **monoteistica** (un solo dio), contro il **politeismo** (molti dèi).",
+      "fuente": "p. 69 · Hyksos; Nuovo regno; Amenofi IV"
+    },
+    {
+      "id": "s-nuovo-p5",
+      "temaId": "s-nuovo",
+      "texto": "**Nefertiti** («la bella è arrivata») era la moglie di Akhenaton, ebbe **sei figlie** ed era quasi alla pari del marito. Il suo famoso **busto** fu trovato nel **1912** ad al-Amarna ed è a **Berlino**.",
+      "fuente": "p. 69 · Personaggi: Nefertiti"
+    },
+    {
+      "id": "s-nuovo-p6",
+      "temaId": "s-nuovo",
+      "texto": "La riforma non sopravvisse ad Akhenaton: i sacerdoti di Amon spinsero **Tutankhamon** a rimettere al centro il culto di **Amon** e a riportare la capitale a **Tebe**.",
+      "fuente": "p. 70 · Hittiti e Popoli del mare"
+    },
+    {
+      "id": "s-fine-p1",
+      "temaId": "s-fine",
+      "texto": "La **XIX dinastia** fu fondata da Ramesse. Suo nipote **Ramesse II** (1298-1235 a.C.) regnò a lungo e fece costruire monumenti a **Luxor**, **Karnak** e i templi di **Abu Simbel**.",
+      "fuente": "p. 70 · Hittiti e Popoli del mare"
+    },
+    {
+      "id": "s-fine-p2",
+      "temaId": "s-fine",
+      "texto": "Ramesse II combatté gli **Hittiti** nella **battaglia di Qadesh** (**1286 a.C.**), sul fiume Oronte in Siria: nessuno vinse e le due potenze firmarono un **trattato di pace** (1264 a.C.). Secondo la Bibbia, sotto di lui avvenne l'**esodo degli Ebrei**.",
+      "fuente": "p. 70 · Hittiti e Popoli del mare"
+    },
+    {
+      "id": "s-fine-p3",
+      "temaId": "s-fine",
+      "texto": "Poi l'Egitto fu attaccato dai **Popoli del mare**, popolazioni che tra XIII e XII secolo a.C. migrarono e invasero il Vicino Oriente; **Ramesse III** li fermò solo in parte.",
+      "fuente": "p. 70 · Hittiti e Popoli del mare"
+    },
+    {
+      "id": "s-fine-p4",
+      "temaId": "s-fine",
+      "texto": "Dal **1100 a.C.** inizia la **decadenza**: l'Egitto perde la sua autonomia. **667 a.C.**: protettorato **assiro** (Assurbanipal); il principe **Psammetico** fonda la XXVI dinastia e si intensificano i commerci con i **Greci**. **605 a.C.**: controllo **babilonese** (Nabucodonosor II).",
+      "fuente": "p. 71 · Le epoche successive: la decadenza"
+    },
+    {
+      "id": "s-fine-p5",
+      "temaId": "s-fine",
+      "texto": "**525 a.C.**: conquista **persiana** (Cambise II). **331 a.C.**: **Alessandro Magno**, poi governano i **Tolomei**. **30 a.C.**: **Ottaviano** (poi detto Augusto) conquista l'Egitto dopo aver sconfitto **Cleopatra** e **Marco Antonio**: l'Egitto diventa **romano**.",
+      "fuente": "p. 71 · Le epoche successive: la decadenza"
+    }
+  ],
+  "pildoras": [],
+  "preguntas": [
+    {
+      "id": "s-q1",
+      "temaId": "s-meso",
+      "enunciado": "Che cosa significa la parola «Mesopotamia»?",
+      "opciones": [
+        "Terra in mezzo ai fiumi",
+        "Terra del sole",
+        "Terra dei re",
+        "Terra del deserto"
+      ],
+      "correcta": 0,
+      "explicacion": "Viene dal greco mésos (in mezzo) e potamós (fiume).",
+      "nivel": "recordar",
+      "fuente": "Cap. 2, §1 · Fra Tigri ed Eufrate"
+    },
+    {
+      "id": "s-q2",
+      "temaId": "s-meso",
+      "enunciado": "Che cos'è il limo?",
+      "opciones": [
+        "Un tipo di mattone",
+        "Un fango fertile lasciato dai fiumi quando straripano",
+        "Un cereale coltivato dai Sumeri",
+        "Un canale per l'irrigazione"
+      ],
+      "correcta": 1,
+      "explicacion": "Il limo rende il terreno adatto alle graminacee come l'orzo.",
+      "nivel": "recordar",
+      "fuente": "Cap. 2, §1 · Fra Tigri ed Eufrate"
+    },
+    {
+      "id": "s-q3",
+      "temaId": "s-meso",
+      "enunciado": "Perché si parla di «civiltà idrauliche»?",
+      "opciones": [
+        "Perché costruivano navi",
+        "Perché vivevano sul mare",
+        "Perché sono nate sfruttando l'acqua dei fiumi",
+        "Perché adoravano un dio dell'acqua"
+      ],
+      "correcta": 2,
+      "explicacion": "Sono dette anche potamiche: sono cresciute grazie ai fiumi (Tigri, Eufrate, Nilo).",
+      "nivel": "comprender",
+      "fuente": "Cap. 2, §1 · Fra Tigri ed Eufrate"
+    },
+    {
+      "id": "s-q4",
+      "temaId": "s-mezzaluna",
+      "enunciado": "Quali di queste invenzioni sono nate nella Mezzaluna fertile?",
+      "opciones": [
+        "Bussola, stampa e polvere da sparo",
+        "Ferro, vetro e carta",
+        "Moneta, alfabeto e vela",
+        "Ruota, tornio e scrittura"
+      ],
+      "correcta": 3,
+      "explicacion": "Il libro cita la ruota, il tornio e la scrittura.",
+      "nivel": "recordar",
+      "fuente": "p. 50 · Perché la Mezzaluna fertile ha ospitato le prime civiltà?"
+    },
+    {
+      "id": "s-q5",
+      "temaId": "s-mezzaluna",
+      "enunciado": "Che cos'è la biodiversità?",
+      "opciones": [
+        "La varietà di esseri viventi e dei loro ambienti",
+        "La coltivazione di un solo cereale",
+        "Lo studio dei fiumi",
+        "Un sistema di irrigazione"
+      ],
+      "correcta": 0,
+      "explicacion": "Più specie diverse = più fonti di cibo alternative.",
+      "nivel": "recordar",
+      "fuente": "p. 50 · Perché la Mezzaluna fertile ha ospitato le prime civiltà?"
+    },
+    {
+      "id": "s-q6",
+      "temaId": "s-mezzaluna",
+      "enunciado": "Perché le piante annuali erano così utili all'uomo?",
+      "opciones": [
+        "Perché hanno fusti legnosi per costruire",
+        "Perché producono semi grossi e commestibili",
+        "Perché crescono solo d'inverno",
+        "Perché non hanno bisogno d'acqua"
+      ],
+      "correcta": 1,
+      "explicacion": "Non sprecano energia in fusti o steli: la concentrano nei semi.",
+      "nivel": "comprender",
+      "fuente": "p. 50 · Perché la Mezzaluna fertile ha ospitato le prime civiltà?"
+    },
+    {
+      "id": "s-q7",
+      "temaId": "s-scrittura",
+      "enunciado": "Perché la scrittura si chiama «cuneiforme»?",
+      "opciones": [
+        "Perché si scriveva su papiro",
+        "Perché la inventò il re Cunei",
+        "Perché i segni avevano la forma di piccoli cunei",
+        "Perché si leggeva da destra a sinistra"
+      ],
+      "correcta": 2,
+      "explicacion": "Lo stilo di canna lasciava sull'argilla segni a forma di cuneo.",
+      "nivel": "recordar",
+      "fuente": "p. 46 · Il mondo di allora: la scrittura cuneiforme"
+    },
+    {
+      "id": "s-q8",
+      "temaId": "s-scrittura",
+      "enunciado": "Su che cosa scrivevano i Sumeri?",
+      "opciones": [
+        "Su fogli di carta",
+        "Su pelli di pecora",
+        "Su tavolette di cera",
+        "Su tavolette d'argilla"
+      ],
+      "correcta": 3,
+      "explicacion": "Usavano uno stilo di canna sull'argilla fresca.",
+      "nivel": "recordar",
+      "fuente": "p. 46 · Il mondo di allora: la scrittura cuneiforme"
+    },
+    {
+      "id": "s-q9",
+      "temaId": "s-scrittura",
+      "enunciado": "Per quale motivo nacque la scrittura?",
+      "opciones": [
+        "Per registrare i prodotti scambiati nei commerci",
+        "Per scrivere poesie d'amore",
+        "Per comunicare con gli Egizi",
+        "Per scrivere la Bibbia"
+      ],
+      "correcta": 0,
+      "explicacion": "I fiorenti commerci richiedevano di tenere nota di tutti i prodotti.",
+      "nivel": "comprender",
+      "fuente": "p. 46 · Il mondo di allora: la scrittura cuneiforme"
+    },
+    {
+      "id": "s-q10",
+      "temaId": "s-sumeri",
+      "enunciado": "Che cos'è una città-stato?",
+      "opciones": [
+        "Una città che fa parte di un grande impero",
+        "Uno Stato indipendente formato da una città e dal territorio vicino",
+        "Un villaggio di contadini",
+        "La capitale di un regno"
+      ],
+      "correcta": 1,
+      "explicacion": "Ogni città sumera aveva autonomia politica e amministrativa.",
+      "nivel": "recordar",
+      "fuente": "p. 47 · I Sumeri"
+    },
+    {
+      "id": "s-q11",
+      "temaId": "s-sumeri",
+      "enunciado": "Quale era la città sumera più grande e più antica?",
+      "opciones": [
+        "Babilonia",
+        "Ninive",
+        "Uruk",
+        "Menfi"
+      ],
+      "correcta": 2,
+      "explicacion": "Uruk dominò anche al tempo del mitico Gilgamesh.",
+      "nivel": "recordar",
+      "fuente": "p. 47 · I Sumeri"
+    },
+    {
+      "id": "s-q12",
+      "temaId": "s-sumeri",
+      "enunciado": "Che cos'era la ziqqurat?",
+      "opciones": [
+        "Il palazzo del re",
+        "Una tomba sotterranea",
+        "Un magazzino per il grano",
+        "Un edificio religioso a gradoni con un tempietto in cima"
+      ],
+      "correcta": 3,
+      "explicacion": "La sua altezza simboleggiava il contatto tra cielo e terra.",
+      "nivel": "recordar",
+      "fuente": "p. 51 · Luoghi: la ziqqurat e la Torre di Babele"
+    },
+    {
+      "id": "s-q13",
+      "temaId": "s-sumeri",
+      "enunciado": "Che cosa significa «teocrazia»?",
+      "opciones": [
+        "Un potere politico esercitato in nome di un dio",
+        "Un governo del popolo",
+        "Un governo dei mercanti",
+        "Un potere senza re"
+      ],
+      "correcta": 0,
+      "explicacion": "Dal greco theós (dio) e krátos (potere).",
+      "nivel": "comprender",
+      "fuente": "p. 51 · Re e sacerdoti; Palazzo e tempio"
+    },
+    {
+      "id": "s-q14",
+      "temaId": "s-sumeri-vita",
+      "enunciado": "Perché alcuni contadini sumeri diventavano schiavi?",
+      "opciones": [
+        "Perché erano stranieri",
+        "Perché non riuscivano a pagare un debito",
+        "Perché erano nati in città",
+        "Perché sapevano scrivere"
+      ],
+      "correcta": 1,
+      "explicacion": "Si dovevano consegnare ai loro creditori.",
+      "nivel": "recordar",
+      "fuente": "p. 52 · La società sumerica; Cultura materiale"
+    },
+    {
+      "id": "s-q15",
+      "temaId": "s-sumeri-vita",
+      "enunciado": "Il sistema sessagesimale, inventato dai Sumeri, si basa sul numero…",
+      "opciones": [
+        "10",
+        "12",
+        "60",
+        "100"
+      ],
+      "correcta": 2,
+      "explicacion": "Lo usiamo ancora per il tempo (60 minuti) e gli angoli.",
+      "nivel": "recordar",
+      "fuente": "p. 53 · Cultura dei Sumeri"
+    },
+    {
+      "id": "s-q16",
+      "temaId": "s-sumeri-vita",
+      "enunciado": "Qual era la bevanda preferita in Mesopotamia secondo Bottéro?",
+      "opciones": [
+        "Il vino",
+        "Il latte",
+        "Il succo di dattero",
+        "La birra"
+      ],
+      "correcta": 3,
+      "explicacion": "Si ricavava dal malto; il vino arrivava da nord.",
+      "nivel": "recordar",
+      "fuente": "p. 52 · T4 Bottéro, Che cosa si mangiava in Mesopotamia?"
+    },
+    {
+      "id": "s-q17",
+      "temaId": "s-sumeri-vita",
+      "enunciado": "Perché i Sumeri costruivano con mattoni di argilla cruda?",
+      "opciones": [
+        "Perché nella regione mancavano legno e pietra",
+        "Perché l'argilla era sacra",
+        "Perché copiavano gli Egizi",
+        "Perché erano più belli del marmo"
+      ],
+      "correcta": 0,
+      "explicacion": "La scarsità di legname e pietra li spinse a perfezionare i mattoni seccati al sole.",
+      "nivel": "comprender",
+      "fuente": "p. 53 · Cultura dei Sumeri"
+    },
+    {
+      "id": "s-q18",
+      "temaId": "s-accadi",
+      "enunciado": "Chi fondò il primo impero della storia?",
+      "opciones": [
+        "Hammurabi",
+        "Sargon il Grande",
+        "Gilgamesh",
+        "Nabucodonosor II"
+      ],
+      "correcta": 1,
+      "explicacion": "Verso il 2350 a.C., re degli Accadi.",
+      "nivel": "recordar",
+      "fuente": "p. 54 · Gli Accadi"
+    },
+    {
+      "id": "s-q19",
+      "temaId": "s-accadi",
+      "enunciado": "Che cos'è un impero?",
+      "opciones": [
+        "Una città indipendente con il suo territorio",
+        "Un'alleanza tra mercanti",
+        "Un grande territorio con popoli diversi sotto un'unica autorità",
+        "Un tempio molto grande"
+      ],
+      "correcta": 2,
+      "explicacion": "Diverso dalla città-stato, che è piccola e indipendente.",
+      "nivel": "comprender",
+      "fuente": "p. 54 · Gli Accadi"
+    },
+    {
+      "id": "s-q20",
+      "temaId": "s-accadi",
+      "enunciado": "Chi fece crollare l'impero accadico?",
+      "opciones": [
+        "Gli Egizi",
+        "I Persiani di Ciro",
+        "I Popoli del mare",
+        "I Gutei, venuti dai monti Zagros"
+      ],
+      "correcta": 3,
+      "explicacion": "Tribù in cerca di razzie: l'impero cadde dopo il 2200 a.C.",
+      "nivel": "recordar",
+      "fuente": "p. 54 · Gli Accadi"
+    },
+    {
+      "id": "s-q21",
+      "temaId": "s-babilonia",
+      "enunciado": "Che cos'è la legge del taglione?",
+      "opciones": [
+        "Chi provoca una ferita viene punito con la stessa ferita",
+        "Chi ruba viene esiliato",
+        "Chi sbaglia paga sempre con l'oro",
+        "Il re non può essere punito"
+      ],
+      "correcta": 0,
+      "explicacion": "Taglione viene dal latino talis, «stesso».",
+      "nivel": "recordar",
+      "fuente": "p. 55 · Il Codice di Hammurabi"
+    },
+    {
+      "id": "s-q22",
+      "temaId": "s-babilonia",
+      "enunciado": "Dove fu ritrovata la stele del Codice di Hammurabi?",
+      "opciones": [
+        "A Babilonia, in Iraq",
+        "A Susa, nell'attuale Iran",
+        "A Menfi, in Egitto",
+        "A Ninive, in Assiria"
+      ],
+      "correcta": 1,
+      "explicacion": "Fu trovata nel 1901; oggi è al Louvre di Parigi.",
+      "nivel": "recordar",
+      "fuente": "p. 55 · Il Codice di Hammurabi"
+    },
+    {
+      "id": "s-q23",
+      "temaId": "s-babilonia",
+      "enunciado": "Perché il Codice di Hammurabi era un progresso, nonostante le pene dure?",
+      "opciones": [
+        "Perché aboliva la schiavitù",
+        "Perché dava a tutti gli stessi diritti",
+        "Perché leggi scritte e note a tutti limitavano gli abusi di potere",
+        "Perché vietava la guerra"
+      ],
+      "correcta": 2,
+      "explicacion": "Esposte nei templi, frenavano la giustizia arbitraria del re e dei funzionari.",
+      "nivel": "comprender",
+      "fuente": "p. 55 · Il Codice di Hammurabi"
+    },
+    {
+      "id": "s-q24",
+      "temaId": "s-babilonia",
+      "enunciado": "Quale dio Hammurabi rese il più importante di Babilonia?",
+      "opciones": [
+        "Aton",
+        "Amon-Ra",
+        "Assur",
+        "Marduk"
+      ],
+      "correcta": 3,
+      "explicacion": "Il suo grande tempio a Babilonia era l'Esagila.",
+      "nivel": "recordar",
+      "fuente": "p. 56 · Il primato di Marduk; La Mesopotamia dopo Hammurabi"
+    },
+    {
+      "id": "s-q25",
+      "temaId": "s-assiri",
+      "enunciado": "Quale re assiro creò una grande biblioteca a Ninive?",
+      "opciones": [
+        "Assurbanipal",
+        "Hammurabi",
+        "Sargon il Grande",
+        "Ramesse II"
+      ],
+      "correcta": 0,
+      "explicacion": "Vi furono raccolte migliaia di tavolette in cuneiforme.",
+      "nivel": "recordar",
+      "fuente": "p. 58 · Assurbanipal; Le ragioni della fine"
+    },
+    {
+      "id": "s-q26",
+      "temaId": "s-assiri",
+      "enunciado": "In che anno fu distrutta Ninive?",
+      "opciones": [
+        "2350 a.C.",
+        "612 a.C.",
+        "1286 a.C.",
+        "30 a.C."
+      ],
+      "correcta": 1,
+      "explicacion": "Ad opera di Caldei e Medi.",
+      "nivel": "recordar",
+      "fuente": "p. 58 · Assurbanipal; Le ragioni della fine"
+    },
+    {
+      "id": "s-q27",
+      "temaId": "s-assiri",
+      "enunciado": "Che cosa fece Tiglatpileser III per organizzare l'impero?",
+      "opciones": [
+        "Scrisse il primo codice di leggi",
+        "Costruì le piramidi",
+        "Affidò i territori a governatori e creò un esercito permanente",
+        "Diede l'indipendenza ai popoli conquistati"
+      ],
+      "correcta": 2,
+      "explicacion": "Un esercito formato in gran parte da soldati mercenari.",
+      "nivel": "recordar",
+      "fuente": "p. 57 · Gli Assiri"
+    },
+    {
+      "id": "s-q28",
+      "temaId": "s-assiri",
+      "enunciado": "Perché l'impero assiro crollò rapidamente?",
+      "opciones": [
+        "Perché fu colpito da un terremoto",
+        "Perché gli Assiri non sapevano combattere",
+        "Perché scelsero di unirsi all'Egitto",
+        "Era difficile tenere insieme popoli diversi trattati con crudeltà"
+      ],
+      "correcta": 3,
+      "explicacion": "Deportazioni e torture non crearono concordia né senso di appartenenza.",
+      "nivel": "comprender",
+      "fuente": "p. 58 · Assurbanipal; Le ragioni della fine"
+    },
+    {
+      "id": "s-q29",
+      "temaId": "s-neobab",
+      "enunciado": "Quale re neobabilonese distrusse Gerusalemme nel 586 a.C.?",
+      "opciones": [
+        "Nabucodonosor II",
+        "Nabopolassar",
+        "Assurbanipal",
+        "Ciro II il Grande"
+      ],
+      "correcta": 0,
+      "explicacion": "Rase al suolo il tempio di Salomone e deportò gli Ebrei.",
+      "nivel": "recordar",
+      "fuente": "p. 59 · La «rinascita» babilonese"
+    },
+    {
+      "id": "s-q30",
+      "temaId": "s-neobab",
+      "enunciado": "Chi conquistò Babilonia nel 539 a.C.?",
+      "opciones": [
+        "Alessandro Magno",
+        "Il re persiano Ciro II il Grande",
+        "Il faraone Ramesse II",
+        "Gli Hittiti"
+      ],
+      "correcta": 1,
+      "explicacion": "Sconfisse il re Nabonedo e governò con tolleranza.",
+      "nivel": "recordar",
+      "fuente": "p. 59 · La «rinascita» babilonese"
+    },
+    {
+      "id": "s-q31",
+      "temaId": "s-neobab",
+      "enunciado": "Qual è il monumento simbolo della Babilonia di Nabucodonosor?",
+      "opciones": [
+        "La Sfinge",
+        "La piramide di Cheope",
+        "La Porta di Ishtar",
+        "La ziqqurat di Ur"
+      ],
+      "correcta": 2,
+      "explicacion": "Oggi è ricostruita al Pergamonmuseum di Berlino.",
+      "nivel": "recordar",
+      "fuente": "p. 59 · La «rinascita» babilonese"
+    },
+    {
+      "id": "s-q32",
+      "temaId": "s-nilo",
+      "enunciado": "Chi definì l'Egitto «dono del Nilo»?",
+      "opciones": [
+        "Il faraone Menes",
+        "Il re Hammurabi",
+        "Alessandro Magno",
+        "Lo storico greco Erodoto"
+      ],
+      "correcta": 3,
+      "explicacion": "Senza il Nilo la storia dell'Egitto sarebbe stata molto diversa.",
+      "nivel": "recordar",
+      "fuente": "Cap. 3, §1 · L'Egitto, «dono del Nilo»"
+    },
+    {
+      "id": "s-q33",
+      "temaId": "s-nilo",
+      "enunciado": "Che cos'era la «terra rossa» per gli Egizi?",
+      "opciones": [
+        "Il deserto, mai abitato stabilmente",
+        "La terra fertile lungo il fiume",
+        "Il delta del Nilo",
+        "La Nubia"
+      ],
+      "correcta": 0,
+      "explicacion": "La «terra nera» invece era quella concimata dal fiume.",
+      "nivel": "recordar",
+      "fuente": "Cap. 3, §1 · L'Egitto, «dono del Nilo»"
+    },
+    {
+      "id": "s-q34",
+      "temaId": "s-nilo",
+      "enunciado": "Perché l'Egitto fu più stabile della Mesopotamia?",
+      "opciones": [
+        "Perché non aveva fiumi",
+        "Perché era protetto da deserti e mari che lo isolavano",
+        "Perché aveva un solo dio",
+        "Perché non commerciava con nessuno"
+      ],
+      "correcta": 1,
+      "explicacion": "La Mesopotamia invece aveva confini aperti e subiva continue invasioni.",
+      "nivel": "comprender",
+      "fuente": "Cap. 3, §1 · L'Egitto, «dono del Nilo»"
+    },
+    {
+      "id": "s-q35",
+      "temaId": "s-origini",
+      "enunciado": "Chi unificò l'Alto e il Basso Egitto intorno al 3100 a.C.?",
+      "opciones": [
+        "Cheope",
+        "Ramesse II",
+        "Menes",
+        "Amosi"
+      ],
+      "correcta": 2,
+      "explicacion": "Re dell'Alto Egitto, anche se gli storici dubitano che sia esistito davvero.",
+      "nivel": "recordar",
+      "fuente": "p. 67 · La fase protodinastica; Antico regno"
+    },
+    {
+      "id": "s-q36",
+      "temaId": "s-origini",
+      "enunciado": "Che cosa significava all'inizio la parola «faraone»?",
+      "opciones": [
+        "Figlio del Sole",
+        "Grande guerriero",
+        "Signore del Nilo",
+        "Casa grande"
+      ],
+      "correcta": 3,
+      "explicacion": "Indicava il palazzo del sovrano.",
+      "nivel": "recordar",
+      "fuente": "p. 67 · La fase protodinastica; Antico regno"
+    },
+    {
+      "id": "s-q37",
+      "temaId": "s-origini",
+      "enunciado": "Che cosa mostra la Paletta di Narmer?",
+      "opciones": [
+        "Il faraone con le corone dell'Alto e del Basso Egitto",
+        "La costruzione delle piramidi",
+        "Le leggi di Hammurabi",
+        "La battaglia di Qadesh"
+      ],
+      "correcta": 0,
+      "explicacion": "È il più antico documento dell'unificazione dell'Egitto.",
+      "nivel": "recordar",
+      "fuente": "p. 67 · Documenti: Paletta di Narmer e Pietra di Palermo"
+    },
+    {
+      "id": "s-q38",
+      "temaId": "s-origini",
+      "enunciado": "Perché le date della storia egizia sono incerte?",
+      "opciones": [
+        "Gli Egizi non sapevano scrivere i numeri",
+        "Gli Egizi contavano gli anni dall'inizio del regno di ogni faraone",
+        "Tutti i documenti sono andati distrutti",
+        "Gli Egizi usavano il calendario lunare sumero"
+      ],
+      "correcta": 1,
+      "explicacion": "È una «cronologia relativa», difficile da trasformare nelle nostre date.",
+      "nivel": "comprender",
+      "fuente": "p. 66 · Le vicende storiche; La fase predinastica"
+    },
+    {
+      "id": "s-q39",
+      "temaId": "s-antico-medio",
+      "enunciado": "Quali faraoni costruirono le tre grandi piramidi di al-Giza?",
+      "opciones": [
+        "Menes, Zoser e Amosi",
+        "Ramesse I, Seti e Ramesse II",
+        "Cheope, Chefren e Micerino",
+        "Akhenaton, Tutankhamon e Thutmosi III"
+      ],
+      "correcta": 2,
+      "explicacion": "Sono della IV dinastia, nell'Antico regno.",
+      "nivel": "recordar",
+      "fuente": "p. 67 · La fase protodinastica; Antico regno"
+    },
+    {
+      "id": "s-q40",
+      "temaId": "s-antico-medio",
+      "enunciado": "Com'è fatta la Sfinge di al-Giza?",
+      "opciones": [
+        "Metà aquila e metà toro",
+        "Un drago con corpo di leone",
+        "Una donna con ali di falco",
+        "Metà leone e metà uomo, con il volto di Chefren"
+      ],
+      "correcta": 3,
+      "explicacion": "Simboleggia la forza e l'intelligenza del faraone.",
+      "nivel": "recordar",
+      "fuente": "p. 68 · Il mondo di allora: Al-Giza e Luxor"
+    },
+    {
+      "id": "s-q41",
+      "temaId": "s-antico-medio",
+      "enunciado": "Chi erano gli Hyksos?",
+      "opciones": [
+        "Nomadi asiatici che dominarono l'Egitto e introdussero il cavallo",
+        "I sacerdoti del dio Amon",
+        "Gli abitanti della Nubia",
+        "I governatori dei nòmi"
+      ],
+      "correcta": 0,
+      "explicacion": "Il nome significa «signori di Paesi stranieri».",
+      "nivel": "recordar",
+      "fuente": "p. 69 · Hyksos; Nuovo regno; Amenofi IV"
+    },
+    {
+      "id": "s-q42",
+      "temaId": "s-antico-medio",
+      "enunciado": "Perché nel primo periodo intermedio ci furono gravi carestie?",
+      "opciones": [
+        "Perché il Nilo smise di scorrere",
+        "Perché senza un potere centrale mancava una regolazione comune delle acque del Nilo",
+        "Perché gli Hyksos bruciarono i campi",
+        "Perché i faraoni vietarono l'agricoltura"
+      ],
+      "correcta": 1,
+      "explicacion": "Le ribellioni dei nomarchi spezzarono l'unità del Paese.",
+      "nivel": "comprender",
+      "fuente": "p. 68 · Primo periodo intermedio; Medio regno"
+    },
+    {
+      "id": "s-q43",
+      "temaId": "s-nuovo",
+      "enunciado": "Che cos'è la Valle dei re?",
+      "opciones": [
+        "La pianura dove si trovano le piramidi di Giza",
+        "Il Delta del Nilo",
+        "Il luogo dove i faraoni del Nuovo regno scavarono le tombe nella roccia",
+        "La capitale degli Hyksos"
+      ],
+      "correcta": 2,
+      "explicacion": "Le tombe erano meno visibili per evitare i saccheggi.",
+      "nivel": "recordar",
+      "fuente": "p. 68 · Il mondo di allora: Al-Giza e Luxor"
+    },
+    {
+      "id": "s-q44",
+      "temaId": "s-nuovo",
+      "enunciado": "Quale dio mise al centro della religione Amenofi IV (Akhenaton)?",
+      "opciones": [
+        "Marduk",
+        "Amon-Ra",
+        "Ishtar",
+        "Aton, il disco solare"
+      ],
+      "correcta": 3,
+      "explicacion": "Una svolta che alcuni studiosi considerano monoteistica.",
+      "nivel": "recordar",
+      "fuente": "p. 69 · Hyksos; Nuovo regno; Amenofi IV"
+    },
+    {
+      "id": "s-q45",
+      "temaId": "s-nuovo",
+      "enunciado": "Che cosa significa il nome Nefertiti?",
+      "opciones": [
+        "La bella è arrivata",
+        "La figlia del Sole",
+        "La regina del Nilo",
+        "Colei che è cara ad Aton"
+      ],
+      "correcta": 0,
+      "explicacion": "Fu la moglie di Amenofi IV (Akhenaton).",
+      "nivel": "recordar",
+      "fuente": "p. 69 · Personaggi: Nefertiti"
+    },
+    {
+      "id": "s-q46",
+      "temaId": "s-nuovo",
+      "enunciado": "Perché Amenofi IV fece la sua riforma religiosa?",
+      "opciones": [
+        "Per piacere agli Hittiti",
+        "Per ridurre lo strapotere dei sacerdoti di Amon a Tebe",
+        "Per costruire più piramidi",
+        "Per obbedire agli Hyksos"
+      ],
+      "correcta": 1,
+      "explicacion": "I sacerdoti di Tebe minacciavano l'autorità del faraone.",
+      "nivel": "comprender",
+      "fuente": "p. 69 · Hyksos; Nuovo regno; Amenofi IV"
+    },
+    {
+      "id": "s-q47",
+      "temaId": "s-fine",
+      "enunciado": "Contro chi combatté Ramesse II nella battaglia di Qadesh?",
+      "opciones": [
+        "Gli Assiri",
+        "I Persiani",
+        "Gli Hittiti",
+        "Gli Hyksos"
+      ],
+      "correcta": 2,
+      "explicacion": "Finì senza vincitori e portò a un trattato di pace nel 1264 a.C.",
+      "nivel": "recordar",
+      "fuente": "p. 70 · Hittiti e Popoli del mare"
+    },
+    {
+      "id": "s-q48",
+      "temaId": "s-fine",
+      "enunciado": "Chi erano i Popoli del mare?",
+      "opciones": [
+        "I pirati fenici",
+        "I marinai di Ramesse II",
+        "Gli abitanti del Delta",
+        "Popolazioni che migrarono e invasero il Vicino Oriente tra XIII e XII secolo a.C."
+      ],
+      "correcta": 3,
+      "explicacion": "Ramesse III riuscì a fermarli solo in parte.",
+      "nivel": "recordar",
+      "fuente": "p. 70 · Hittiti e Popoli del mare"
+    },
+    {
+      "id": "s-q49",
+      "temaId": "s-fine",
+      "enunciado": "In che anno l'Egitto fu conquistato da Roma?",
+      "opciones": [
+        "30 a.C.",
+        "331 a.C.",
+        "525 a.C.",
+        "667 a.C."
+      ],
+      "correcta": 0,
+      "explicacion": "Ottaviano sconfisse Cleopatra e Marco Antonio.",
+      "nivel": "recordar",
+      "fuente": "p. 71 · Le epoche successive: la decadenza"
+    },
+    {
+      "id": "s-q50",
+      "temaId": "s-fine",
+      "enunciado": "Metti in ordine: chi dominò l'Egitto dopo il 667 a.C.?",
+      "opciones": [
+        "Persiani, Assiri, Romani, Babilonesi, Macedoni",
+        "Assiri, Babilonesi, Persiani, Macedoni, Romani",
+        "Romani, Persiani, Assiri, Macedoni, Babilonesi",
+        "Babilonesi, Romani, Assiri, Persiani, Macedoni"
+      ],
+      "correcta": 1,
+      "explicacion": "667 Assiri, 605 Babilonesi, 525 Persiani, 331 Alessandro Magno, 30 a.C. Romani.",
+      "nivel": "aplicar",
+      "fuente": "p. 71 · Le epoche successive: la decadenza"
+    }
+  ],
+  "aperte": [
+    {
+      "id": "s-a1",
+      "temaId": "s-meso",
+      "domanda": "Perché la Mesopotamia è stata chiamata «culla dell'urbanesimo»?",
+      "risposta": "Perché grazie all'irrigazione si producevano eccedenze di cibo: non tutti dovevano coltivare, alcuni diventarono artigiani o si occuparono di servizi. Questa società più complessa non stava più in un villaggio: nacquero le prime città.",
+      "fuente": "p. 46 · Società e cultura mesopotamiche"
+    },
+    {
+      "id": "s-a2",
+      "temaId": "s-meso",
+      "domanda": "Secondo Hrouda, perché la Mesopotamia veniva invasa così spesso?",
+      "risposta": "Perché era molto fertile e produceva cibo in abbondanza: per i popoli vicini e per i nomadi era un «paradiso». Inoltre aveva confini aperti su ogni lato, quindi era facile entrarci.",
+      "fuente": "p. 47 · T3 Hrouda, La storia mesopotamica"
+    },
+    {
+      "id": "s-a3",
+      "temaId": "s-mezzaluna",
+      "domanda": "Perché la biodiversità aiutò le prime civiltà della Mezzaluna fertile?",
+      "risposta": "Perché c'erano tanti ambienti diversi (dal mar Morto al Caucaso) e quindi tante specie di piante e animali. Se una calamità distruggeva un raccolto o il bestiame, si potevano trovare altre fonti di cibo.",
+      "fuente": "p. 50 · Perché la Mezzaluna fertile ha ospitato le prime civiltà?"
+    },
+    {
+      "id": "s-a4",
+      "temaId": "s-mezzaluna",
+      "domanda": "Quali piante e animali utili all'uomo si trovavano spontaneamente nella Mezzaluna fertile?",
+      "risposta": "Piante: farro, frumento, orzo, lino, ceci, piselli e lenticchie (cereali e legumi). Animali: mucche, maiali, capre e pecore.",
+      "fuente": "p. 50 · Perché la Mezzaluna fertile ha ospitato le prime civiltà?"
+    },
+    {
+      "id": "s-a5",
+      "temaId": "s-scrittura",
+      "domanda": "Spiega la differenza tra scrittura pittografica, ideografica e fonetica.",
+      "risposta": "Pittografica: ogni segno è il disegno di un oggetto. Ideografica: il segno rappresenta in modo stilizzato oggetti e anche idee astratte (lo stesso segno vuol dire «piede» e «camminare»). Fonetica: il segno rappresenta un suono, come le lettere del nostro alfabeto.",
+      "fuente": "p. 46 · Il mondo di allora: la scrittura cuneiforme"
+    },
+    {
+      "id": "s-a6",
+      "temaId": "s-scrittura",
+      "domanda": "Chi erano gli scribi e perché erano importanti?",
+      "risposta": "Erano i professionisti della scrittura, che lavoravano nella burocrazia del palazzo. La scrittura era complicata, quindi chi la sapeva usare era molto stimato: era considerata una scienza nobile e raffinata.",
+      "fuente": "p. 46 · Il mondo di allora: la scrittura cuneiforme"
+    },
+    {
+      "id": "s-a7",
+      "temaId": "s-sumeri",
+      "domanda": "Che cosa si trovava nel palazzo e che funzione aveva il tempio nelle città sumere?",
+      "risposta": "Nel palazzo vivevano il re, la sua famiglia, i funzionari e gli schiavi; c'erano anche magazzini (prodotti agricoli, doni, bottini di guerra) e botteghe artigiane. Nel tempio i sacerdoti assicuravano la benevolenza degli dèi e ricevevano in cambio beni dal popolo; in caso di bisogno re e sacerdoti ridistribuivano i beni.",
+      "fuente": "p. 51 · Re e sacerdoti; Palazzo e tempio"
+    },
+    {
+      "id": "s-a8",
+      "temaId": "s-sumeri",
+      "domanda": "Che cos'è una ziqqurat e che cosa simboleggiava?",
+      "risposta": "È una specie di piramide a gradoni di origine sumera, fatta di mattoni crudi, con un tempietto in cima e una scala esterna. Era un edificio religioso: la sua altezza simboleggiava il collegamento tra cielo e terra.",
+      "fuente": "p. 51 · Luoghi: la ziqqurat e la Torre di Babele"
+    },
+    {
+      "id": "s-a9",
+      "temaId": "s-sumeri-vita",
+      "domanda": "Descrivi la piramide sociale dei Sumeri, dall'alto verso il basso.",
+      "risposta": "In cima il re e i sacerdoti; poi i potenti funzionari del palazzo; più in basso la maggior parte della popolazione: mercanti, artigiani, pastori e contadini; in fondo gli schiavi, spesso contadini che non avevano pagato un debito.",
+      "fuente": "p. 52 · La società sumerica; Cultura materiale"
+    },
+    {
+      "id": "s-a10",
+      "temaId": "s-sumeri-vita",
+      "domanda": "Come conservavano il cibo i Mesopotamici e che cosa bevevano?",
+      "risposta": "Lo conservavano facendolo seccare (cereali, legumi, frutta come datteri, uva e fichi), affumicando o mettendo sotto sale la carne e il pesce. La bevanda nazionale era la birra, ricavata dal malto; conoscevano anche il vino, che arrivava dal nord.",
+      "fuente": "p. 52 · T4 Bottéro, Che cosa si mangiava in Mesopotamia?"
+    },
+    {
+      "id": "s-a11",
+      "temaId": "s-accadi",
+      "domanda": "Come cambiò la Mesopotamia con gli Accadi di Sargon?",
+      "risposta": "Sargon unificò per la prima volta la Mesopotamia in un impero e lo allargò fino a Mari ed Ebla (poi i successori dal golfo Persico al Mediterraneo). Gli Accadi si fusero con i Sumeri e ne presero la cultura, ma governarono in modo autoritario limitando i sacerdoti, e la lingua accadica superò il sumerico.",
+      "fuente": "p. 54 · Gli Accadi"
+    },
+    {
+      "id": "s-a12",
+      "temaId": "s-accadi",
+      "domanda": "Perché le guerre tra le città sumere favorirono gli Accadi?",
+      "risposta": "Perché le continue guerre tra città-stato indebolirono i Sumeri. Così i popoli di lingua semitica, come gli Accadi, poterono infiltrarsi e poi conquistare la regione.",
+      "fuente": "p. 53 · Gli Accadi"
+    },
+    {
+      "id": "s-a13",
+      "temaId": "s-babilonia",
+      "domanda": "Quali erano i tre gruppi della società babilonese secondo il Codice di Hammurabi?",
+      "risposta": "Gli uomini liberi (awilum: nobili, mercanti, proprietari terrieri), i dipendenti (mushkenum: soprattutto artigiani e contadini al servizio del palazzo o del tempio) e gli schiavi (wardum: prigionieri di guerra o debitori). Non tutti valevano uguale: un medico guadagnava di più se curava un libero che uno schiavo.",
+      "fuente": "p. 55 · La società babilonese"
+    },
+    {
+      "id": "s-a14",
+      "temaId": "s-babilonia",
+      "domanda": "Perché Hammurabi è ricordato come un grande re?",
+      "risposta": "Perché fece di Babilonia la capitale di un grande impero, fu un buon amministratore (opere pubbliche, agricoltura, artigianato e commercio prosperarono) e soprattutto emanò il Codice di Hammurabi, una delle più antiche raccolte di leggi scritte.",
+      "fuente": "p. 54 · La supremazia di Babilonia"
+    },
+    {
+      "id": "s-a15",
+      "temaId": "s-babilonia",
+      "domanda": "Che cosa successe in Mesopotamia dopo la morte di Hammurabi?",
+      "risposta": "L'impero si disgregò. Arrivarono nuovi popoli: gli Hittiti dall'Anatolia e i Cassiti dall'altopiano iranico, che tennero Babilonia per circa cinque secoli dal 1550 a.C. Babilonia restò comunque la città più importante per cultura, arte e scienze.",
+      "fuente": "p. 56 · Il primato di Marduk; La Mesopotamia dopo Hammurabi"
+    },
+    {
+      "id": "s-a16",
+      "temaId": "s-assiri",
+      "domanda": "Quali sono le tre fasi dell'impero assiro? Indica date e capitali.",
+      "risposta": "Antico impero (circa 1950-1365 a.C., capitale Assur), controllato da Sumeri, Accadi e Babilonesi; Medio impero (circa 1365-932 a.C., capitale Assur), controlla Babilonia; Nuovo impero (932-612 a.C., capitali Assur, poi Kalkhu e Ninive), dal golfo Persico al Mediterraneo, Anatolia meridionale ed Egitto.",
+      "fuente": "p. 57 · Gli Assiri"
+    },
+    {
+      "id": "s-a17",
+      "temaId": "s-assiri",
+      "domanda": "Elenca i principali re assiri e una cosa importante fatta da ciascuno.",
+      "risposta": "Assurnasirpal II: avviò l'espansione e spostò la capitale a Kalkhu. Tiglatpileser III: governatori ed esercito permanente, conquista della Siria. Sargon II: completò la conquista della Palestina. Sennacherib: distrusse Babilonia nel 689 a.C., capitale a Ninive. Assurbanipal: massima espansione (Egitto) e la grande biblioteca di Ninive.",
+      "fuente": "p. 58 · Assurbanipal; Le ragioni della fine"
+    },
+    {
+      "id": "s-a18",
+      "temaId": "s-neobab",
+      "domanda": "Come nacque e come finì l'impero neobabilonese?",
+      "risposta": "Nacque nel 625 a.C. quando il caldeo Nabopolassar si proclamò re di Babilonia e, alleato con i Medi, contribuì alla caduta degli Assiri. Finì nel 539 a.C. quando il re persiano Ciro II il Grande sconfisse il re Nabonedo e conquistò Babilonia.",
+      "fuente": "p. 59 · La «rinascita» babilonese"
+    },
+    {
+      "id": "s-a19",
+      "temaId": "s-neobab",
+      "domanda": "Che cosa fece Nabucodonosor II?",
+      "risposta": "Allargò il potere babilonese su gran parte della Mesopotamia, sconfisse gli Egizi a Karkemish nel 605 a.C. e mise l'Egitto sotto controllo babilonese; conquistò il regno di Giuda, distrusse Gerusalemme e il tempio di Salomone (586 a.C.) e deportò gli Ebrei a Babilonia. Rese Babilonia una città immensa e ricca.",
+      "fuente": "p. 59 · La «rinascita» babilonese"
+    },
+    {
+      "id": "s-a20",
+      "temaId": "s-nilo",
+      "domanda": "Quali erano i confini dell'antico Egitto e che conseguenza ebbero?",
+      "risposta": "A sud la Nubia (attuale Sudan), a ovest il deserto libico, a nord il mar Mediterraneo e a est il mar Rosso. Questi confini naturali isolarono un po' l'Egitto e gli diedero una certa stabilità politica, al contrario della Mesopotamia, sempre attraversata da migrazioni e invasioni.",
+      "fuente": "Cap. 3, §1 · L'Egitto, «dono del Nilo»"
+    },
+    {
+      "id": "s-a21",
+      "temaId": "s-nilo",
+      "domanda": "Perché si dice che la civiltà egizia è «idraulica» come quella mesopotamica?",
+      "risposta": "Perché è nata e cresciuta grazie al fiume: ogni anno il Nilo straripava e lasciava il limo, che rendeva fertile la terra. Gli Egizi impararono a sfruttare le piene, proprio come i Mesopotamici con il Tigri e l'Eufrate.",
+      "fuente": "Cap. 3, §1 · L'Egitto, «dono del Nilo»"
+    },
+    {
+      "id": "s-a22",
+      "temaId": "s-origini",
+      "domanda": "Che differenza c'era tra Alto e Basso Egitto prima dell'unificazione?",
+      "risposta": "Il Basso Egitto era a nord, nel Delta del Nilo: terra molto fertile, con eccedenze di cibo e commerci anche via mare. L'Alto Egitto era a sud, fino alla Nubia: terra meno fertile, i cui abitanti facevano spesso razzie nelle zone vicine. Erano due regni separati.",
+      "fuente": "p. 66 · Le vicende storiche; La fase predinastica"
+    },
+    {
+      "id": "s-a23",
+      "temaId": "s-origini",
+      "domanda": "Perché la Paletta di Narmer e la Pietra di Palermo sono importanti?",
+      "risposta": "Sono tra le poche fonti sull'Egitto più antico. La Paletta di Narmer (circa 3100 a.C.) mostra il faraone con la corona dell'Alto e quella del Basso Egitto: testimonia l'unificazione. La Pietra di Palermo riporta l'elenco dei primi faraoni, alcune feste religiose e le altezze delle piene del Nilo.",
+      "fuente": "p. 67 · Documenti: Paletta di Narmer e Pietra di Palermo"
+    },
+    {
+      "id": "s-a24",
+      "temaId": "s-antico-medio",
+      "domanda": "Che cosa successe nel primo periodo intermedio e come finì?",
+      "risposta": "Dopo il 2400 a.C. il potere del faraone si indebolì: alcuni nomarchi si ribellarono, si comportarono come re e avevano eserciti privati. Senza un controllo comune delle acque del Nilo arrivarono terribili carestie. Finì verso il 2160 a.C. con il Medio regno, quando l'Egitto tornò unito con capitale Tebe.",
+      "fuente": "p. 68 · Primo periodo intermedio; Medio regno"
+    },
+    {
+      "id": "s-a25",
+      "temaId": "s-antico-medio",
+      "domanda": "Chi erano gli Hyksos e che cosa lasciarono agli Egizi?",
+      "risposta": "Erano nomadi asiatici di lingua semitica (il nome vuol dire «signori di Paesi stranieri»). Occuparono il Delta con capitale Avaris e poi gran parte dell'Egitto. Presero dagli Egizi organizzazione, religione e scrittura, e in cambio introdussero il cavallo e forse il carro da guerra. Furono cacciati verso il 1580 a.C. da Amosi.",
+      "fuente": "p. 69 · Hyksos; Nuovo regno; Amenofi IV"
+    },
+    {
+      "id": "s-a26",
+      "temaId": "s-nuovo",
+      "domanda": "Spiega la riforma religiosa di Amenofi IV e come finì.",
+      "risposta": "Verso il 1350 a.C., per limitare il potere dei sacerdoti di Amon a Tebe, Amenofi IV mise al centro il dio Aton (il disco solare), fondò la nuova capitale Akhetaton (al-Amarna) e cambiò nome in Akhenaton. Dopo di lui i sacerdoti di Amon spinsero Tutankhamon a ripristinare il culto di Amon e la capitale a Tebe.",
+      "fuente": "p. 70 · Hittiti e Popoli del mare"
+    },
+    {
+      "id": "s-a27",
+      "temaId": "s-nuovo",
+      "domanda": "Perché i faraoni del Nuovo regno smisero di costruire piramidi?",
+      "risposta": "Scelsero di scavare le tombe nella roccia della Valle dei re, vicino a Luxor, sia per la forma del territorio sia per renderle meno visibili e quindi meno facili da saccheggiare.",
+      "fuente": "p. 68 · Il mondo di allora: Al-Giza e Luxor"
+    },
+    {
+      "id": "s-a28",
+      "temaId": "s-nuovo",
+      "domanda": "Chi era Nefertiti e perché è famosa?",
+      "risposta": "Era la moglie del faraone Amenofi IV (Akhenaton), nel XIV secolo a.C.; il nome vuol dire «la bella è arrivata». Era devota al dio Aton, ebbe sei figlie e il marito la considerava quasi sua pari. È famosa soprattutto per il suo bellissimo busto, trovato nel 1912 ad al-Amarna e conservato a Berlino.",
+      "fuente": "p. 69 · Personaggi: Nefertiti"
+    },
+    {
+      "id": "s-a29",
+      "temaId": "s-fine",
+      "domanda": "Che cosa successe nella battaglia di Qadesh?",
+      "risposta": "Nel 1286 a.C. il faraone Ramesse II affrontò gli Hittiti sul fiume Oronte, in Siria. Lo scontro finì senza vincitori né vinti, e questo obbligò le due potenze a firmare un trattato di pace nel 1264 a.C.",
+      "fuente": "p. 70 · Hittiti e Popoli del mare"
+    },
+    {
+      "id": "s-a30",
+      "temaId": "s-fine",
+      "domanda": "Elenca con le date le tappe della decadenza dell'Egitto.",
+      "risposta": "Dal 1100 a.C. il potere del faraone si sgretola. 667 a.C.: protettorato assiro (Assurbanipal), poi Psammetico fonda la XXVI dinastia e aumentano i commerci con i Greci. 605 a.C.: l'Egitto passa sotto Babilonia (Nabucodonosor II). 525 a.C.: conquista persiana (Cambise II). 331 a.C.: Alessandro Magno, poi i Tolomei. 30 a.C.: conquista romana di Ottaviano.",
+      "fuente": "p. 71 · Le epoche successive: la decadenza"
+    }
+  ]
+}

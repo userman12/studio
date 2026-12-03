@@ -15,7 +15,7 @@ export type Pregunta = {
 };
 
 export type Materia = {
-  id: MateriaId | 'epica' | 'latin' | 'literatura';
+  id: MateriaId | 'epica' | 'latin' | 'literatura' | 'storia';
   nombre: string;
   temas: Tema[];
   puntosClave: PuntoClave[];

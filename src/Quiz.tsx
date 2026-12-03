@@ -183,7 +183,7 @@ function Final({ r, temaTitulo, conHistorial, puedeRepetir, onOtra, onVolver }: 
       <div className={s.card}>
         <h2 ref={titulo} tabIndex={-1} className={s.small} style={{ outline: 'none', fontFamily: 'var(--font-body)', fontWeight: 400, color: 'var(--muted)' }}>Resultado</h2>
         <div className={s.score}>{r.porcentaje}%</div>
-        <p style={{ margin: '6px 0 0' }}>{r.correctas} de {r.total} correctas</p>
+        <p style={{ margin: '8px 0 0' }}>{r.correctas} de {r.total} correctas</p>
       </div>
       <div className={s.card}>
         <h3 style={{ marginBottom: 12 }}>Por tema</h3>

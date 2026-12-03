@@ -151,11 +151,11 @@ export function EjercicioPrefijos() {
         <div className={s.card}>
           <p className={`${s.small} ${s.muted}`} style={{ margin: 0 }}>Resultado</p>
           <div className={s.score}>{Math.round((100 * correctas) / fin.items.length)}%</div>
-          <p style={{ margin: '6px 0 0' }}>{correctas} de {fin.items.length} palabras con prefijo y significado correctos</p>
+          <p style={{ margin: '8px 0 0' }}>{correctas} de {fin.items.length} palabras con prefijo y significado correctos</p>
         </div>
         {falladas.length > 0 && (
           <div className={s.card}>
-            <h3 style={{ marginBottom: 10 }}>Para repasar</h3>
+            <h3 style={{ marginBottom: 12 }}>Para repasar</h3>
             <ul className={s.stack} style={{ margin: 0, paddingLeft: 20 }}>
               {falladas.map((e) => (
                 <li key={e.palabra}><strong><PalabraMarcada palabra={e.palabra} prefijoId={e.correcto} /></strong>: {byId[e.correcto].etiqueta} → {byId[e.correcto].significado}</li>

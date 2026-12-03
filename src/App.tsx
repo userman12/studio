@@ -11,6 +11,7 @@ import { Quiz } from './Quiz';
 import { Progreso } from './Progreso';
 import { EjercicioPrefijos, LatinLayout, Prefijos, resumenLatin } from './Latin';
 import { Arte, OBRAS } from './Arte';
+import { Aperte, Quiz as QuizStoria, Storia, STORIA, Teoria, migliorStoria } from './Storia';
 import filosofia from './data/filosofia.json';
 import literatura from './data/literatura.json';
 import s from './ui.module.css';
@@ -96,6 +97,13 @@ function Home() {
           <h2 className={s.subjectName}><mark className={s.hl}>{LITERATURA.nombre}</mark></h2>
           <span className={s.muted}>{LITERATURA.temas.length} temas · {LITERATURA.puntosClave.length} puntos de teoría · libro del trimestre: la Eneida</span>
         </Link>
+        <Link to="/storia" className={`${s.subject} ${s.storia}`}>
+          <h2 className={s.subjectName}><mark className={s.hl}>Storia</mark></h2>
+          <span className={s.muted}>Mesopotamia ed Egitto · {STORIA.puntosClave.length} punti di teoria · {STORIA.preguntas.length} quiz · {STORIA.aperte.length} domande aperte</span>
+          <div className={s.stats}>
+            <div className={s.stat}><span className={s.statNum}>{migliorStoria() == null ? '—' : `${migliorStoria()}%`}</span><span className={s.statLabel}>miglior quiz</span></div>
+          </div>
+        </Link>
         <Link to="/arte" className={`${s.subject} ${s.arte}`}>
           <h2 className={s.subjectName}><mark className={s.hl}>Arte</mark></h2>
           <span className={s.muted}>{OBRAS.length} comentarios de obras, con foto</span>
@@ -166,6 +174,12 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/arte" element={<Shell><Arte /></Shell>} />
+        <Route path="/storia" element={<Shell><Storia /></Shell>}>
+          <Route index element={<Navigate to="teoria" replace />} />
+          <Route path="teoria" element={<Teoria />} />
+          <Route path="quiz" element={<QuizStoria />} />
+          <Route path="aperte" element={<Aperte />} />
+        </Route>
         <Route path="/latin" element={<Shell><LatinLayout /></Shell>}>
           <Route index element={<Navigate to="ejercicio" replace />} />
           <Route path="prefijos" element={<Prefijos />} />

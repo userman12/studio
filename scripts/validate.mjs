@@ -1,9 +1,9 @@
 // npm run validate — checks src/data/*.json against the content rules. Exits 1 on any error.
 import fs from 'node:fs';
 
-const FILES = ['psicologia', 'economia', 'epica', 'filosofia', 'literatura'];
+const FILES = ['psicologia', 'economia', 'epica', 'filosofia', 'literatura', 'storia'];
 const SOLO_TEORIA = ['literatura']; // only puntosClave for now: skip card/quiz minimums
-const MIN_PIL = { psicologia: 40, economia: 40, epica: 30, filosofia: 40 };
+const MIN_PIL = { psicologia: 40, economia: 40, epica: 30, filosofia: 40, storia: 0 }; // storia: niente píldoras, ha le domande aperte
 const MIN_PREGUNTAS = 30, MAX_POS_SHARE = 0.35, DUP_THRESHOLD = 0.8;
 const NIVELES = ['recordar', 'comprender', 'aplicar'];
 const BANNED = ['todas las anteriores', 'ninguna de las anteriores'];
@@ -63,10 +63,11 @@ for (const name of FILES) {
     if (![0, 1, 2, 3].includes(q.correcta)) err(`${q.id}: correcta debe ser 0–3`);
     if (!NIVELES.includes(q.nivel)) err(`${q.id}: nivel inválido "${q.nivel}"`);
   });
+  (m.aperte ?? []).forEach((a) => common(a, 'aperta', ['domanda', 'risposta']));
   // Coverage: every tema has theory, at least one card and at least two questions.
   m.temas.forEach((t) => {
     const n = (k) => m[k].filter((x) => x.temaId === t.id).length;
-    if (SOLO_TEORIA.includes(name) ? !n('puntosClave') : !n('puntosClave') || !n('pildoras') || n('preguntas') < 2) err(`tema sin cobertura completa: ${t.id} (${n('puntosClave')} puntos, ${n('pildoras')} píldoras, ${n('preguntas')} preguntas)`);
+    if (SOLO_TEORIA.includes(name) ? !n('puntosClave') : !n('puntosClave') || (MIN_PIL[name] && !n('pildoras')) || n('preguntas') < 2 || (m.aperte && !n('aperte'))) err(`tema sin cobertura completa: ${t.id} (${n('puntosClave')} puntos, ${n('pildoras')} píldoras, ${n('preguntas')} preguntas)`);
   });
 
   // Minimums

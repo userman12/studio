@@ -11,6 +11,7 @@ const EJEMPLOS: Record<Materia['id'], string> = {
   latin: 'Ej.: sub-, encima de…',
   filosofia: 'Ej.: mayéutica, arjé…',
   literatura: 'Ej.: pietas, Hado, catarsis…',
+  storia: '',
 };
 
 const plano = (t: string) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\*\*/g, '');

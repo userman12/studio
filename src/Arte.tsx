@@ -19,7 +19,7 @@ export function Arte() {
   return (
     <div className={s.arte}>
       <h1 className={s.pageTitle}><mark className={s.hl}>Arte</mark></h1>
-      <p className={`${s.small} ${s.muted}`} style={{ margin: '0 0 14px' }}>Comentarios de {OBRAS.length} obras, de Grecia al Trecento.</p>
+      <p className={`${s.small} ${s.muted}`} style={{ margin: '0 0 16px' }}>Comentarios de {OBRAS.length} obras, de Grecia al Trecento.</p>
       <label className={s.field} style={{ marginBottom: 16 }}>
         Buscar obra, autor, estilo o concepto
         <input className={s.input} type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Ej.: contrapposto, gótico, Giotto…" />
