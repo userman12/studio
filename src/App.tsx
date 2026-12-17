@@ -12,6 +12,7 @@ import { Progreso } from './Progreso';
 import { EjercicioPrefijos, LatinLayout, Prefijos, resumenLatin } from './Latin';
 import { Arte, OBRAS } from './Arte';
 import { Aperte, Quiz as QuizStoria, Storia, STORIA, Teoria, migliorStoria } from './Storia';
+import { LATINO, Latino, VERBI_LATINO } from './Latino';
 import filosofia from './data/filosofia.json';
 import literatura from './data/literatura.json';
 import s from './ui.module.css';
@@ -93,6 +94,10 @@ function Home() {
           );
         })}
         <LatinCard />
+        <Link to="/latino" className={`${s.subject} ${s.latin}`} lang="it">
+          <h2 className={s.subjectName}><mark className={s.hl}>{LATINO.nombre}</mark></h2>
+          <span className={s.muted}>Presente indicativo, attivo e passivo · {LATINO.temi.length} argomenti · {VERBI_LATINO.length} verbi coniugati</span>
+        </Link>
         <Link to="/literatura" className={`${s.subject} ${s.literatura}`}>
           <h2 className={s.subjectName}><mark className={s.hl}>{LITERATURA.nombre}</mark></h2>
           <span className={s.muted}>{LITERATURA.temas.length} temas · {LITERATURA.puntosClave.length} puntos de teoría · libro del trimestre: la Eneida</span>
@@ -174,6 +179,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/arte" element={<Shell><Arte /></Shell>} />
+        <Route path="/latino" element={<Shell><Latino /></Shell>} />
         <Route path="/storia" element={<Shell><Storia /></Shell>}>
           <Route index element={<Navigate to="teoria" replace />} />
           <Route path="teoria" element={<Teoria />} />

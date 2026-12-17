@@ -1,0 +1,143 @@
+{
+  "id": "latino",
+  "nombre": "Latino",
+  "fonte": "Appunti dal quaderno, con le forme corrette",
+  "temi": [
+    {
+      "id": "lt-basi",
+      "titolo": "Le coniugazioni e la vocale tematica",
+      "testo": [
+        "Una voce verbale si divide in **radice + vocale tematica + desinenza**: am-a-t (3ª singolare attiva), am-a-tur (3ª singolare passiva).",
+        "La vocale tematica, visibile nell'infinito, distingue le quattro coniugazioni. La 2ª e la 3ª hanno entrambe l'infinito in ‑ere: la **e** è lunga nella 2ª e breve nella 3ª."
+      ],
+      "tabelle": [
+        {
+          "titolo": "Le quattro coniugazioni",
+          "colonne": ["Coniugazione", "Vocale", "Infinito"],
+          "righe": [["1ª", "-ā", "amāre"], ["2ª", "-ē", "vidēre"], ["3ª", "-ĕ", "legĕre"], ["4ª", "-ī", "audīre"]]
+        },
+        {
+          "titolo": "Desinenze del presente",
+          "colonne": ["Persona", "Attivo", "Passivo"],
+          "righe": [["1ª sing.", "-o", "-or"], ["2ª sing.", "-s", "-ris"], ["3ª sing.", "-t", "-tur"], ["1ª plur.", "-mus", "-mur"], ["2ª plur.", "-tis", "-mini"], ["3ª plur.", "-nt", "-ntur"]]
+        }
+      ]
+    },
+    {
+      "id": "lt-prima",
+      "titolo": "Prima coniugazione (-āre)",
+      "verbi": [
+        {
+          "lemma": "amo, amas, amāre", "traduzione": "amare",
+          "attivo": ["am-o", "am-as", "am-at", "am-amus", "am-atis", "am-ant"],
+          "passivo": ["am-or", "am-aris", "am-atur", "am-amur", "am-amini", "am-antur"],
+          "tradAttivo": ["amo", "ami", "ama", "amiamo", "amate", "amano"],
+          "tradPassivo": ["sono amato", "sei amato", "è amato", "siamo amati", "siete amati", "sono amati"]
+        },
+        {
+          "lemma": "curo, curas, curāre", "traduzione": "curare, prendersi cura di",
+          "attivo": ["cur-o", "cur-as", "cur-at", "cur-amus", "cur-atis", "cur-ant"],
+          "passivo": ["cur-or", "cur-aris", "cur-atur", "cur-amur", "cur-amini", "cur-antur"]
+        },
+        {
+          "lemma": "laudo, laudas, laudāre", "traduzione": "lodare",
+          "attivo": ["laud-o", "laud-as", "laud-at", "laud-amus", "laud-atis", "laud-ant"],
+          "passivo": ["laud-or", "laud-aris", "laud-atur", "laud-amur", "laud-amini", "laud-antur"]
+        },
+        {
+          "lemma": "do, das, dare", "traduzione": "dare",
+          "attivo": ["d-o", "d-as", "d-at", "d-amus", "d-atis", "d-ant"],
+          "passivo": ["d-or", "d-aris", "d-atur", "d-amur", "d-amini", "d-antur"]
+        }
+      ]
+    },
+    {
+      "id": "lt-seconda",
+      "titolo": "Seconda coniugazione (-ēre)",
+      "testo": ["La **e** tematica resta in tutte le persone, anche nella 1ª singolare: vid-e-o, vid-e-or."],
+      "verbi": [
+        {
+          "lemma": "video, vides, vidēre", "traduzione": "vedere",
+          "attivo": ["vid-eo", "vid-es", "vid-et", "vid-emus", "vid-etis", "vid-ent"],
+          "passivo": ["vid-eor", "vid-eris", "vid-etur", "vid-emur", "vid-emini", "vid-entur"],
+          "tradAttivo": ["vedo", "vedi", "vede", "vediamo", "vedete", "vedono"],
+          "tradPassivo": ["sono visto", "sei visto", "è visto", "siamo visti", "siete visti", "sono visti"]
+        },
+        {
+          "lemma": "doceo, doces, docēre", "traduzione": "insegnare",
+          "attivo": ["doc-eo", "doc-es", "doc-et", "doc-emus", "doc-etis", "doc-ent"],
+          "passivo": ["doc-eor", "doc-eris", "doc-etur", "doc-emur", "doc-emini", "doc-entur"]
+        },
+        {
+          "lemma": "maneo, manes, manēre", "traduzione": "rimanere",
+          "attivo": ["man-eo", "man-es", "man-et", "man-emus", "man-etis", "man-ent"],
+          "passivo": ["man-eor", "man-eris", "man-etur", "man-emur", "man-emini", "man-entur"]
+        }
+      ]
+    },
+    {
+      "id": "lt-terza",
+      "titolo": "Terza coniugazione (-ĕre)",
+      "testo": ["La vocale cambia: di solito è **i** (leg-i-s), diventa **e** davanti a -ris (leg-e-ris) e **u** nella 3ª plurale (leg-u-nt)."],
+      "verbi": [
+        {
+          "lemma": "lego, legis, legĕre", "traduzione": "leggere",
+          "attivo": ["leg-o", "leg-is", "leg-it", "leg-imus", "leg-itis", "leg-unt"],
+          "passivo": ["leg-or", "leg-eris", "leg-itur", "leg-imur", "leg-imini", "leg-untur"]
+        },
+        {
+          "lemma": "ago, agis, agĕre", "traduzione": "fare, condurre",
+          "attivo": ["ag-o", "ag-is", "ag-it", "ag-imus", "ag-itis", "ag-unt"],
+          "passivo": ["ag-or", "ag-eris", "ag-itur", "ag-imur", "ag-imini", "ag-untur"]
+        }
+      ]
+    },
+    {
+      "id": "lt-quarta",
+      "titolo": "Quarta coniugazione (-īre)",
+      "testo": ["La **i** tematica resta in tutte le persone. Nella 3ª plurale si aggiunge una **u**: dorm-i-unt, dorm-i-untur."],
+      "verbi": [
+        {
+          "lemma": "dormio, dormis, dormīre", "traduzione": "dormire",
+          "attivo": ["dorm-io", "dorm-is", "dorm-it", "dorm-imus", "dorm-itis", "dorm-iunt"],
+          "passivo": ["dorm-ior", "dorm-iris", "dorm-itur", "dorm-imur", "dorm-imini", "dorm-iuntur"]
+        },
+        {
+          "lemma": "scio, scis, scīre", "traduzione": "sapere",
+          "attivo": ["sc-io", "sc-is", "sc-it", "sc-imus", "sc-itis", "sc-iunt"],
+          "passivo": ["sc-ior", "sc-iris", "sc-itur", "sc-imur", "sc-imini", "sc-iuntur"]
+        }
+      ]
+    },
+    {
+      "id": "lt-mista",
+      "titolo": "Coniugazione mista (-io, -ĕre)",
+      "testo": [
+        "I verbi fondamentali sono **capio, capis, capĕre** (prendere) e **facio, facis, facĕre** (fare).",
+        "Si coniugano come lego, tranne nelle due persone con l'asterisco, che hanno una **i** in più: cap-io e cap-iunt."
+      ],
+      "verbi": [
+        {
+          "lemma": "capio, capis, capĕre", "traduzione": "prendere",
+          "attivo": ["cap-io", "cap-is", "cap-it", "cap-imus", "cap-itis", "cap-iunt"],
+          "passivo": ["cap-ior", "cap-eris", "cap-itur", "cap-imur", "cap-imini", "cap-iuntur"],
+          "tradAttivo": ["prendo", "prendi", "prende", "prendiamo", "prendete", "prendono"],
+          "tradPassivo": ["sono preso", "sei preso", "è preso", "siamo presi", "siete presi", "sono presi"],
+          "eccezioni": [0, 5]
+        }
+      ]
+    },
+    {
+      "id": "lt-infinito",
+      "titolo": "Infinito presente",
+      "testo": ["Al passivo -re diventa **-ri**. Nella 3ª coniugazione, invece, il passivo è solo **-i**: leg-i, non «legeri»."],
+      "tabelle": [
+        {
+          "titolo": "Infinito attivo e passivo",
+          "colonne": ["Coniug.", "Attivo", "Passivo", "Traduzione"],
+          "righe": [["1ª", "am-āre", "am-āri", "essere amato"], ["2ª", "vid-ēre", "vid-ēri", "essere visto"], ["3ª", "leg-ĕre", "leg-i", "essere letto"], ["4ª", "aud-īre", "aud-īri", "essere udito"]]
+        }
+      ]
+    }
+  ]
+}

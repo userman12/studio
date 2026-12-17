@@ -136,6 +136,37 @@ for (const name of FILES) {
   } catch (e) { report('arte', [`JSON inválido — ${e.message}`]); }
 }
 
+// ---- latino.json (in italiano: tabelle dei verbi, con controllo delle desinenze) ----
+{
+  const errors = [];
+  const err = (m) => errors.push(m);
+  const DESINENZE = { attivo: ['o', 's', 't', 'mus', 'tis', 'nt'], passivo: ['or', 'ris', 'tur', 'mur', 'mini', 'ntur'] };
+  try {
+    const d = JSON.parse(fs.readFileSync(new URL('../src/data/latino.json', import.meta.url), 'utf8'));
+    const ids = new Set();
+    let nVerbi = 0;
+    if (!isStr(d.fonte)) err('fonte vuota');
+    for (const t of d.temi ?? []) {
+      if (!isStr(t.id) || ids.has(t.id)) err(`id vuoto o duplicato: ${t.id}`);
+      ids.add(t.id);
+      if (!isStr(t.titolo)) err(`${t.id}: titolo vuoto`);
+      if (!t.verbi?.length && !t.tabelle?.length) err(`${t.id}: nessuna tabella`);
+      for (const p of t.testo ?? []) if ((p.match(/\*\*/g) || []).length % 2) err(`${t.id}: grassetto (**) non chiuso`);
+      for (const x of t.tabelle ?? []) if (x.righe.some((r) => r.length !== x.colonne.length)) err(`${t.id}: «${x.titolo}» ha righe di lunghezza diversa`);
+      for (const v of t.verbi ?? []) {
+        nVerbi++;
+        for (const f of ['lemma', 'traduzione']) if (!isStr(v[f])) err(`${t.id}: verbo senza ${f}`);
+        for (const [voce, des] of Object.entries(DESINENZE)) {
+          if (v[voce]?.length !== 6) { err(`${v.lemma}: ${voce} deve avere 6 forme`); continue; }
+          v[voce].forEach((x, i) => { if (!x.endsWith(des[i])) err(`${v.lemma}: ${voce}, «${x}» non finisce in -${des[i]}`); });
+        }
+        for (const f of ['tradAttivo', 'tradPassivo']) if (v[f] && v[f].length !== 6) err(`${v.lemma}: ${f} deve avere 6 forme`);
+      }
+    }
+    report('latino', errors, `${ids.size} argomenti, ${nVerbi} verbi`);
+  } catch (e) { report('latino', [`JSON non valido — ${e.message}`]); }
+}
+
 function report(name, errors, summary = '') {
   if (errors.length) { failed = true; console.error(`✗ ${name}: ${errors.length} error(es)`); errors.forEach((e) => console.error('   - ' + e)); }
   else console.log(`✓ ${name}: ${summary}`);

@@ -168,6 +168,14 @@
 .latinGrupo { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); padding-right: 8px; }
 .qMeta > span:last-child { white-space: nowrap; }
 
+/* ---------- Latino (in italiano) ---------- */
+.latinoCorpo { display: grid; gap: 16px; padding: 16px 20px 20px; border-top: 1px dashed var(--rule); }
+.latinoCorpo p { margin: 0; }
+.latinoCorpo h3 { font-size: 1.08rem; margin-bottom: 4px; }
+.latinoCorpo td:not(:last-child), .latinoCorpo td span, .latinoCorpo tbody th { white-space: nowrap; } /* niente a capo dopo il trattino */
+.latinoTrad { font-family: var(--font-body); font-weight: 400; color: var(--muted); }
+.latinoForma { display: block; color: var(--muted); }
+
 /* ---------- Filosofía ---------- */
 .filosofia { --hl: var(--hl-filosofia); }
 
