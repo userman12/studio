@@ -173,6 +173,11 @@
 .latinoCorpo p { margin: 0; }
 .latinoCorpo h3 { font-size: 1.08rem; margin-bottom: 4px; }
 .latinoCorpo td:not(:last-child), .latinoCorpo td span, .latinoCorpo tbody th { white-space: nowrap; } /* niente a capo dopo il trattino */
+.tabs2 { composes: tabs; grid-template-columns: repeat(2, 1fr); }
+.latinoGruppo { font-size: 1.15rem; margin: 8px 0 0; }
+.latinoLessico td:first-child { font-style: italic; white-space: nowrap; }
+.latinoFrasi { margin: 0; padding-left: 20px; display: grid; gap: 12px; }
+.latinoAnalisi { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
 .latinoTrad { font-family: var(--font-body); font-weight: 400; color: var(--muted); }
 .latinoForma { display: block; color: var(--muted); }
 

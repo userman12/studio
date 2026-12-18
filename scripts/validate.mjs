@@ -150,7 +150,12 @@ for (const name of FILES) {
       if (!isStr(t.id) || ids.has(t.id)) err(`id vuoto o duplicato: ${t.id}`);
       ids.add(t.id);
       if (!isStr(t.titolo)) err(`${t.id}: titolo vuoto`);
-      if (!t.verbi?.length && !t.tabelle?.length) err(`${t.id}: nessuna tabella`);
+      if (!t.verbi?.length && !t.tabelle?.length && !t.lessico && !t.frasi?.length) err(`${t.id}: nessun contenuto`);
+      if (!(d.gruppi ?? []).some((g) => g.id === t.gruppo)) err(`${t.id}: gruppo inesistente «${t.gruppo}»`);
+      if (t.verbi?.length && !['1ª', '2ª', '3ª', '4ª', 'mista'].includes(t.coniugazione)) err(`${t.id}: coniugazione mancante`);
+      if (t.lessico && !['nomi', 'genere', 'aggettivi'].includes(t.lessico)) err(`${t.id}: lessico «${t.lessico}» non valido`);
+      for (const f of t.frasi ?? []) if (!isStr(f.latino) || !isStr(f.traduzione) || !f.analisi?.length) err(`${t.id}: frase incompleta «${f.latino}»`);
+      for (const p of t.testo ?? []) if (/(^|[^*])\*(?!\*)/.test(p.replace(/\*\*/g, ''))) err(`${t.id}: asterisco singolo (si può usare solo **grassetto**)`);
       for (const p of t.testo ?? []) if ((p.match(/\*\*/g) || []).length % 2) err(`${t.id}: grassetto (**) non chiuso`);
       for (const x of t.tabelle ?? []) if (x.righe.some((r) => r.length !== x.colonne.length)) err(`${t.id}: «${x.titolo}» ha righe di lunghezza diversa`);
       for (const v of t.verbi ?? []) {
@@ -163,7 +168,18 @@ for (const name of FILES) {
         for (const f of ['tradAttivo', 'tradPassivo']) if (v[f] && v[f].length !== 6) err(`${v.lemma}: ${f} deve avere 6 forme`);
       }
     }
-    report('latino', errors, `${ids.size} argomenti, ${nVerbi} verbi`);
+    const lemmi = new Set();
+    for (const x of [...(d.lessico?.nomi ?? []), ...(d.lessico?.aggettivi ?? [])]) {
+      if (!isStr(x.lemma) || !isStr(x.significato)) err(`lessico: voce incompleta «${x.lemma}»`);
+      if (lemmi.has(x.lemma)) err(`lessico: doppione «${x.lemma}»`);
+      lemmi.add(x.lemma);
+    }
+    for (const x of d.lessico?.nomi ?? []) {
+      if (!['f', 'm', 'plurale'].includes(x.tipo)) err(`${x.lemma}: tipo non valido`);
+      if (!/, -(ae|arum)$/.test(x.lemma)) err(`${x.lemma}: il genitivo deve essere -ae o -arum`);
+    }
+    for (const t of d.lessico?.trappole ?? []) for (const l of t) if (!(d.lessico.nomi ?? []).some((x) => x.lemma === l)) err(`trappole: «${l}» non è nel lessico`);
+    report('latino', errors, `${ids.size} argomenti, ${nVerbi} verbi, ${d.lessico?.nomi?.length ?? 0} nomi, ${d.lessico?.aggettivi?.length ?? 0} aggettivi`);
   } catch (e) { report('latino', [`JSON non valido — ${e.message}`]); }
 }
 

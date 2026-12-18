@@ -1,7 +1,7 @@
 {
   "id": "latino",
   "nombre": "Latino",
-  "fonte": "Appunti dal quaderno, con le forme corrette",
+  "fonte": "Appunti dal quaderno con le forme corrette; lessico di base dal libro di testo (Lezioni 2 e 3)",
   "temi": [
     {
       "id": "lt-basi",
@@ -13,101 +13,369 @@
       "tabelle": [
         {
           "titolo": "Le quattro coniugazioni",
-          "colonne": ["Coniugazione", "Vocale", "Infinito"],
-          "righe": [["1ª", "-ā", "amāre"], ["2ª", "-ē", "vidēre"], ["3ª", "-ĕ", "legĕre"], ["4ª", "-ī", "audīre"]]
+          "colonne": [
+            "Coniugazione",
+            "Vocale",
+            "Infinito"
+          ],
+          "righe": [
+            [
+              "1ª",
+              "-ā",
+              "amāre"
+            ],
+            [
+              "2ª",
+              "-ē",
+              "vidēre"
+            ],
+            [
+              "3ª",
+              "-ĕ",
+              "legĕre"
+            ],
+            [
+              "4ª",
+              "-ī",
+              "audīre"
+            ]
+          ]
         },
         {
           "titolo": "Desinenze del presente",
-          "colonne": ["Persona", "Attivo", "Passivo"],
-          "righe": [["1ª sing.", "-o", "-or"], ["2ª sing.", "-s", "-ris"], ["3ª sing.", "-t", "-tur"], ["1ª plur.", "-mus", "-mur"], ["2ª plur.", "-tis", "-mini"], ["3ª plur.", "-nt", "-ntur"]]
+          "colonne": [
+            "Persona",
+            "Attivo",
+            "Passivo"
+          ],
+          "righe": [
+            [
+              "1ª sing.",
+              "-o",
+              "-or"
+            ],
+            [
+              "2ª sing.",
+              "-s",
+              "-ris"
+            ],
+            [
+              "3ª sing.",
+              "-t",
+              "-tur"
+            ],
+            [
+              "1ª plur.",
+              "-mus",
+              "-mur"
+            ],
+            [
+              "2ª plur.",
+              "-tis",
+              "-mini"
+            ],
+            [
+              "3ª plur.",
+              "-nt",
+              "-ntur"
+            ]
+          ]
         }
-      ]
+      ],
+      "gruppo": "verbi"
     },
     {
       "id": "lt-prima",
       "titolo": "Prima coniugazione (-āre)",
       "verbi": [
         {
-          "lemma": "amo, amas, amāre", "traduzione": "amare",
-          "attivo": ["am-o", "am-as", "am-at", "am-amus", "am-atis", "am-ant"],
-          "passivo": ["am-or", "am-aris", "am-atur", "am-amur", "am-amini", "am-antur"],
-          "tradAttivo": ["amo", "ami", "ama", "amiamo", "amate", "amano"],
-          "tradPassivo": ["sono amato", "sei amato", "è amato", "siamo amati", "siete amati", "sono amati"]
+          "lemma": "amo, amas, amāre",
+          "traduzione": "amare",
+          "attivo": [
+            "am-o",
+            "am-as",
+            "am-at",
+            "am-amus",
+            "am-atis",
+            "am-ant"
+          ],
+          "passivo": [
+            "am-or",
+            "am-aris",
+            "am-atur",
+            "am-amur",
+            "am-amini",
+            "am-antur"
+          ],
+          "tradAttivo": [
+            "amo",
+            "ami",
+            "ama",
+            "amiamo",
+            "amate",
+            "amano"
+          ],
+          "tradPassivo": [
+            "sono amato",
+            "sei amato",
+            "è amato",
+            "siamo amati",
+            "siete amati",
+            "sono amati"
+          ]
         },
         {
-          "lemma": "curo, curas, curāre", "traduzione": "curare, prendersi cura di",
-          "attivo": ["cur-o", "cur-as", "cur-at", "cur-amus", "cur-atis", "cur-ant"],
-          "passivo": ["cur-or", "cur-aris", "cur-atur", "cur-amur", "cur-amini", "cur-antur"]
+          "lemma": "curo, curas, curāre",
+          "traduzione": "curare, prendersi cura di",
+          "attivo": [
+            "cur-o",
+            "cur-as",
+            "cur-at",
+            "cur-amus",
+            "cur-atis",
+            "cur-ant"
+          ],
+          "passivo": [
+            "cur-or",
+            "cur-aris",
+            "cur-atur",
+            "cur-amur",
+            "cur-amini",
+            "cur-antur"
+          ]
         },
         {
-          "lemma": "laudo, laudas, laudāre", "traduzione": "lodare",
-          "attivo": ["laud-o", "laud-as", "laud-at", "laud-amus", "laud-atis", "laud-ant"],
-          "passivo": ["laud-or", "laud-aris", "laud-atur", "laud-amur", "laud-amini", "laud-antur"]
+          "lemma": "laudo, laudas, laudāre",
+          "traduzione": "lodare",
+          "attivo": [
+            "laud-o",
+            "laud-as",
+            "laud-at",
+            "laud-amus",
+            "laud-atis",
+            "laud-ant"
+          ],
+          "passivo": [
+            "laud-or",
+            "laud-aris",
+            "laud-atur",
+            "laud-amur",
+            "laud-amini",
+            "laud-antur"
+          ]
         },
         {
-          "lemma": "do, das, dare", "traduzione": "dare",
-          "attivo": ["d-o", "d-as", "d-at", "d-amus", "d-atis", "d-ant"],
-          "passivo": ["d-or", "d-aris", "d-atur", "d-amur", "d-amini", "d-antur"]
+          "lemma": "do, das, dare",
+          "traduzione": "dare",
+          "attivo": [
+            "d-o",
+            "d-as",
+            "d-at",
+            "d-amus",
+            "d-atis",
+            "d-ant"
+          ],
+          "passivo": [
+            "d-or",
+            "d-aris",
+            "d-atur",
+            "d-amur",
+            "d-amini",
+            "d-antur"
+          ]
         }
-      ]
+      ],
+      "gruppo": "verbi",
+      "coniugazione": "1ª"
     },
     {
       "id": "lt-seconda",
       "titolo": "Seconda coniugazione (-ēre)",
-      "testo": ["La **e** tematica resta in tutte le persone, anche nella 1ª singolare: vid-e-o, vid-e-or."],
+      "testo": [
+        "La **e** tematica resta in tutte le persone, anche nella 1ª singolare: vid-e-o, vid-e-or."
+      ],
       "verbi": [
         {
-          "lemma": "video, vides, vidēre", "traduzione": "vedere",
-          "attivo": ["vid-eo", "vid-es", "vid-et", "vid-emus", "vid-etis", "vid-ent"],
-          "passivo": ["vid-eor", "vid-eris", "vid-etur", "vid-emur", "vid-emini", "vid-entur"],
-          "tradAttivo": ["vedo", "vedi", "vede", "vediamo", "vedete", "vedono"],
-          "tradPassivo": ["sono visto", "sei visto", "è visto", "siamo visti", "siete visti", "sono visti"]
+          "lemma": "video, vides, vidēre",
+          "traduzione": "vedere",
+          "attivo": [
+            "vid-eo",
+            "vid-es",
+            "vid-et",
+            "vid-emus",
+            "vid-etis",
+            "vid-ent"
+          ],
+          "passivo": [
+            "vid-eor",
+            "vid-eris",
+            "vid-etur",
+            "vid-emur",
+            "vid-emini",
+            "vid-entur"
+          ],
+          "tradAttivo": [
+            "vedo",
+            "vedi",
+            "vede",
+            "vediamo",
+            "vedete",
+            "vedono"
+          ],
+          "tradPassivo": [
+            "sono visto",
+            "sei visto",
+            "è visto",
+            "siamo visti",
+            "siete visti",
+            "sono visti"
+          ]
         },
         {
-          "lemma": "doceo, doces, docēre", "traduzione": "insegnare",
-          "attivo": ["doc-eo", "doc-es", "doc-et", "doc-emus", "doc-etis", "doc-ent"],
-          "passivo": ["doc-eor", "doc-eris", "doc-etur", "doc-emur", "doc-emini", "doc-entur"]
+          "lemma": "doceo, doces, docēre",
+          "traduzione": "insegnare",
+          "attivo": [
+            "doc-eo",
+            "doc-es",
+            "doc-et",
+            "doc-emus",
+            "doc-etis",
+            "doc-ent"
+          ],
+          "passivo": [
+            "doc-eor",
+            "doc-eris",
+            "doc-etur",
+            "doc-emur",
+            "doc-emini",
+            "doc-entur"
+          ]
         },
         {
-          "lemma": "maneo, manes, manēre", "traduzione": "rimanere",
-          "attivo": ["man-eo", "man-es", "man-et", "man-emus", "man-etis", "man-ent"],
-          "passivo": ["man-eor", "man-eris", "man-etur", "man-emur", "man-emini", "man-entur"]
+          "lemma": "maneo, manes, manēre",
+          "traduzione": "rimanere",
+          "attivo": [
+            "man-eo",
+            "man-es",
+            "man-et",
+            "man-emus",
+            "man-etis",
+            "man-ent"
+          ],
+          "passivo": [
+            "man-eor",
+            "man-eris",
+            "man-etur",
+            "man-emur",
+            "man-emini",
+            "man-entur"
+          ]
         }
-      ]
+      ],
+      "gruppo": "verbi",
+      "coniugazione": "2ª"
     },
     {
       "id": "lt-terza",
       "titolo": "Terza coniugazione (-ĕre)",
-      "testo": ["La vocale cambia: di solito è **i** (leg-i-s), diventa **e** davanti a -ris (leg-e-ris) e **u** nella 3ª plurale (leg-u-nt)."],
+      "testo": [
+        "La vocale cambia: di solito è **i** (leg-i-s), diventa **e** davanti a -ris (leg-e-ris) e **u** nella 3ª plurale (leg-u-nt)."
+      ],
       "verbi": [
         {
-          "lemma": "lego, legis, legĕre", "traduzione": "leggere",
-          "attivo": ["leg-o", "leg-is", "leg-it", "leg-imus", "leg-itis", "leg-unt"],
-          "passivo": ["leg-or", "leg-eris", "leg-itur", "leg-imur", "leg-imini", "leg-untur"]
+          "lemma": "lego, legis, legĕre",
+          "traduzione": "leggere",
+          "attivo": [
+            "leg-o",
+            "leg-is",
+            "leg-it",
+            "leg-imus",
+            "leg-itis",
+            "leg-unt"
+          ],
+          "passivo": [
+            "leg-or",
+            "leg-eris",
+            "leg-itur",
+            "leg-imur",
+            "leg-imini",
+            "leg-untur"
+          ]
         },
         {
-          "lemma": "ago, agis, agĕre", "traduzione": "fare, condurre",
-          "attivo": ["ag-o", "ag-is", "ag-it", "ag-imus", "ag-itis", "ag-unt"],
-          "passivo": ["ag-or", "ag-eris", "ag-itur", "ag-imur", "ag-imini", "ag-untur"]
+          "lemma": "ago, agis, agĕre",
+          "traduzione": "fare, condurre",
+          "attivo": [
+            "ag-o",
+            "ag-is",
+            "ag-it",
+            "ag-imus",
+            "ag-itis",
+            "ag-unt"
+          ],
+          "passivo": [
+            "ag-or",
+            "ag-eris",
+            "ag-itur",
+            "ag-imur",
+            "ag-imini",
+            "ag-untur"
+          ]
         }
-      ]
+      ],
+      "gruppo": "verbi",
+      "coniugazione": "3ª"
     },
     {
       "id": "lt-quarta",
       "titolo": "Quarta coniugazione (-īre)",
-      "testo": ["La **i** tematica resta in tutte le persone. Nella 3ª plurale si aggiunge una **u**: dorm-i-unt, dorm-i-untur."],
+      "testo": [
+        "La **i** tematica resta in tutte le persone. Nella 3ª plurale si aggiunge una **u**: dorm-i-unt, dorm-i-untur."
+      ],
       "verbi": [
         {
-          "lemma": "dormio, dormis, dormīre", "traduzione": "dormire",
-          "attivo": ["dorm-io", "dorm-is", "dorm-it", "dorm-imus", "dorm-itis", "dorm-iunt"],
-          "passivo": ["dorm-ior", "dorm-iris", "dorm-itur", "dorm-imur", "dorm-imini", "dorm-iuntur"]
+          "lemma": "dormio, dormis, dormīre",
+          "traduzione": "dormire",
+          "attivo": [
+            "dorm-io",
+            "dorm-is",
+            "dorm-it",
+            "dorm-imus",
+            "dorm-itis",
+            "dorm-iunt"
+          ],
+          "passivo": [
+            "dorm-ior",
+            "dorm-iris",
+            "dorm-itur",
+            "dorm-imur",
+            "dorm-imini",
+            "dorm-iuntur"
+          ]
         },
         {
-          "lemma": "scio, scis, scīre", "traduzione": "sapere",
-          "attivo": ["sc-io", "sc-is", "sc-it", "sc-imus", "sc-itis", "sc-iunt"],
-          "passivo": ["sc-ior", "sc-iris", "sc-itur", "sc-imur", "sc-imini", "sc-iuntur"]
+          "lemma": "scio, scis, scīre",
+          "traduzione": "sapere",
+          "attivo": [
+            "sc-io",
+            "sc-is",
+            "sc-it",
+            "sc-imus",
+            "sc-itis",
+            "sc-iunt"
+          ],
+          "passivo": [
+            "sc-ior",
+            "sc-iris",
+            "sc-itur",
+            "sc-imur",
+            "sc-imini",
+            "sc-iuntur"
+          ]
         }
-      ]
+      ],
+      "gruppo": "verbi",
+      "coniugazione": "4ª"
     },
     {
       "id": "lt-mista",
@@ -118,26 +386,988 @@
       ],
       "verbi": [
         {
-          "lemma": "capio, capis, capĕre", "traduzione": "prendere",
-          "attivo": ["cap-io", "cap-is", "cap-it", "cap-imus", "cap-itis", "cap-iunt"],
-          "passivo": ["cap-ior", "cap-eris", "cap-itur", "cap-imur", "cap-imini", "cap-iuntur"],
-          "tradAttivo": ["prendo", "prendi", "prende", "prendiamo", "prendete", "prendono"],
-          "tradPassivo": ["sono preso", "sei preso", "è preso", "siamo presi", "siete presi", "sono presi"],
-          "eccezioni": [0, 5]
+          "lemma": "capio, capis, capĕre",
+          "traduzione": "prendere",
+          "attivo": [
+            "cap-io",
+            "cap-is",
+            "cap-it",
+            "cap-imus",
+            "cap-itis",
+            "cap-iunt"
+          ],
+          "passivo": [
+            "cap-ior",
+            "cap-eris",
+            "cap-itur",
+            "cap-imur",
+            "cap-imini",
+            "cap-iuntur"
+          ],
+          "tradAttivo": [
+            "prendo",
+            "prendi",
+            "prende",
+            "prendiamo",
+            "prendete",
+            "prendono"
+          ],
+          "tradPassivo": [
+            "sono preso",
+            "sei preso",
+            "è preso",
+            "siamo presi",
+            "siete presi",
+            "sono presi"
+          ],
+          "eccezioni": [
+            0,
+            5
+          ]
         }
-      ]
+      ],
+      "gruppo": "verbi",
+      "coniugazione": "mista"
     },
     {
       "id": "lt-infinito",
       "titolo": "Infinito presente",
-      "testo": ["Al passivo -re diventa **-ri**. Nella 3ª coniugazione, invece, il passivo è solo **-i**: leg-i, non «legeri»."],
+      "testo": [
+        "Al passivo -re diventa **-ri**. Nella 3ª coniugazione, invece, il passivo è solo **-i**: leg-i, non «legeri»."
+      ],
       "tabelle": [
         {
           "titolo": "Infinito attivo e passivo",
-          "colonne": ["Coniug.", "Attivo", "Passivo", "Traduzione"],
-          "righe": [["1ª", "am-āre", "am-āri", "essere amato"], ["2ª", "vid-ēre", "vid-ēri", "essere visto"], ["3ª", "leg-ĕre", "leg-i", "essere letto"], ["4ª", "aud-īre", "aud-īri", "essere udito"]]
+          "colonne": [
+            "Coniug.",
+            "Attivo",
+            "Passivo",
+            "Traduzione"
+          ],
+          "righe": [
+            [
+              "1ª",
+              "am-āre",
+              "am-āri",
+              "essere amato"
+            ],
+            [
+              "2ª",
+              "vid-ēre",
+              "vid-ēri",
+              "essere visto"
+            ],
+            [
+              "3ª",
+              "leg-ĕre",
+              "leg-i",
+              "essere letto"
+            ],
+            [
+              "4ª",
+              "aud-īre",
+              "aud-īri",
+              "essere udito"
+            ]
+          ]
+        }
+      ],
+      "gruppo": "verbi"
+    },
+    {
+      "id": "ld-desinenze",
+      "gruppo": "declinazione",
+      "titolo": "La prima declinazione",
+      "testo": [
+        "Al nominativo singolare esce in **-a**, al genitivo singolare in **-ae**: per questo sul vocabolario trovi «rosa, -ae».",
+        "La desinenza **-ae** vale quattro casi: genitivo e dativo singolare, nominativo e vocativo plurale. Per capire quale, guarda prima il verbo.",
+        "L'ablativo singolare ha la **a** lunga: rosā. Dea ha dativo e ablativo plurale **deabus**, per distinguerlo da deis, «agli dèi»."
+      ],
+      "tabelle": [
+        {
+          "titolo": "rosa, -ae = rosa",
+          "colonne": [
+            "Caso",
+            "Sing.",
+            "Plur.",
+            "Funzione"
+          ],
+          "righe": [
+            [
+              "Nominativo",
+              "ros-a",
+              "ros-ae",
+              "soggetto"
+            ],
+            [
+              "Genitivo",
+              "ros-ae",
+              "ros-arum",
+              "specificazione"
+            ],
+            [
+              "Dativo",
+              "ros-ae",
+              "ros-is",
+              "termine"
+            ],
+            [
+              "Accusativo",
+              "ros-am",
+              "ros-as",
+              "oggetto"
+            ],
+            [
+              "Vocativo",
+              "ros-a",
+              "ros-ae",
+              "vocazione"
+            ],
+            [
+              "Ablativo",
+              "ros-ā",
+              "ros-is",
+              "complementi vari"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ld-genere",
+      "gruppo": "declinazione",
+      "titolo": "Maschili e nomi solo plurali",
+      "testo": [
+        "I nomi della 1ª declinazione sono quasi tutti **femminili**. Sono **maschili** i nomi di mestiere o di popolo riferiti a uomini: agricola, incola, nauta, pirata, poëta, advena, athleta, propheta, scurra, Persae.",
+        "Un maschile in -a vuole l'aggettivo **maschile**: nauta bonus, non «nauta bona».",
+        "Alcuni nomi esistono **solo al plurale** (nuptiae, tenebrae, Athenae) o **al plurale cambiano significato**: copia = abbondanza, copiae = truppe; opera = lavoro, operae = operai."
+      ],
+      "lessico": "genere"
+    },
+    {
+      "id": "ld-aggettivi",
+      "gruppo": "declinazione",
+      "titolo": "Aggettivi femminili della 1ª classe",
+      "testo": [
+        "Al femminile si declinano come rosa: puella laeta, puellae laetae, puellam laetam…",
+        "L'aggettivo **concorda** con il nome in genere, numero e caso: villa magna (nom.), villam magnam (acc.), villis magnis (abl. plur.)."
+      ],
+      "lessico": "aggettivi"
+    },
+    {
+      "id": "ld-agente",
+      "gruppo": "declinazione",
+      "titolo": "Il passivo: chi compie l'azione",
+      "testo": [
+        "Nella frase passiva chi compie l'azione va in **ablativo**.",
+        "Se è una persona si usa **a/ab + ablativo**, il complemento d'agente: discipula **a magistra** laudatur. Ab si usa davanti a vocale: ab agricolis.",
+        "Se è una cosa si usa l'**ablativo semplice**, il complemento di causa efficiente: puellae **fabulis** docentur."
+      ],
+      "tabelle": [
+        {
+          "titolo": "Complementi visti finora",
+          "colonne": [
+            "Complemento",
+            "Caso",
+            "Esempio"
+          ],
+          "righe": [
+            [
+              "Soggetto",
+              "nominativo",
+              "puella"
+            ],
+            [
+              "Specificazione",
+              "genitivo",
+              "poëtae"
+            ],
+            [
+              "Termine",
+              "dativo",
+              "magistrae"
+            ],
+            [
+              "Oggetto",
+              "accusativo",
+              "rosam"
+            ],
+            [
+              "Vocazione",
+              "vocativo",
+              "discipula!"
+            ],
+            [
+              "Stato in luogo",
+              "in + ablativo",
+              "in insula"
+            ],
+            [
+              "Agente",
+              "a/ab + ablativo",
+              "a magistra"
+            ],
+            [
+              "Causa efficiente",
+              "ablativo",
+              "fabulis"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ld-lessico",
+      "gruppo": "declinazione",
+      "titolo": "Lessico di base: i nomi",
+      "lessico": "nomi"
+    },
+    {
+      "id": "ld-frasi",
+      "gruppo": "declinazione",
+      "titolo": "Frasi d'esempio",
+      "testo": [
+        "Prova a tradurre e analizzare, poi apri la soluzione."
+      ],
+      "frasi": [
+        {
+          "latino": "Puella rosam videt.",
+          "traduzione": "La ragazza vede la rosa.",
+          "analisi": [
+            "puella: nome femm., nominativo sing. (soggetto)",
+            "rosam: nome femm., accusativo sing. (compl. oggetto)",
+            "videt: 3ª sing. attiva di video, -es, -ēre, 2ª coniug."
+          ]
+        },
+        {
+          "latino": "Magistra bona discipulas docet.",
+          "traduzione": "La buona maestra insegna alle allieve.",
+          "analisi": [
+            "magistra: nome femm., nominativo sing. (soggetto)",
+            "bona: aggettivo femm. della 1ª classe, nominativo sing., concordato con magistra",
+            "discipulas: nome femm., accusativo plur. (compl. oggetto: doceo regge l'accusativo della persona)",
+            "docet: 3ª sing. attiva di doceo, -es, -ēre, 2ª coniug."
+          ]
+        },
+        {
+          "latino": "Nauta in insula manet.",
+          "traduzione": "Il marinaio rimane sull'isola.",
+          "analisi": [
+            "nauta: nome maschile, nominativo sing. (soggetto)",
+            "in: preposizione, qui con l'ablativo",
+            "insula: nome femm., ablativo sing. (stato in luogo)",
+            "manet: 3ª sing. attiva di maneo, -es, -ēre, 2ª coniug."
+          ]
+        },
+        {
+          "latino": "Discipula magistrae rosas dat.",
+          "traduzione": "L'allieva dà le rose alla maestra.",
+          "analisi": [
+            "discipula: nome femm., nominativo sing. (soggetto)",
+            "magistrae: nome femm., dativo sing. (compl. di termine)",
+            "rosas: nome femm., accusativo plur. (compl. oggetto)",
+            "dat: 3ª sing. attiva di do, das, dare, 1ª coniug."
+          ]
+        },
+        {
+          "latino": "Discipula a magistra laudatur.",
+          "traduzione": "L'allieva è lodata dalla maestra.",
+          "analisi": [
+            "discipula: nome femm., nominativo sing. (soggetto)",
+            "a: preposizione con l'ablativo",
+            "magistra: nome femm., ablativo sing. (compl. d'agente)",
+            "laudatur: 3ª sing. passiva di laudo, -as, -āre, 1ª coniug."
+          ]
+        },
+        {
+          "latino": "Epistulae a domina leguntur.",
+          "traduzione": "Le lettere sono lette dalla signora.",
+          "analisi": [
+            "epistulae: nome femm., nominativo plur. (soggetto)",
+            "a: preposizione con l'ablativo",
+            "domina: nome femm., ablativo sing. (compl. d'agente)",
+            "leguntur: 3ª plur. passiva di lego, -is, -ĕre, 3ª coniug."
+          ]
+        },
+        {
+          "latino": "Villa magna ab agricolis curatur.",
+          "traduzione": "La grande fattoria è curata dai contadini.",
+          "analisi": [
+            "villa: nome femm., nominativo sing. (soggetto)",
+            "magna: aggettivo femm. della 1ª classe, nominativo sing., concordato con villa",
+            "ab: preposizione con l'ablativo (ab davanti a vocale)",
+            "agricolis: nome maschile, ablativo plur. (compl. d'agente)",
+            "curatur: 3ª sing. passiva di curo, -as, -āre, 1ª coniug."
+          ]
+        },
+        {
+          "latino": "Praeda a piratis capitur.",
+          "traduzione": "La preda è presa dai pirati.",
+          "analisi": [
+            "praeda: nome femm., nominativo sing. (soggetto)",
+            "a: preposizione con l'ablativo",
+            "piratis: nome maschile, ablativo plur. (compl. d'agente)",
+            "capitur: 3ª sing. passiva di capio, -is, -ĕre, coniug. mista"
+          ]
+        },
+        {
+          "latino": "Puellae fabulis poëtae docentur.",
+          "traduzione": "Le ragazze sono istruite dai racconti del poeta.",
+          "analisi": [
+            "puellae: nome femm., nominativo plur. (soggetto)",
+            "fabulis: nome femm., ablativo plur. (compl. di causa efficiente: è una cosa, quindi senza a)",
+            "poëtae: nome maschile, genitivo sing. (compl. di specificazione)",
+            "docentur: 3ª plur. passiva di doceo, -es, -ēre, 2ª coniug."
+          ]
+        },
+        {
+          "latino": "Discipula, a magistra laudaris.",
+          "traduzione": "Allieva, sei lodata dalla maestra.",
+          "analisi": [
+            "discipula: nome femm., vocativo sing. (compl. di vocazione)",
+            "a: preposizione con l'ablativo",
+            "magistra: nome femm., ablativo sing. (compl. d'agente)",
+            "laudaris: 2ª sing. passiva di laudo, -as, -āre, 1ª coniug. (soggetto sottinteso tu)"
+          ]
         }
       ]
     }
-  ]
+  ],
+  "gruppi": [
+    {
+      "id": "verbi",
+      "titolo": "Verbi: presente indicativo"
+    },
+    {
+      "id": "declinazione",
+      "titolo": "Prima declinazione"
+    }
+  ],
+  "lessico": {
+    "nomi": [
+      {
+        "lemma": "amicitia, -ae",
+        "significato": "amicizia",
+        "tipo": "f"
+      },
+      {
+        "lemma": "aqua, -ae",
+        "significato": "acqua",
+        "tipo": "f"
+      },
+      {
+        "lemma": "ara, -ae",
+        "significato": "altare",
+        "tipo": "f"
+      },
+      {
+        "lemma": "aura, -ae",
+        "significato": "brezza",
+        "tipo": "f"
+      },
+      {
+        "lemma": "Capua, -ae",
+        "significato": "Capua",
+        "tipo": "f",
+        "proprio": true
+      },
+      {
+        "lemma": "causa, -ae",
+        "significato": "causa, processo",
+        "tipo": "f"
+      },
+      {
+        "lemma": "columna, -ae",
+        "significato": "colonna",
+        "tipo": "f"
+      },
+      {
+        "lemma": "coma, -ae",
+        "significato": "chioma",
+        "tipo": "f"
+      },
+      {
+        "lemma": "copia, -ae",
+        "significato": "abbondanza",
+        "tipo": "f"
+      },
+      {
+        "lemma": "corona, -ae",
+        "significato": "corona",
+        "tipo": "f"
+      },
+      {
+        "lemma": "culpa, -ae",
+        "significato": "colpa",
+        "tipo": "f"
+      },
+      {
+        "lemma": "cura, -ae",
+        "significato": "preoccupazione",
+        "tipo": "f"
+      },
+      {
+        "lemma": "dea, -ae",
+        "significato": "dea",
+        "tipo": "f"
+      },
+      {
+        "lemma": "diligentia, -ae",
+        "significato": "diligenza, cura",
+        "tipo": "f"
+      },
+      {
+        "lemma": "discipŭla, -ae",
+        "significato": "allieva",
+        "tipo": "f"
+      },
+      {
+        "lemma": "domĭna, -ae",
+        "significato": "padrona, signora",
+        "tipo": "f"
+      },
+      {
+        "lemma": "epistŭla, -ae",
+        "significato": "lettera",
+        "tipo": "f"
+      },
+      {
+        "lemma": "fabŭla, -ae",
+        "significato": "racconto, leggenda",
+        "tipo": "f"
+      },
+      {
+        "lemma": "fama, -ae",
+        "significato": "fama",
+        "tipo": "f"
+      },
+      {
+        "lemma": "femĭna, -ae",
+        "significato": "donna, femmina",
+        "tipo": "f"
+      },
+      {
+        "lemma": "fera, -ae",
+        "significato": "fiera, belva",
+        "tipo": "f"
+      },
+      {
+        "lemma": "flamma, -ae",
+        "significato": "fiamma",
+        "tipo": "f"
+      },
+      {
+        "lemma": "forma, -ae",
+        "significato": "forma, bellezza",
+        "tipo": "f"
+      },
+      {
+        "lemma": "fuga, -ae",
+        "significato": "fuga",
+        "tipo": "f"
+      },
+      {
+        "lemma": "gloria, -ae",
+        "significato": "gloria",
+        "tipo": "f"
+      },
+      {
+        "lemma": "Graecia, -ae",
+        "significato": "Grecia",
+        "tipo": "f",
+        "proprio": true
+      },
+      {
+        "lemma": "gratia, -ae",
+        "significato": "favore, gratitudine",
+        "tipo": "f"
+      },
+      {
+        "lemma": "herba, -ae",
+        "significato": "erba",
+        "tipo": "f"
+      },
+      {
+        "lemma": "historia, -ae",
+        "significato": "storia",
+        "tipo": "f"
+      },
+      {
+        "lemma": "hora, -ae",
+        "significato": "ora",
+        "tipo": "f"
+      },
+      {
+        "lemma": "iniuria, -ae",
+        "significato": "offesa",
+        "tipo": "f"
+      },
+      {
+        "lemma": "insŭla, -ae",
+        "significato": "isola",
+        "tipo": "f"
+      },
+      {
+        "lemma": "invidia, -ae",
+        "significato": "invidia",
+        "tipo": "f"
+      },
+      {
+        "lemma": "ira, -ae",
+        "significato": "ira",
+        "tipo": "f"
+      },
+      {
+        "lemma": "Italia, -ae",
+        "significato": "Italia",
+        "tipo": "f",
+        "proprio": true
+      },
+      {
+        "lemma": "iustitia, -ae",
+        "significato": "giustizia, rettitudine",
+        "tipo": "f"
+      },
+      {
+        "lemma": "lacrĭma, -ae",
+        "significato": "lacrima",
+        "tipo": "f"
+      },
+      {
+        "lemma": "lingua, -ae",
+        "significato": "lingua",
+        "tipo": "f"
+      },
+      {
+        "lemma": "maestitia, -ae",
+        "significato": "tristezza",
+        "tipo": "f"
+      },
+      {
+        "lemma": "magistra, -ae",
+        "significato": "maestra",
+        "tipo": "f"
+      },
+      {
+        "lemma": "memoria, -ae",
+        "significato": "ricordo, memoria",
+        "tipo": "f"
+      },
+      {
+        "lemma": "mensa, -ae",
+        "significato": "tavola",
+        "tipo": "f"
+      },
+      {
+        "lemma": "Minerva, -ae",
+        "significato": "Minerva",
+        "tipo": "f",
+        "proprio": true
+      },
+      {
+        "lemma": "mora, -ae",
+        "significato": "ritardo, indugio",
+        "tipo": "f"
+      },
+      {
+        "lemma": "natura, -ae",
+        "significato": "natura",
+        "tipo": "f"
+      },
+      {
+        "lemma": "opĕra, -ae",
+        "significato": "lavoro, attività",
+        "tipo": "f"
+      },
+      {
+        "lemma": "ora, -ae",
+        "significato": "spiaggia",
+        "tipo": "f"
+      },
+      {
+        "lemma": "patria, -ae",
+        "significato": "patria",
+        "tipo": "f"
+      },
+      {
+        "lemma": "pecunia, -ae",
+        "significato": "ricchezza, sostanze",
+        "tipo": "f"
+      },
+      {
+        "lemma": "poena, -ae",
+        "significato": "pena",
+        "tipo": "f"
+      },
+      {
+        "lemma": "porta, -ae",
+        "significato": "porta",
+        "tipo": "f"
+      },
+      {
+        "lemma": "praeda, -ae",
+        "significato": "preda",
+        "tipo": "f"
+      },
+      {
+        "lemma": "provincia, -ae",
+        "significato": "provincia",
+        "tipo": "f"
+      },
+      {
+        "lemma": "puella, -ae",
+        "significato": "ragazza",
+        "tipo": "f"
+      },
+      {
+        "lemma": "pugna, -ae",
+        "significato": "battaglia",
+        "tipo": "f"
+      },
+      {
+        "lemma": "Roma, -ae",
+        "significato": "Roma",
+        "tipo": "f",
+        "proprio": true
+      },
+      {
+        "lemma": "rosa, -ae",
+        "significato": "rosa",
+        "tipo": "f"
+      },
+      {
+        "lemma": "ruina, -ae",
+        "significato": "rovina, crollo",
+        "tipo": "f"
+      },
+      {
+        "lemma": "sagitta, -ae",
+        "significato": "freccia",
+        "tipo": "f"
+      },
+      {
+        "lemma": "Sicilia, -ae",
+        "significato": "Sicilia",
+        "tipo": "f",
+        "proprio": true
+      },
+      {
+        "lemma": "silva, -ae",
+        "significato": "selva, bosco",
+        "tipo": "f"
+      },
+      {
+        "lemma": "terra, -ae",
+        "significato": "terra",
+        "tipo": "f"
+      },
+      {
+        "lemma": "turba, -ae",
+        "significato": "confusione, folla",
+        "tipo": "f"
+      },
+      {
+        "lemma": "umbra, -ae",
+        "significato": "ombra",
+        "tipo": "f"
+      },
+      {
+        "lemma": "unda, -ae",
+        "significato": "onda",
+        "tipo": "f"
+      },
+      {
+        "lemma": "via, -ae",
+        "significato": "via, strada",
+        "tipo": "f"
+      },
+      {
+        "lemma": "victoria, -ae",
+        "significato": "vittoria",
+        "tipo": "f"
+      },
+      {
+        "lemma": "vigilia, -ae",
+        "significato": "veglia",
+        "tipo": "f"
+      },
+      {
+        "lemma": "villa, -ae",
+        "significato": "fattoria, villa",
+        "tipo": "f"
+      },
+      {
+        "lemma": "vita, -ae",
+        "significato": "vita",
+        "tipo": "f"
+      },
+      {
+        "lemma": "aquae, -arum",
+        "significato": "terme",
+        "tipo": "plurale"
+      },
+      {
+        "lemma": "Athenae, -arum",
+        "significato": "Atene",
+        "tipo": "plurale",
+        "proprio": true
+      },
+      {
+        "lemma": "copiae, -arum",
+        "significato": "truppe",
+        "tipo": "plurale"
+      },
+      {
+        "lemma": "divitiae, -arum",
+        "significato": "ricchezza, beni",
+        "tipo": "plurale"
+      },
+      {
+        "lemma": "minae, -arum",
+        "significato": "minacce",
+        "tipo": "plurale"
+      },
+      {
+        "lemma": "nuptiae, -arum",
+        "significato": "nozze",
+        "tipo": "plurale"
+      },
+      {
+        "lemma": "operae, -arum",
+        "significato": "operai",
+        "tipo": "plurale"
+      },
+      {
+        "lemma": "Syracusae, -arum",
+        "significato": "Siracusa",
+        "tipo": "plurale",
+        "proprio": true
+      },
+      {
+        "lemma": "tenebrae, -arum",
+        "significato": "tenebre",
+        "tipo": "plurale"
+      },
+      {
+        "lemma": "vigiliae, -arum",
+        "significato": "sentinelle",
+        "tipo": "plurale"
+      },
+      {
+        "lemma": "advĕna, -ae",
+        "significato": "straniero",
+        "tipo": "m"
+      },
+      {
+        "lemma": "agricŏla, -ae",
+        "significato": "contadino",
+        "tipo": "m"
+      },
+      {
+        "lemma": "athleta, -ae",
+        "significato": "atleta",
+        "tipo": "m"
+      },
+      {
+        "lemma": "incŏla, -ae",
+        "significato": "abitante",
+        "tipo": "m"
+      },
+      {
+        "lemma": "nauta, -ae",
+        "significato": "marinaio",
+        "tipo": "m"
+      },
+      {
+        "lemma": "Persae, -arum",
+        "significato": "Persiani",
+        "tipo": "m",
+        "proprio": true
+      },
+      {
+        "lemma": "pirata, -ae",
+        "significato": "pirata",
+        "tipo": "m"
+      },
+      {
+        "lemma": "poëta, -ae",
+        "significato": "poeta",
+        "tipo": "m"
+      },
+      {
+        "lemma": "propheta, -ae",
+        "significato": "profeta",
+        "tipo": "m"
+      },
+      {
+        "lemma": "scurra, -ae",
+        "significato": "buffone",
+        "tipo": "m"
+      }
+    ],
+    "aggettivi": [
+      {
+        "lemma": "alba",
+        "significato": "bianca, chiara"
+      },
+      {
+        "lemma": "alta",
+        "significato": "alta, profonda"
+      },
+      {
+        "lemma": "ampla",
+        "significato": "ampia, splendida"
+      },
+      {
+        "lemma": "antiqua",
+        "significato": "antica"
+      },
+      {
+        "lemma": "bona",
+        "significato": "buona"
+      },
+      {
+        "lemma": "cara",
+        "significato": "cara"
+      },
+      {
+        "lemma": "clara",
+        "significato": "famosa, illustre"
+      },
+      {
+        "lemma": "desidiosa",
+        "significato": "pigra"
+      },
+      {
+        "lemma": "fessa",
+        "significato": "stanca, affaticata"
+      },
+      {
+        "lemma": "formosa",
+        "significato": "bella"
+      },
+      {
+        "lemma": "generosa",
+        "significato": "generosa, nobile"
+      },
+      {
+        "lemma": "grata",
+        "significato": "gradita"
+      },
+      {
+        "lemma": "laeta",
+        "significato": "felice, lieta"
+      },
+      {
+        "lemma": "longa",
+        "significato": "lunga"
+      },
+      {
+        "lemma": "magna",
+        "significato": "grande, abbondante"
+      },
+      {
+        "lemma": "mala",
+        "significato": "cattiva, malvagia"
+      },
+      {
+        "lemma": "mira",
+        "significato": "magnifica"
+      },
+      {
+        "lemma": "multa",
+        "significato": "molta, numerosa"
+      },
+      {
+        "lemma": "odorata",
+        "significato": "profumata"
+      },
+      {
+        "lemma": "parva",
+        "significato": "piccola"
+      },
+      {
+        "lemma": "plena",
+        "significato": "piena"
+      },
+      {
+        "lemma": "privata",
+        "significato": "privata"
+      },
+      {
+        "lemma": "propitia",
+        "significato": "propizia"
+      },
+      {
+        "lemma": "publica",
+        "significato": "pubblica"
+      },
+      {
+        "lemma": "recta",
+        "significato": "diritta, retta, giusta"
+      },
+      {
+        "lemma": "saeva",
+        "significato": "crudele, violenta"
+      },
+      {
+        "lemma": "sedŭla",
+        "significato": "diligente"
+      },
+      {
+        "lemma": "strenŭa",
+        "significato": "coraggiosa"
+      },
+      {
+        "lemma": "stulta",
+        "significato": "stolta, sciocca"
+      },
+      {
+        "lemma": "vera",
+        "significato": "vera"
+      }
+    ],
+    "trappole": [
+      [
+        "hora, -ae",
+        "ora, -ae"
+      ],
+      [
+        "ora, -ae",
+        "aura, -ae"
+      ],
+      [
+        "copia, -ae",
+        "copiae, -arum"
+      ],
+      [
+        "opĕra, -ae",
+        "operae, -arum"
+      ],
+      [
+        "vigilia, -ae",
+        "vigiliae, -arum"
+      ],
+      [
+        "aqua, -ae",
+        "aquae, -arum"
+      ],
+      [
+        "via, -ae",
+        "vita, -ae"
+      ],
+      [
+        "cura, -ae",
+        "culpa, -ae"
+      ],
+      [
+        "fama, -ae",
+        "forma, -ae"
+      ],
+      [
+        "mora, -ae",
+        "memoria, -ae"
+      ]
+    ]
+  }
 }

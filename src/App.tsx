@@ -12,7 +12,7 @@ import { Progreso } from './Progreso';
 import { EjercicioPrefijos, LatinLayout, Prefijos, resumenLatin } from './Latin';
 import { Arte, OBRAS } from './Arte';
 import { Aperte, Quiz as QuizStoria, Storia, STORIA, Teoria, migliorStoria } from './Storia';
-import { LATINO, Latino, VERBI_LATINO } from './Latino';
+import { LATINO, Latino, migliorLatino, QuizLatino, TeoriaLatino, VERBI_LATINO } from './Latino';
 import filosofia from './data/filosofia.json';
 import literatura from './data/literatura.json';
 import s from './ui.module.css';
@@ -96,7 +96,10 @@ function Home() {
         <LatinCard />
         <Link to="/latino" className={`${s.subject} ${s.latin}`} lang="it">
           <h2 className={s.subjectName}><mark className={s.hl}>{LATINO.nombre}</mark></h2>
-          <span className={s.muted}>Presente indicativo, attivo e passivo · {LATINO.temi.length} argomenti · {VERBI_LATINO.length} verbi coniugati</span>
+          <span className={s.muted}>Presente indicativo e prima declinazione · {VERBI_LATINO.length} verbi · {LATINO.lessico.nomi.length} nomi · quiz</span>
+          <div className={s.stats}>
+            <div className={s.stat}><span className={s.statNum}>{migliorLatino() == null ? '—' : `${migliorLatino()}%`}</span><span className={s.statLabel}>miglior quiz</span></div>
+          </div>
         </Link>
         <Link to="/literatura" className={`${s.subject} ${s.literatura}`}>
           <h2 className={s.subjectName}><mark className={s.hl}>{LITERATURA.nombre}</mark></h2>
@@ -179,7 +182,11 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/arte" element={<Shell><Arte /></Shell>} />
-        <Route path="/latino" element={<Shell><Latino /></Shell>} />
+        <Route path="/latino" element={<Shell><Latino /></Shell>}>
+          <Route index element={<Navigate to="teoria" replace />} />
+          <Route path="teoria" element={<TeoriaLatino />} />
+          <Route path="quiz" element={<QuizLatino />} />
+        </Route>
         <Route path="/storia" element={<Shell><Storia /></Shell>}>
           <Route index element={<Navigate to="teoria" replace />} />
           <Route path="teoria" element={<Teoria />} />
