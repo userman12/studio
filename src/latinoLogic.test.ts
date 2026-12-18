@@ -1,9 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import data from './data/latino.json';
-import { chiavi, creaGiro, domandaNome, domandaVerbo, etichetta, sovrapposti, type Nome, type VerboQuiz } from './latinoLogic';
+import { chiavi, creaGiro, domandaComplemento, domandaNome, domandaVerbo, etichetta, sovrapposti, type Complemento, type FraseComplemento, type Nome, type VerboQuiz } from './latinoLogic';
 
 const NOMI = data.lessico.nomi as Nome[];
 const TRAPPOLE = data.lessico.trappole;
+const COMPL = data.complementi as Complemento[];
+const FRASI = data.frasiComplementi as FraseComplemento[];
 const VERBI = data.temi.flatMap((t) => (t.verbi ?? []).map((v) => ({ ...v, coniugazione: (t as { coniugazione?: string }).coniugazione }))) as VerboQuiz[];
 
 describe('domande sui nomi', () => {
@@ -48,20 +50,50 @@ describe('domande sui verbi', () => {
   }
 });
 
+describe('domande sui complementi', () => {
+  it('ogni complemento ha almeno 2 simili, tutti esistenti', () => {
+    for (const c of COMPL) {
+      expect(c.simili.length).toBeGreaterThanOrEqual(2);
+      for (const x of c.simili) expect(COMPL.some((y) => y.nome === x), x).toBe(true);
+    }
+  });
+  for (const f of FRASI) {
+    it(f.frase, () => {
+      expect(f.frase).toContain(f.parte);
+      for (let i = 0; i < 20; i++) {
+        const d = domandaComplemento(f, COMPL);
+        if (d.tipo !== 'complemento') throw new Error();
+        expect(new Set(d.opzioni).size).toBe(3);
+        expect(d.opzioni[d.corretta]).toBe(f.complemento);
+      }
+    });
+  }
+  it('ogni complemento della teoria ha almeno 2 frasi nel quiz', () => {
+    for (const c of COMPL) expect(FRASI.filter((f) => f.complemento === c.nome).length, c.nome).toBeGreaterThanOrEqual(2);
+  });
+});
+
 describe('giro misto', () => {
-  it('10 domande: 5 nomi e 5 verbi, senza doppioni', () => {
-    const g = creaGiro(chiavi(NOMI, VERBI, 'tutto'), 10, NOMI, TRAPPOLE);
-    expect(g).toHaveLength(10);
-    expect(g.filter((d) => d.tipo === 'nome')).toHaveLength(5);
-    expect(new Set(g.map((d) => d.id)).size).toBe(10);
+  it('12 domande: 4 per tipo, senza doppioni', () => {
+    const g = creaGiro(chiavi(NOMI, VERBI, FRASI, 'tutto'), 12, NOMI, TRAPPOLE, COMPL);
+    expect(g).toHaveLength(12);
+    for (const t of ['nome', 'verbo', 'complemento']) expect(g.filter((d) => d.tipo === t)).toHaveLength(4);
+    expect(new Set(g.map((d) => d.id)).size).toBe(12);
+  });
+  it('se un tipo finisce, le altre domande riempiono il giro', () => {
+    const p = chiavi(NOMI, VERBI, FRASI, 'tutto');
+    const g = creaGiro({ ...p, complementi: p.complementi.slice(0, 2) }, 30, NOMI, TRAPPOLE, COMPL);
+    expect(g).toHaveLength(30);
+    expect(g.filter((d) => d.tipo === 'complemento')).toHaveLength(2);
   });
   it('solo nomi esclude i nomi propri', () => {
-    const c = chiavi(NOMI, VERBI, 'nomi');
+    const c = chiavi(NOMI, VERBI, FRASI, 'nomi');
     expect(c.verbi).toHaveLength(0);
+    expect(c.complementi).toHaveLength(0);
     expect(c.nomi.some((k) => k.nome.proprio)).toBe(false);
   });
   it('le forme verbali sono tutte diverse', () => {
-    const ids = chiavi(NOMI, VERBI, 'verbi').verbi.map((k) => k.id);
+    const ids = chiavi(NOMI, VERBI, FRASI, 'verbi').verbi.map((k) => k.id);
     expect(new Set(ids).size).toBe(ids.length);
   });
 });

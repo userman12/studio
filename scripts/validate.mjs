@@ -168,6 +168,16 @@ for (const name of FILES) {
         for (const f of ['tradAttivo', 'tradPassivo']) if (v[f] && v[f].length !== 6) err(`${v.lemma}: ${f} deve avere 6 forme`);
       }
     }
+    const nomiC = new Set((d.complementi ?? []).map((c) => c.nome));
+    for (const c of d.complementi ?? []) {
+      for (const f of ['nome', 'domanda', 'costruzione', 'esempio', 'traduzione']) if (!isStr(c[f])) err(`complemento «${c.nome}»: ${f} vuoto`);
+      if ((c.simili ?? []).length < 2 || c.simili.some((x) => !nomiC.has(x) || x === c.nome)) err(`complemento «${c.nome}»: servono almeno 2 simili validi`);
+    }
+    for (const f of d.frasiComplementi ?? []) {
+      if (!nomiC.has(f.complemento)) err(`«${f.frase}»: complemento inesistente «${f.complemento}»`);
+      if (!isStr(f.parte) || !f.frase.includes(f.parte)) err(`«${f.frase}»: la parte «${f.parte}» non è nella frase`);
+      if (!isStr(f.traduzione)) err(`«${f.frase}»: traduzione vuota`);
+    }
     const lemmi = new Set();
     for (const x of [...(d.lessico?.nomi ?? []), ...(d.lessico?.aggettivi ?? [])]) {
       if (!isStr(x.lemma) || !isStr(x.significato)) err(`lessico: voce incompleta «${x.lemma}»`);
@@ -179,7 +189,7 @@ for (const name of FILES) {
       if (!/, -(ae|arum)$/.test(x.lemma)) err(`${x.lemma}: il genitivo deve essere -ae o -arum`);
     }
     for (const t of d.lessico?.trappole ?? []) for (const l of t) if (!(d.lessico.nomi ?? []).some((x) => x.lemma === l)) err(`trappole: «${l}» non è nel lessico`);
-    report('latino', errors, `${ids.size} argomenti, ${nVerbi} verbi, ${d.lessico?.nomi?.length ?? 0} nomi, ${d.lessico?.aggettivi?.length ?? 0} aggettivi`);
+    report('latino', errors, `${ids.size} argomenti, ${nVerbi} verbi, ${d.lessico?.nomi?.length ?? 0} nomi, ${d.lessico?.aggettivi?.length ?? 0} aggettivi, ${d.frasiComplementi?.length ?? 0} frasi sui complementi`);
   } catch (e) { report('latino', [`JSON non valido — ${e.message}`]); }
 }
 

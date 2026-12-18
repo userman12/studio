@@ -5,10 +5,13 @@ export type Nome = { lemma: string; significato: string; tipo: 'f' | 'm' | 'plur
 export type Coniugazione = '1ª' | '2ª' | '3ª' | '4ª' | 'mista';
 export type Voce = 'attivo' | 'passivo';
 export type VerboQuiz = { lemma: string; traduzione: string; coniugazione: Coniugazione; attivo: string[]; passivo: string[] };
+export type Complemento = { nome: string; domanda: string; costruzione: string; esempio: string; traduzione: string; simili: string[] };
+export type FraseComplemento = { frase: string; parte: string; complemento: string; traduzione: string };
 export type Analisi = { persona: number; coniugazione: Coniugazione; voce: Voce };
 
 export type DomandaQuiz =
   | { id: string; tipo: 'nome'; nome: Nome; opzioni: string[]; corretta: number }
+  | { id: string; tipo: 'complemento'; frase: FraseComplemento; info: Complemento; opzioni: string[]; corretta: number }
   | { id: string; tipo: 'verbo'; forma: string; divisa: string; verbo: VerboQuiz; opzioni: Analisi[]; corretta: number };
 
 export const PERSONE = ['1ª sing.', '2ª sing.', '3ª sing.', '1ª plur.', '2ª plur.', '3ª plur.'];
@@ -57,26 +60,39 @@ export function domandaVerbo(verbo: VerboQuiz, voce: Voce, persona: number, rnd 
   return { id: `v:${divisa}`, tipo: 'verbo', forma: divisa.replace('-', ''), divisa, verbo, opzioni, corretta: opzioni.findIndex((o) => stessa(o, giusta)) };
 }
 
-export type Filtro = 'tutto' | 'nomi' | 'verbi';
-
-/** Tutte le domande possibili, come chiavi da cui generare la domanda al momento (le opzioni cambiano a ogni giro). */
-export function chiavi(nomi: readonly Nome[], verbi: readonly VerboQuiz[], filtro: Filtro) {
-  const n = filtro === 'verbi' ? [] : nomi.filter((x) => !x.proprio).map((nome) => ({ id: `n:${nome.lemma}`, nome }));
-  const v = filtro === 'nomi' ? [] : verbi.flatMap((verbo) => (['attivo', 'passivo'] as Voce[]).flatMap((voce) =>
-    verbo[voce].map((f, persona) => ({ id: `v:${f}`, verbo, voce, persona }))));
-  return { nomi: n, verbi: v };
+/** La frase con la parte da analizzare; le opzioni sbagliate sono complementi che si confondono con quello giusto. */
+export function domandaComplemento(frase: FraseComplemento, complementi: readonly Complemento[], rnd = Math.random): DomandaQuiz {
+  const info = complementi.find((c) => c.nome === frase.complemento)!;
+  const opzioni = shuffle([info.nome, ...shuffle(info.simili, rnd).slice(0, 2)], rnd);
+  return { id: `c:${frase.frase}`, tipo: 'complemento', frase, info, opzioni, corretta: opzioni.indexOf(info.nome) };
 }
 
-/** Un giro misto: metà nomi e metà verbi (se ce ne sono abbastanza), poi mescolati. */
+export type Filtro = 'tutto' | 'nomi' | 'verbi' | 'complementi';
+
+/** Tutte le domande possibili, come chiavi da cui generare la domanda al momento (le opzioni cambiano a ogni giro). */
+export function chiavi(nomi: readonly Nome[], verbi: readonly VerboQuiz[], frasi: readonly FraseComplemento[], filtro: Filtro) {
+  const tutto = filtro === 'tutto';
+  const n = !tutto && filtro !== 'nomi' ? [] : nomi.filter((x) => !x.proprio).map((nome) => ({ id: `n:${nome.lemma}`, nome }));
+  const v = !tutto && filtro !== 'verbi' ? [] : verbi.flatMap((verbo) => (['attivo', 'passivo'] as Voce[]).flatMap((voce) =>
+    verbo[voce].map((f, persona) => ({ id: `v:${f}`, verbo, voce, persona }))));
+  const c = !tutto && filtro !== 'complementi' ? [] : frasi.map((frase) => ({ id: `c:${frase.frase}`, frase }));
+  return { nomi: n, verbi: v, complementi: c };
+}
+
+/** Un giro misto: le domande divise in parti uguali tra i tipi disponibili (il resto va ai tipi che ne hanno ancora), poi mescolate. */
 export function creaGiro(
-  pool: ReturnType<typeof chiavi>, n: number, tutti: readonly Nome[], trappole: readonly string[][], rnd = Math.random,
+  pool: ReturnType<typeof chiavi>, n: number, tutti: readonly Nome[], trappole: readonly string[][], complementi: readonly Complemento[], rnd = Math.random,
 ): DomandaQuiz[] {
-  const metaNomi = pool.verbi.length ? Math.min(pool.nomi.length, Math.ceil(n / 2)) : n;
-  const kn = shuffle(pool.nomi, rnd).slice(0, metaNomi);
-  const kv = shuffle(pool.verbi, rnd).slice(0, n - kn.length);
-  const extra = shuffle(pool.nomi, rnd).filter((x) => !kn.includes(x)).slice(0, n - kn.length - kv.length);
+  const nomi = shuffle(pool.nomi, rnd), verbi = shuffle(pool.verbi, rnd), compl = shuffle(pool.complementi, rnd);
+  const lunghezze = [nomi.length, verbi.length, compl.length];
+  const quote = [0, 0, 0];
+  for (let k = 0, giri = 0; k < n && giri < 3 * n + 3; giri++) {
+    const g = giri % 3;
+    if (quote[g] < lunghezze[g]) { quote[g]++; k++; }
+  }
   return shuffle([
-    ...[...kn, ...extra].map((k) => domandaNome(k.nome, tutti, trappole, rnd)),
-    ...kv.map((k) => domandaVerbo(k.verbo, k.voce, k.persona, rnd)),
+    ...nomi.slice(0, quote[0]).map((k) => domandaNome(k.nome, tutti, trappole, rnd)),
+    ...verbi.slice(0, quote[1]).map((k) => domandaVerbo(k.verbo, k.voce, k.persona, rnd)),
+    ...compl.slice(0, quote[2]).map((k) => domandaComplemento(k.frase, complementi, rnd)),
   ], rnd);
 }

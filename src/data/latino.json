@@ -617,6 +617,189 @@
       ]
     },
     {
+      "id": "ld-preposizioni",
+      "gruppo": "declinazione",
+      "titolo": "Preposizioni e complementi",
+      "testo": [
+        "Le preposizioni reggono un caso: alcune l'**accusativo**, altre l'**ablativo**. **In** le regge tutti e due e cambia significato: in silva = nel bosco (stato), in silvam = verso il bosco (moto).",
+        "**A** ed **e** si usano davanti a consonante, **ab** ed **ex** davanti a vocale (ex si trova anche davanti a consonante).",
+        "Con i **nomi di città** non si usa la preposizione: Romam = verso Roma, Romā = da Roma, Romae = a Roma (stato in luogo, detto locativo)."
+      ],
+      "tabelle": [
+        {
+          "titolo": "Preposizioni più comuni",
+          "colonne": [
+            "Prep.",
+            "Caso",
+            "Complemento",
+            "Esempio"
+          ],
+          "righe": [
+            [
+              "in",
+              "abl.",
+              "stato in luogo",
+              "in silva"
+            ],
+            [
+              "in",
+              "acc.",
+              "moto a luogo",
+              "in silvam"
+            ],
+            [
+              "ad",
+              "acc.",
+              "moto a luogo",
+              "ad villam"
+            ],
+            [
+              "per",
+              "acc.",
+              "moto per luogo",
+              "per silvam"
+            ],
+            [
+              "propter",
+              "acc.",
+              "causa",
+              "propter pugnam"
+            ],
+            [
+              "e, ex",
+              "abl.",
+              "moto da luogo",
+              "ex insula"
+            ],
+            [
+              "a, ab",
+              "abl.",
+              "moto da luogo, agente",
+              "a villa, a magistra"
+            ],
+            [
+              "de",
+              "abl.",
+              "argomento",
+              "de pugna"
+            ],
+            [
+              "cum",
+              "abl.",
+              "compagnia, modo",
+              "cum puellis, cum diligentia"
+            ],
+            [
+              "sine",
+              "abl.",
+              "privazione (senza)",
+              "sine cura"
+            ]
+          ]
+        },
+        {
+          "titolo": "I complementi",
+          "colonne": [
+            "Complemento",
+            "Costruzione",
+            "Esempio"
+          ],
+          "righe": [
+            [
+              "stato in luogo (dove?)",
+              "in + ablativo",
+              "in silva = nel bosco"
+            ],
+            [
+              "moto a luogo (verso dove?)",
+              "in / ad + accusativo",
+              "in silvam, ad villam = nel bosco, verso la fattoria"
+            ],
+            [
+              "moto da luogo (da dove?)",
+              "e/ex, a/ab, de + ablativo",
+              "ex insula, a villa = dall'isola, dalla fattoria"
+            ],
+            [
+              "moto per luogo (attraverso dove?)",
+              "per + accusativo",
+              "per silvam = attraverso il bosco"
+            ],
+            [
+              "compagnia (con chi?)",
+              "cum + ablativo",
+              "cum puellis = con le ragazze"
+            ],
+            [
+              "mezzo (con che cosa?)",
+              "ablativo semplice",
+              "sagittis = con le frecce"
+            ],
+            [
+              "modo (in che modo?)",
+              "cum + ablativo, oppure ablativo + aggettivo",
+              "cum diligentia, magna diligentia = con (grande) diligenza"
+            ],
+            [
+              "causa (perché?)",
+              "ablativo semplice, oppure propter + accusativo",
+              "maestitia, propter pugnam = per la tristezza, a causa della battaglia"
+            ],
+            [
+              "agente (da chi? (persona, al passivo))",
+              "a/ab + ablativo",
+              "a magistra = dalla maestra"
+            ],
+            [
+              "causa efficiente (da che cosa? (cosa, al passivo))",
+              "ablativo semplice",
+              "fabulis = dai racconti"
+            ],
+            [
+              "argomento (di che cosa? su che cosa?)",
+              "de + ablativo",
+              "de pugna = sulla battaglia"
+            ],
+            [
+              "tempo determinato (quando?)",
+              "ablativo semplice",
+              "prima hora = alla prima ora"
+            ]
+          ]
+        },
+        {
+          "titolo": "Complementi di luogo con i nomi di città",
+          "colonne": [
+            "Complemento",
+            "Roma (sing.)",
+            "Athenae (plur.)"
+          ],
+          "righe": [
+            [
+              "stato in luogo",
+              "Romae",
+              "Athenis"
+            ],
+            [
+              "moto a luogo",
+              "Romam",
+              "Athenas"
+            ],
+            [
+              "moto da luogo",
+              "Romā",
+              "Athenis"
+            ],
+            [
+              "moto per luogo",
+              "per Romam",
+              "per Athenas"
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "ld-lessico",
       "gruppo": "declinazione",
       "titolo": "Lessico di base: i nomi",
@@ -1369,5 +1552,329 @@
         "memoria, -ae"
       ]
     ]
-  }
+  },
+  "complementi": [
+    {
+      "nome": "stato in luogo",
+      "domanda": "dove?",
+      "costruzione": "in + ablativo",
+      "esempio": "in silva",
+      "traduzione": "nel bosco",
+      "simili": [
+        "moto a luogo",
+        "moto da luogo",
+        "moto per luogo",
+        "tempo determinato"
+      ]
+    },
+    {
+      "nome": "moto a luogo",
+      "domanda": "verso dove?",
+      "costruzione": "in / ad + accusativo",
+      "esempio": "in silvam, ad villam",
+      "traduzione": "nel bosco, verso la fattoria",
+      "simili": [
+        "stato in luogo",
+        "moto da luogo",
+        "moto per luogo"
+      ]
+    },
+    {
+      "nome": "moto da luogo",
+      "domanda": "da dove?",
+      "costruzione": "e/ex, a/ab, de + ablativo",
+      "esempio": "ex insula, a villa",
+      "traduzione": "dall'isola, dalla fattoria",
+      "simili": [
+        "stato in luogo",
+        "moto a luogo",
+        "agente"
+      ]
+    },
+    {
+      "nome": "moto per luogo",
+      "domanda": "attraverso dove?",
+      "costruzione": "per + accusativo",
+      "esempio": "per silvam",
+      "traduzione": "attraverso il bosco",
+      "simili": [
+        "moto a luogo",
+        "stato in luogo",
+        "moto da luogo"
+      ]
+    },
+    {
+      "nome": "compagnia",
+      "domanda": "con chi?",
+      "costruzione": "cum + ablativo",
+      "esempio": "cum puellis",
+      "traduzione": "con le ragazze",
+      "simili": [
+        "modo",
+        "mezzo"
+      ]
+    },
+    {
+      "nome": "mezzo",
+      "domanda": "con che cosa?",
+      "costruzione": "ablativo semplice",
+      "esempio": "sagittis",
+      "traduzione": "con le frecce",
+      "simili": [
+        "causa efficiente",
+        "modo",
+        "compagnia"
+      ]
+    },
+    {
+      "nome": "modo",
+      "domanda": "in che modo?",
+      "costruzione": "cum + ablativo, oppure ablativo + aggettivo",
+      "esempio": "cum diligentia, magna diligentia",
+      "traduzione": "con (grande) diligenza",
+      "simili": [
+        "compagnia",
+        "mezzo"
+      ]
+    },
+    {
+      "nome": "causa",
+      "domanda": "perché?",
+      "costruzione": "ablativo semplice, oppure propter + accusativo",
+      "esempio": "maestitia, propter pugnam",
+      "traduzione": "per la tristezza, a causa della battaglia",
+      "simili": [
+        "mezzo",
+        "causa efficiente",
+        "modo"
+      ]
+    },
+    {
+      "nome": "agente",
+      "domanda": "da chi? (persona, al passivo)",
+      "costruzione": "a/ab + ablativo",
+      "esempio": "a magistra",
+      "traduzione": "dalla maestra",
+      "simili": [
+        "causa efficiente",
+        "moto da luogo"
+      ]
+    },
+    {
+      "nome": "causa efficiente",
+      "domanda": "da che cosa? (cosa, al passivo)",
+      "costruzione": "ablativo semplice",
+      "esempio": "fabulis",
+      "traduzione": "dai racconti",
+      "simili": [
+        "agente",
+        "mezzo",
+        "causa"
+      ]
+    },
+    {
+      "nome": "argomento",
+      "domanda": "di che cosa? su che cosa?",
+      "costruzione": "de + ablativo",
+      "esempio": "de pugna",
+      "traduzione": "sulla battaglia",
+      "simili": [
+        "moto da luogo",
+        "causa"
+      ]
+    },
+    {
+      "nome": "tempo determinato",
+      "domanda": "quando?",
+      "costruzione": "ablativo semplice",
+      "esempio": "prima hora",
+      "traduzione": "alla prima ora",
+      "simili": [
+        "stato in luogo",
+        "mezzo"
+      ]
+    }
+  ],
+  "frasiComplementi": [
+    {
+      "frase": "Nauta in insula manet.",
+      "parte": "in insula",
+      "complemento": "stato in luogo",
+      "traduzione": "Il marinaio rimane sull'isola."
+    },
+    {
+      "frase": "Puellae in villa dormiunt.",
+      "parte": "in villa",
+      "complemento": "stato in luogo",
+      "traduzione": "Le ragazze dormono nella fattoria."
+    },
+    {
+      "frase": "Agricolae Romae manent.",
+      "parte": "Romae",
+      "complemento": "stato in luogo",
+      "traduzione": "I contadini rimangono a Roma."
+    },
+    {
+      "frase": "Poëta Athenis fabulas legit.",
+      "parte": "Athenis",
+      "complemento": "stato in luogo",
+      "traduzione": "Il poeta legge racconti ad Atene."
+    },
+    {
+      "frase": "Nautae in insulam navigant.",
+      "parte": "in insulam",
+      "complemento": "moto a luogo",
+      "traduzione": "I marinai navigano verso l'isola."
+    },
+    {
+      "frase": "Puella ad villam ambulat.",
+      "parte": "ad villam",
+      "complemento": "moto a luogo",
+      "traduzione": "La ragazza cammina verso la fattoria."
+    },
+    {
+      "frase": "Incolae Romam properant.",
+      "parte": "Romam",
+      "complemento": "moto a luogo",
+      "traduzione": "Gli abitanti si affrettano verso Roma."
+    },
+    {
+      "frase": "Piratae Syracusas navigant.",
+      "parte": "Syracusas",
+      "complemento": "moto a luogo",
+      "traduzione": "I pirati navigano verso Siracusa."
+    },
+    {
+      "frase": "Nautae ex insula navigant.",
+      "parte": "ex insula",
+      "complemento": "moto da luogo",
+      "traduzione": "I marinai salpano dall'isola."
+    },
+    {
+      "frase": "Puellae e silva properant.",
+      "parte": "e silva",
+      "complemento": "moto da luogo",
+      "traduzione": "Le ragazze escono in fretta dal bosco."
+    },
+    {
+      "frase": "Agricola a villa properat.",
+      "parte": "a villa",
+      "complemento": "moto da luogo",
+      "traduzione": "Il contadino si allontana in fretta dalla fattoria."
+    },
+    {
+      "frase": "Incolae Romā fugiunt.",
+      "parte": "Romā",
+      "complemento": "moto da luogo",
+      "traduzione": "Gli abitanti fuggono da Roma."
+    },
+    {
+      "frase": "Nautae per undas navigant.",
+      "parte": "per undas",
+      "complemento": "moto per luogo",
+      "traduzione": "I marinai navigano attraverso le onde."
+    },
+    {
+      "frase": "Puella per silvam ambulat.",
+      "parte": "per silvam",
+      "complemento": "moto per luogo",
+      "traduzione": "La ragazza passeggia per il bosco."
+    },
+    {
+      "frase": "Magistra cum discipulis ambulat.",
+      "parte": "cum discipulis",
+      "complemento": "compagnia",
+      "traduzione": "La maestra passeggia con le allieve."
+    },
+    {
+      "frase": "Poëta cum nautis in insula manet.",
+      "parte": "cum nautis",
+      "complemento": "compagnia",
+      "traduzione": "Il poeta rimane sull'isola con i marinai."
+    },
+    {
+      "frase": "Piratae sagittis pugnant.",
+      "parte": "sagittis",
+      "complemento": "mezzo",
+      "traduzione": "I pirati combattono con le frecce."
+    },
+    {
+      "frase": "Agricolae aqua herbam curant.",
+      "parte": "aqua",
+      "complemento": "mezzo",
+      "traduzione": "I contadini curano l'erba con l'acqua."
+    },
+    {
+      "frase": "Discipulae cum diligentia epistulas legunt.",
+      "parte": "cum diligentia",
+      "complemento": "modo",
+      "traduzione": "Le allieve leggono le lettere con diligenza."
+    },
+    {
+      "frase": "Puellae magna diligentia laborant.",
+      "parte": "magna diligentia",
+      "complemento": "modo",
+      "traduzione": "Le ragazze lavorano con grande diligenza."
+    },
+    {
+      "frase": "Puella maestitia lacrimat.",
+      "parte": "maestitia",
+      "complemento": "causa",
+      "traduzione": "La ragazza piange per la tristezza."
+    },
+    {
+      "frase": "Incolae propter pugnam fugiunt.",
+      "parte": "propter pugnam",
+      "complemento": "causa",
+      "traduzione": "Gli abitanti fuggono a causa della battaglia."
+    },
+    {
+      "frase": "Discipula a magistra laudatur.",
+      "parte": "a magistra",
+      "complemento": "agente",
+      "traduzione": "L'allieva è lodata dalla maestra."
+    },
+    {
+      "frase": "Villa ab agricolis curatur.",
+      "parte": "ab agricolis",
+      "complemento": "agente",
+      "traduzione": "La fattoria è curata dai contadini."
+    },
+    {
+      "frase": "Puellae fabulis poëtae docentur.",
+      "parte": "fabulis",
+      "complemento": "causa efficiente",
+      "traduzione": "Le ragazze sono istruite dai racconti del poeta."
+    },
+    {
+      "frase": "Silva flammis deletur.",
+      "parte": "flammis",
+      "complemento": "causa efficiente",
+      "traduzione": "Il bosco è distrutto dalle fiamme."
+    },
+    {
+      "frase": "Poëta de pugna fabulam narrat.",
+      "parte": "de pugna",
+      "complemento": "argomento",
+      "traduzione": "Il poeta racconta una storia sulla battaglia."
+    },
+    {
+      "frase": "Magistra de Graecia narrat.",
+      "parte": "de Graecia",
+      "complemento": "argomento",
+      "traduzione": "La maestra parla della Grecia."
+    },
+    {
+      "frase": "Nautae prima hora navigant.",
+      "parte": "prima hora",
+      "complemento": "tempo determinato",
+      "traduzione": "I marinai salpano alla prima ora."
+    },
+    {
+      "frase": "Incolae hora sexta cenant.",
+      "parte": "hora sexta",
+      "complemento": "tempo determinato",
+      "traduzione": "Gli abitanti cenano all'ora sesta."
+    }
+  ]
 }

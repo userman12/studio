@@ -5,7 +5,7 @@ import data from './data/latino.json';
 import { Md } from './App';
 import { leer, useProgreso, vacio } from './store';
 import { mejorPuntuacion, registrarRespuesta } from './quizLogic';
-import { chiavi, creaGiro, etichetta, PERSONE, type Coniugazione, type DomandaQuiz, type Filtro, type Nome, type VerboQuiz } from './latinoLogic';
+import { chiavi, creaGiro, etichetta, PERSONE, type Complemento, type Coniugazione, type DomandaQuiz, type FraseComplemento, type Filtro, type Nome, type VerboQuiz } from './latinoLogic';
 import s from './ui.module.css';
 
 type Verbo = {
@@ -25,6 +25,7 @@ type Tema = {
 };
 type Dati = {
   id: string; nombre: string; fonte: string; gruppi: { id: string; titolo: string }[]; temi: Tema[];
+  complementi: Complemento[]; frasiComplementi: FraseComplemento[];
   lessico: { nomi: Nome[]; aggettivi: { lemma: string; significato: string }[]; trappole: string[][] };
 };
 export const LATINO = data as unknown as Dati;
@@ -76,10 +77,10 @@ function TabellaSemplice({ t }: { t: Tabella }) {
   return (
     <section>
       <h3>{t.titolo}</h3>
-      <table className={s.table}>
+      <div className={s.latinoScorre}><table className={s.table}>
         <thead><tr>{t.colonne.map((c) => <th key={c} scope="col">{c}</th>)}</tr></thead>
-        <tbody>{t.righe.map((r) => <tr key={r[0]}>{r.map((c, i) => <td key={i}>{c}</td>)}</tr>)}</tbody>
-      </table>
+        <tbody>{t.righe.map((r, j) => <tr key={j}>{r.map((c, i) => <td key={i}>{c}</td>)}</tr>)}</tbody>
+      </table></div>
     </section>
   );
 }
@@ -88,7 +89,7 @@ function TabellaVerbo({ v }: { v: Verbo }) {
   return (
     <section>
       <h3><span lang="la">{v.lemma}</span> <span className={s.latinoTrad}>= {v.traduzione}</span></h3>
-      <table className={s.table}>
+      <table className={`${s.table} ${s.latinoVerbo}`}>
         <thead><tr><th scope="col">Persona</th><th scope="col">Attivo</th><th scope="col">Passivo</th></tr></thead>
         <tbody>
           {PERSONE.map((p, i) => (
@@ -157,17 +158,17 @@ export function QuizLatino() {
   const [giro, setGiro] = useState<Giro | null>(null);
   const [fine, setFine] = useState<Giro | null>(null);
 
-  const tutte = useMemo(() => chiavi(NOMI, VERBI_LATINO, filtro), [filtro]);
+  const tutte = useMemo(() => chiavi(NOMI, VERBI_LATINO, LATINO.frasiComplementi, filtro), [filtro]);
   const pool = useMemo(() => (soloErrori
-    ? { nomi: tutte.nomi.filter((k) => k.id in prog.errores), verbi: tutte.verbi.filter((k) => k.id in prog.errores) }
+    ? { nomi: tutte.nomi.filter((k) => k.id in prog.errores), verbi: tutte.verbi.filter((k) => k.id in prog.errores), complementi: tutte.complementi.filter((k) => k.id in prog.errores) }
     : tutte), [tutte, soloErrori, prog.errores]);
-  const disponibili = pool.nomi.length + pool.verbi.length;
-  const nErrori = [...tutte.nomi, ...tutte.verbi].filter((k) => k.id in prog.errores).length;
+  const disponibili = pool.nomi.length + pool.verbi.length + pool.complementi.length;
+  const nErrori = [...tutte.nomi, ...tutte.verbi, ...tutte.complementi].filter((k) => k.id in prog.errores).length;
   const migliore = mejorPuntuacion(prog.historial);
 
   const inizia = () => {
     if (!disponibili) return;
-    const domande = creaGiro(pool, Math.min(n, disponibili), NOMI, LATINO.lessico.trappole);
+    const domande = creaGiro(pool, Math.min(n, disponibili), NOMI, LATINO.lessico.trappole, LATINO.complementi);
     setFine(null);
     setGiro({ domande, risposte: domande.map(() => null), idx: 0 });
   };
@@ -220,14 +221,15 @@ export function QuizLatino() {
 
   return (
     <div className={s.stack}>
-      <p style={{ margin: 0 }}>Due tipi di domanda mescolati: il <strong>significato</strong> di un nome della 1ª declinazione e l'<strong>analisi</strong> di un verbo (persona, coniugazione, attivo o passivo). Tre opzioni, una sola giusta.</p>
+      <p style={{ margin: 0 }}>Tre tipi di domanda mescolati: il <strong>significato</strong> di un nome della 1ª declinazione, l'<strong>analisi</strong> di un verbo (persona, coniugazione, attivo o passivo) e il <strong>complemento</strong> evidenziato in una frase. Tre opzioni, una sola giusta.</p>
       <div className={s.row}>
         <label className={s.field}>
           Domande
           <select className={s.select} value={filtro} onChange={(e) => setFiltro(e.target.value as Filtro)}>
-            <option value="tutto">Nomi e verbi</option>
+            <option value="tutto">Nomi, verbi e complementi</option>
             <option value="nomi">Solo nomi</option>
             <option value="verbi">Solo verbi</option>
+            <option value="complementi">Solo complementi</option>
           </select>
         </label>
         <label className={s.field}>
@@ -255,6 +257,9 @@ export function QuizLatino() {
 
 /** Cosa mostrare dopo la risposta e nel riepilogo. */
 function Soluzione({ d }: { d: DomandaQuiz }) {
+  if (d.tipo === 'complemento') return (
+    <><strong lang="la">{d.frase.parte}</strong>: {d.info.nome} ({d.info.costruzione}). <span className={s.muted}>«{d.frase.traduzione}»</span></>
+  );
   if (d.tipo === 'nome') {
     const nota = d.nome.tipo === 'm' ? ' Nome maschile: vuole l\'aggettivo maschile.' : d.nome.tipo === 'plurale' ? ' Si usa al plurale (solo plurale o con significato diverso dal singolare).' : '';
     return <><strong lang="la">{d.nome.lemma}</strong> = {d.nome.significato}.{nota}</>;
@@ -280,12 +285,15 @@ function Domanda({ d, scelta, n, tot, ultima, onRispondi, onAvanti, onEsci }: {
   });
   const ok = scelta === d.corretta;
   const classe = (k: number) => (scelta == null ? s.answer : k === d.corretta ? s.answerRight : k === scelta ? s.answerWrong : s.answer);
-  const testi = d.tipo === 'nome' ? d.opzioni : d.opzioni.map(etichetta);
+  const testi = d.tipo === 'verbo' ? d.opzioni.map(etichetta) : d.opzioni;
+  const meta = d.tipo === 'nome' ? 'Che cosa significa?' : d.tipo === 'verbo' ? 'Analizza la forma verbale' : 'Che complemento è la parte evidenziata?';
   return (
     <div className={s.stack}>
       <div className={s.progress} aria-hidden="true"><div className={s.barFill} style={{ width: `${(100 * (n - 1)) / tot}%` }} /></div>
-      <div className={s.qMeta}><span>{d.tipo === 'nome' ? 'Che cosa significa?' : 'Analizza la forma verbale'}</span><span>{n} / {tot}</span></div>
-      <h2 ref={titolo} tabIndex={-1} className={s.palabra} lang="la">{d.tipo === 'nome' ? d.nome.lemma : d.forma}</h2>
+      <div className={s.qMeta}><span>{meta}</span><span>{n} / {tot}</span></div>
+      {d.tipo === 'complemento'
+        ? <h2 ref={titolo} tabIndex={-1} className={s.latinoFrase} lang="la"><FraseEvidenziata f={d.frase} /></h2>
+        : <h2 ref={titolo} tabIndex={-1} className={s.palabra} lang="la">{d.tipo === 'nome' ? d.nome.lemma : d.forma}</h2>}
       <ul className={s.answers} aria-label="Risposte">
         {testi.map((t, k) => (
           <li key={t}>
@@ -309,4 +317,9 @@ function Domanda({ d, scelta, n, tot, ultima, onRispondi, onAvanti, onEsci }: {
       <p className={`${s.small} ${s.muted}`}>Tastiera: <span className={s.kbd}>1</span>–<span className={s.kbd}>3</span> per rispondere, <span className={s.kbd}>Enter</span> per andare avanti.</p>
     </div>
   );
+}
+
+function FraseEvidenziata({ f }: { f: FraseComplemento }) {
+  const i = f.frase.indexOf(f.parte);
+  return <>{f.frase.slice(0, i)}<mark className={s.hl}>{f.parte}</mark>{f.frase.slice(i + f.parte.length)}</>;
 }
