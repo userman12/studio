@@ -78,6 +78,14 @@ function Home() {
         <h1 className={s.homeTitle}>¿Qué <mark className={`${s.hl} ${s.psicologia}`}>estudiamos</mark> hoy?</h1>
       </div>
       <div className={s.subjects}>
+        <Link to="/latino" className={`${s.subject} ${s.latin} ${s.inEvidenza}`} lang="it">
+          <span className={s.etichettaEvidenza}>In primo piano</span>
+          <h2 className={s.subjectName}><mark className={s.hl}>{LATINO.nombre}</mark></h2>
+          <span className={s.muted}>Presente indicativo e prima declinazione · {VERBI_LATINO.length} verbi · {LATINO.lessico.nomi.length} nomi · quiz</span>
+          <div className={s.stats}>
+            <div className={s.stat}><span className={s.statNum}>{migliorLatino() == null ? '—' : `${migliorLatino()}%`}</span><span className={s.statLabel}>miglior quiz</span></div>
+          </div>
+        </Link>
         {Object.values(MATERIAS).map((m) => {
           const r = resumen(m);
           return (
@@ -94,13 +102,6 @@ function Home() {
           );
         })}
         <LatinCard />
-        <Link to="/latino" className={`${s.subject} ${s.latin}`} lang="it">
-          <h2 className={s.subjectName}><mark className={s.hl}>{LATINO.nombre}</mark></h2>
-          <span className={s.muted}>Presente indicativo e prima declinazione · {VERBI_LATINO.length} verbi · {LATINO.lessico.nomi.length} nomi · quiz</span>
-          <div className={s.stats}>
-            <div className={s.stat}><span className={s.statNum}>{migliorLatino() == null ? '—' : `${migliorLatino()}%`}</span><span className={s.statLabel}>miglior quiz</span></div>
-          </div>
-        </Link>
         <Link to="/literatura" className={`${s.subject} ${s.literatura}`}>
           <h2 className={s.subjectName}><mark className={s.hl}>{LITERATURA.nombre}</mark></h2>
           <span className={s.muted}>{LITERATURA.temas.length} temas · {LITERATURA.puntosClave.length} puntos de teoría · libro del trimestre: la Eneida</span>

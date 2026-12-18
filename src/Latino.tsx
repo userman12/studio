@@ -37,7 +37,7 @@ export function Latino() {
   const tab = ({ isActive }: { isActive: boolean }) => (isActive ? s.tabActive : s.tab);
   return (
     <div className={s.latin} lang="it">
-      <h1 className={s.pageTitle}><mark className={s.hl}>Latino</mark></h1>
+      <h1 className={s.pageTitle}><mark className={s.hl}>{LATINO.nombre}</mark></h1>
       <p className={`${s.small} ${s.muted}`}>Presente indicativo e prima declinazione</p>
       <nav className={s.tabs2} aria-label="Sezioni">
         <NavLink to="teoria" className={tab}>Teoria</NavLink>

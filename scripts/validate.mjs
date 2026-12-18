@@ -177,6 +177,12 @@ for (const name of FILES) {
       if (!nomiC.has(f.complemento)) err(`«${f.frase}»: complemento inesistente «${f.complemento}»`);
       if (!isStr(f.parte) || !f.frase.includes(f.parte)) err(`«${f.frase}»: la parte «${f.parte}» non è nella frase`);
       if (!isStr(f.traduzione)) err(`«${f.frase}»: traduzione vuota`);
+      // Solo verbi della teoria: la frase deve contenere una forma del verbo indicato.
+      const v = (d.temi ?? []).flatMap((t) => t.verbi ?? []).find((x) => x.lemma.split(',')[0] === f.verbo);
+      const forme = v ? [...v.attivo, ...v.passivo].map((x) => x.replace('-', '')) : [];
+      const parole = f.frase.toLowerCase().replace(/[.,!?]/g, '').split(/\s+/);
+      if (!v) err(`«${f.frase}»: il verbo «${f.verbo}» non è nella teoria`);
+      else if (!parole.some((w) => forme.includes(w))) err(`«${f.frase}»: nessuna forma di «${f.verbo}» nella frase`);
     }
     const lemmi = new Set();
     for (const x of [...(d.lessico?.nomi ?? []), ...(d.lessico?.aggettivi ?? [])]) {

@@ -1,6 +1,6 @@
 {
   "id": "latino",
-  "nombre": "Latino",
+  "nombre": "Latino Michele",
   "fonte": "Appunti dal quaderno con le forme corrette; lessico di base dal libro di testo (Lezioni 2 e 3)",
   "temi": [
     {
@@ -810,7 +810,7 @@
       "gruppo": "declinazione",
       "titolo": "Frasi d'esempio",
       "testo": [
-        "Prova a tradurre e analizzare, poi apri la soluzione."
+        "Prova a tradurre e analizzare, poi apri la soluzione. Le traduzioni sono letterali, parola per parola."
       ],
       "frasi": [
         {
@@ -824,7 +824,7 @@
         },
         {
           "latino": "Magistra bona discipulas docet.",
-          "traduzione": "La buona maestra insegna alle allieve.",
+          "traduzione": "La maestra buona istruisce le allieve.",
           "analisi": [
             "magistra: nome femm., nominativo sing. (soggetto)",
             "bona: aggettivo femm. della 1ª classe, nominativo sing., concordato con magistra",
@@ -834,7 +834,7 @@
         },
         {
           "latino": "Nauta in insula manet.",
-          "traduzione": "Il marinaio rimane sull'isola.",
+          "traduzione": "Il marinaio rimane nell'isola.",
           "analisi": [
             "nauta: nome maschile, nominativo sing. (soggetto)",
             "in: preposizione, qui con l'ablativo",
@@ -864,7 +864,7 @@
         },
         {
           "latino": "Epistulae a domina leguntur.",
-          "traduzione": "Le lettere sono lette dalla signora.",
+          "traduzione": "Le lettere sono lette dalla padrona.",
           "analisi": [
             "epistulae: nome femm., nominativo plur. (soggetto)",
             "a: preposizione con l'ablativo",
@@ -874,7 +874,7 @@
         },
         {
           "latino": "Villa magna ab agricolis curatur.",
-          "traduzione": "La grande fattoria è curata dai contadini.",
+          "traduzione": "La fattoria grande è curata dai contadini.",
           "analisi": [
             "villa: nome femm., nominativo sing. (soggetto)",
             "magna: aggettivo femm. della 1ª classe, nominativo sing., concordato con villa",
@@ -1700,181 +1700,211 @@
       "frase": "Nauta in insula manet.",
       "parte": "in insula",
       "complemento": "stato in luogo",
-      "traduzione": "Il marinaio rimane sull'isola."
+      "traduzione": "Il marinaio rimane nell'isola.",
+      "verbo": "maneo"
     },
     {
       "frase": "Puellae in villa dormiunt.",
       "parte": "in villa",
       "complemento": "stato in luogo",
-      "traduzione": "Le ragazze dormono nella fattoria."
+      "traduzione": "Le ragazze dormono nella fattoria.",
+      "verbo": "dormio"
     },
     {
       "frase": "Agricolae Romae manent.",
       "parte": "Romae",
       "complemento": "stato in luogo",
-      "traduzione": "I contadini rimangono a Roma."
+      "traduzione": "I contadini rimangono a Roma.",
+      "verbo": "maneo"
     },
     {
       "frase": "Poëta Athenis fabulas legit.",
       "parte": "Athenis",
       "complemento": "stato in luogo",
-      "traduzione": "Il poeta legge racconti ad Atene."
+      "traduzione": "Il poeta legge racconti ad Atene.",
+      "verbo": "lego"
     },
     {
-      "frase": "Nautae in insulam navigant.",
+      "frase": "Nautae praedam in insulam agunt.",
       "parte": "in insulam",
       "complemento": "moto a luogo",
-      "traduzione": "I marinai navigano verso l'isola."
+      "traduzione": "I marinai conducono la preda nell'isola.",
+      "verbo": "ago"
     },
     {
-      "frase": "Puella ad villam ambulat.",
+      "frase": "Puellae ad villam aguntur.",
       "parte": "ad villam",
       "complemento": "moto a luogo",
-      "traduzione": "La ragazza cammina verso la fattoria."
+      "traduzione": "Le ragazze sono condotte verso la fattoria.",
+      "verbo": "ago"
     },
     {
-      "frase": "Incolae Romam properant.",
+      "frase": "Incolae praedam Romam agunt.",
       "parte": "Romam",
       "complemento": "moto a luogo",
-      "traduzione": "Gli abitanti si affrettano verso Roma."
+      "traduzione": "Gli abitanti conducono la preda a Roma.",
+      "verbo": "ago"
     },
     {
-      "frase": "Piratae Syracusas navigant.",
+      "frase": "Piratae praedam Syracusas agunt.",
       "parte": "Syracusas",
       "complemento": "moto a luogo",
-      "traduzione": "I pirati navigano verso Siracusa."
+      "traduzione": "I pirati conducono la preda a Siracusa.",
+      "verbo": "ago"
     },
     {
-      "frase": "Nautae ex insula navigant.",
+      "frase": "Praeda ex insula agitur.",
       "parte": "ex insula",
       "complemento": "moto da luogo",
-      "traduzione": "I marinai salpano dall'isola."
+      "traduzione": "La preda è condotta dall'isola.",
+      "verbo": "ago"
     },
     {
-      "frase": "Puellae e silva properant.",
+      "frase": "Puellae e silva aguntur.",
       "parte": "e silva",
       "complemento": "moto da luogo",
-      "traduzione": "Le ragazze escono in fretta dal bosco."
+      "traduzione": "Le ragazze sono condotte dal bosco.",
+      "verbo": "ago"
     },
     {
-      "frase": "Agricola a villa properat.",
+      "frase": "Agricola praedam a villa agit.",
       "parte": "a villa",
       "complemento": "moto da luogo",
-      "traduzione": "Il contadino si allontana in fretta dalla fattoria."
+      "traduzione": "Il contadino conduce la preda dalla fattoria.",
+      "verbo": "ago"
     },
     {
-      "frase": "Incolae Romā fugiunt.",
+      "frase": "Incolae Romā aguntur.",
       "parte": "Romā",
       "complemento": "moto da luogo",
-      "traduzione": "Gli abitanti fuggono da Roma."
+      "traduzione": "Gli abitanti sono condotti da Roma.",
+      "verbo": "ago"
     },
     {
-      "frase": "Nautae per undas navigant.",
+      "frase": "Nautae per undas aguntur.",
       "parte": "per undas",
       "complemento": "moto per luogo",
-      "traduzione": "I marinai navigano attraverso le onde."
+      "traduzione": "I marinai sono condotti attraverso le onde.",
+      "verbo": "ago"
     },
     {
-      "frase": "Puella per silvam ambulat.",
+      "frase": "Agricolae praedam per silvam agunt.",
       "parte": "per silvam",
       "complemento": "moto per luogo",
-      "traduzione": "La ragazza passeggia per il bosco."
+      "traduzione": "I contadini conducono la preda attraverso il bosco.",
+      "verbo": "ago"
     },
     {
-      "frase": "Magistra cum discipulis ambulat.",
+      "frase": "Magistra cum discipulis in villa manet.",
       "parte": "cum discipulis",
       "complemento": "compagnia",
-      "traduzione": "La maestra passeggia con le allieve."
+      "traduzione": "La maestra rimane nella fattoria con le allieve.",
+      "verbo": "maneo"
     },
     {
       "frase": "Poëta cum nautis in insula manet.",
       "parte": "cum nautis",
       "complemento": "compagnia",
-      "traduzione": "Il poeta rimane sull'isola con i marinai."
+      "traduzione": "Il poeta rimane nell'isola con i marinai.",
+      "verbo": "maneo"
     },
     {
-      "frase": "Piratae sagittis pugnant.",
+      "frase": "Piratae sagittis nautas capiunt.",
       "parte": "sagittis",
       "complemento": "mezzo",
-      "traduzione": "I pirati combattono con le frecce."
+      "traduzione": "I pirati prendono i marinai con le frecce.",
+      "verbo": "capio"
     },
     {
       "frase": "Agricolae aqua herbam curant.",
       "parte": "aqua",
       "complemento": "mezzo",
-      "traduzione": "I contadini curano l'erba con l'acqua."
+      "traduzione": "I contadini curano l'erba con l'acqua.",
+      "verbo": "curo"
     },
     {
       "frase": "Discipulae cum diligentia epistulas legunt.",
       "parte": "cum diligentia",
       "complemento": "modo",
-      "traduzione": "Le allieve leggono le lettere con diligenza."
+      "traduzione": "Le allieve leggono le lettere con diligenza.",
+      "verbo": "lego"
     },
     {
-      "frase": "Puellae magna diligentia laborant.",
+      "frase": "Puellae magna diligentia villam curant.",
       "parte": "magna diligentia",
       "complemento": "modo",
-      "traduzione": "Le ragazze lavorano con grande diligenza."
+      "traduzione": "Le ragazze curano la fattoria con grande diligenza.",
+      "verbo": "curo"
     },
     {
-      "frase": "Puella maestitia lacrimat.",
+      "frase": "Poëta maestitia non dormit.",
       "parte": "maestitia",
       "complemento": "causa",
-      "traduzione": "La ragazza piange per la tristezza."
+      "traduzione": "Il poeta non dorme per la tristezza.",
+      "verbo": "dormio"
     },
     {
-      "frase": "Incolae propter pugnam fugiunt.",
+      "frase": "Incolae propter pugnam in silvis manent.",
       "parte": "propter pugnam",
       "complemento": "causa",
-      "traduzione": "Gli abitanti fuggono a causa della battaglia."
+      "traduzione": "Gli abitanti rimangono nei boschi a causa della battaglia.",
+      "verbo": "maneo"
     },
     {
       "frase": "Discipula a magistra laudatur.",
       "parte": "a magistra",
       "complemento": "agente",
-      "traduzione": "L'allieva è lodata dalla maestra."
+      "traduzione": "L'allieva è lodata dalla maestra.",
+      "verbo": "laudo"
     },
     {
       "frase": "Villa ab agricolis curatur.",
       "parte": "ab agricolis",
       "complemento": "agente",
-      "traduzione": "La fattoria è curata dai contadini."
+      "traduzione": "La fattoria è curata dai contadini.",
+      "verbo": "curo"
     },
     {
       "frase": "Puellae fabulis poëtae docentur.",
       "parte": "fabulis",
       "complemento": "causa efficiente",
-      "traduzione": "Le ragazze sono istruite dai racconti del poeta."
+      "traduzione": "Le ragazze sono istruite dai racconti del poeta.",
+      "verbo": "doceo"
     },
     {
-      "frase": "Silva flammis deletur.",
-      "parte": "flammis",
+      "frase": "Nautae undis aguntur.",
+      "parte": "undis",
       "complemento": "causa efficiente",
-      "traduzione": "Il bosco è distrutto dalle fiamme."
+      "traduzione": "I marinai sono condotti dalle onde.",
+      "verbo": "ago"
     },
     {
-      "frase": "Poëta de pugna fabulam narrat.",
+      "frase": "Discipulae de pugna fabulam legunt.",
       "parte": "de pugna",
       "complemento": "argomento",
-      "traduzione": "Il poeta racconta una storia sulla battaglia."
+      "traduzione": "Le allieve leggono un racconto sulla battaglia.",
+      "verbo": "lego"
     },
     {
-      "frase": "Magistra de Graecia narrat.",
+      "frase": "Magistra de Graecia discipulas docet.",
       "parte": "de Graecia",
       "complemento": "argomento",
-      "traduzione": "La maestra parla della Grecia."
+      "traduzione": "La maestra istruisce le allieve sulla Grecia.",
+      "verbo": "doceo"
     },
     {
-      "frase": "Nautae prima hora navigant.",
+      "frase": "Agricolae prima hora villam curant.",
       "parte": "prima hora",
       "complemento": "tempo determinato",
-      "traduzione": "I marinai salpano alla prima ora."
+      "traduzione": "I contadini curano la fattoria alla prima ora.",
+      "verbo": "curo"
     },
     {
-      "frase": "Incolae hora sexta cenant.",
+      "frase": "Incolae hora sexta dormiunt.",
       "parte": "hora sexta",
       "complemento": "tempo determinato",
-      "traduzione": "Gli abitanti cenano all'ora sesta."
+      "traduzione": "Gli abitanti dormono all'ora sesta.",
+      "verbo": "dormio"
     }
   ]
 }
